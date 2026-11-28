@@ -109,11 +109,12 @@
       "Toronto Maple Leafs @ Pittsburgh Penguins",
       "Ottawa Senators @ Carolina Hurricanes",
       "Washington Capitals @ St. Louis Blues",
-      "New York Islanders @ Philadelphia Flyers"
+      "New York Islanders @ Philadelphia Flyers",
+      "Utah Mammoth @ Dallas Stars"
     ]
   },
   "morning_done": "2026-11-28",
-  "odds_credits_remaining": "380",
+  "odds_credits_remaining": "378",
   "odds_pulls": {
     "2026-11-17": 3,
     "2026-11-18": 2,
@@ -124,6 +125,6 @@
     "2026-11-24": 1,
     "2026-11-25": 3,
     "2026-11-27": 5,
-    "2026-11-28": 3
+    "2026-11-28": 4
   }
 }

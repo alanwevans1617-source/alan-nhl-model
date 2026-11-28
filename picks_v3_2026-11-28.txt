@@ -74,3 +74,17 @@ Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.co
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
 Key players out, Pittsburgh Penguins: Rickard Rakell (Out, No. 1 F)
 Key players out, St. Louis Blues: Jimmy Snuggerud (Injured Reserve, No. 2 F)
+
+Locked 06:19 PM ET: Utah Mammoth at Dallas Stars (08:00 PM)
+                       game             bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Utah Mammoth @ Dallas Stars Dallas Stars ML  -150    0.535   0.574 -0.039       -0.108       0.00
+Utah Mammoth @ Dallas Stars Utah Mammoth ML   125    0.465   0.426  0.039        0.046       0.92
+Utah Mammoth @ Dallas Stars        Over 6.0  -105    0.458   0.489 -0.031       -0.106       0.00
+Utah Mammoth @ Dallas Stars       Under 6.0  -115    0.542   0.511  0.031        0.013       0.38
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Utah Mammoth at Dallas Stars: Sebastian Cossa, Likely (-0.03 goals/gm) vs Jake Oettinger (+0.17 goals/gm); expected total 5.95
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
