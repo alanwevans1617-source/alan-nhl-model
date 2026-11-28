@@ -1,0 +1,15 @@
+
+Locked 02:31 PM ET: Montreal Canadiens at Vegas Golden Knights (04:00 PM)
+                                     game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Montreal Canadiens @ Vegas Golden Knights Vegas Golden Knights ML  -110    0.585     0.5  0.085        0.116        2.0
+Montreal Canadiens @ Vegas Golden Knights   Montreal Canadiens ML  -110    0.415     0.5 -0.085       -0.207        0.0
+Montreal Canadiens @ Vegas Golden Knights                Over 6.5  -110    0.482     0.5 -0.018       -0.081        0.0
+Montreal Canadiens @ Vegas Golden Knights               Under 6.5  -110    0.518     0.5  0.018       -0.010        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Montreal Canadiens at Vegas Golden Knights: Jakub Dobes (-0.14 goals/gm) vs Adin Hill, Unconfirmed (+0.04 goals/gm); expected total 6.40
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
