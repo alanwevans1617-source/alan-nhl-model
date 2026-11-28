@@ -101,11 +101,12 @@
       "Seattle Kraken @ Edmonton Oilers"
     ],
     "2026-11-28": [
-      "Montreal Canadiens @ Vegas Golden Knights"
+      "Montreal Canadiens @ Vegas Golden Knights",
+      "Tampa Bay Lightning @ Florida Panthers"
     ]
   },
   "morning_done": "2026-11-28",
-  "odds_credits_remaining": "384",
+  "odds_credits_remaining": "382",
   "odds_pulls": {
     "2026-11-17": 3,
     "2026-11-18": 2,
@@ -116,6 +117,6 @@
     "2026-11-24": 1,
     "2026-11-25": 3,
     "2026-11-27": 5,
-    "2026-11-28": 1
+    "2026-11-28": 2
   }
 }
