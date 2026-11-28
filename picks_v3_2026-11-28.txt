@@ -27,3 +27,50 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Tampa Bay Lightning at Florida Panthers: Andrei Vasilevskiy, Unconfirmed (+0.04 goals/gm) vs Akira Schmid (-0.03 goals/gm); expected total 6.52
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 05:21 PM ET: Nashville Predators at Detroit Red Wings (07:00 PM); Winnipeg Jets at New Jersey Devils (07:00 PM); Calgary Flames at New York Rangers (07:00 PM); Toronto Maple Leafs at Pittsburgh Penguins (07:00 PM); Ottawa Senators at Carolina Hurricanes (07:00 PM); Washington Capitals at St. Louis Blues (07:00 PM); New York Islanders at Philadelphia Flyers (07:30 PM)
+                                     game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+  Nashville Predators @ Detroit Red Wings   Detroit Red Wings ML  -115    0.537   0.511  0.026        0.004       0.00
+  Nashville Predators @ Detroit Red Wings Nashville Predators ML  -105    0.463   0.489 -0.026       -0.096       0.00
+  Nashville Predators @ Detroit Red Wings               Over 6.0  -105    0.452   0.489 -0.037       -0.117       0.00
+  Nashville Predators @ Detroit Red Wings              Under 6.0  -115    0.548   0.511  0.037        0.024       0.70
+        Winnipeg Jets @ New Jersey Devils   New Jersey Devils ML  -180    0.586   0.612 -0.026       -0.089       0.00
+        Winnipeg Jets @ New Jersey Devils       Winnipeg Jets ML   145    0.414   0.388  0.026        0.014       0.00
+        Winnipeg Jets @ New Jersey Devils               Over 6.0  -118    0.567   0.517  0.049        0.047       1.39
+        Winnipeg Jets @ New Jersey Devils              Under 6.0  -102    0.433   0.483 -0.049       -0.142       0.00
+        Calgary Flames @ New York Rangers    New York Rangers ML  -160    0.616   0.591  0.025        0.001       0.00
+        Calgary Flames @ New York Rangers      Calgary Flames ML   135    0.384   0.409 -0.025       -0.097       0.00
+        Calgary Flames @ New York Rangers               Over 5.5  -120    0.543   0.522  0.021       -0.005       0.00
+        Calgary Flames @ New York Rangers              Under 5.5   100    0.457   0.478 -0.021       -0.086       0.00
+Toronto Maple Leafs @ Pittsburgh Penguins Pittsburgh Penguins ML  -130    0.556   0.537  0.019       -0.016       0.00
+Toronto Maple Leafs @ Pittsburgh Penguins Toronto Maple Leafs ML   105    0.444   0.463 -0.019       -0.090       0.00
+Toronto Maple Leafs @ Pittsburgh Penguins               Over 6.5  -135    0.562   0.547  0.015       -0.022       0.00
+Toronto Maple Leafs @ Pittsburgh Penguins              Under 6.5   110    0.438   0.453 -0.015       -0.080       0.00
+    Ottawa Senators @ Carolina Hurricanes Carolina Hurricanes ML  -275    0.651   0.701 -0.050       -0.112       0.00
+    Ottawa Senators @ Carolina Hurricanes     Ottawa Senators ML   220    0.349   0.299  0.050        0.116       1.32
+    Ottawa Senators @ Carolina Hurricanes               Over 6.5   100    0.483   0.478  0.005       -0.034       0.00
+    Ottawa Senators @ Carolina Hurricanes              Under 6.5  -120    0.517   0.522 -0.005       -0.052       0.00
+    Washington Capitals @ St. Louis Blues     St. Louis Blues ML   110    0.513   0.453  0.060        0.077       1.76
+    Washington Capitals @ St. Louis Blues Washington Capitals ML  -135    0.487   0.547 -0.060       -0.152       0.00
+    Washington Capitals @ St. Louis Blues               Over 7.0   105    0.514   0.468  0.046        0.053       1.27
+    Washington Capitals @ St. Louis Blues              Under 7.0  -125    0.486   0.532 -0.046       -0.125       0.00
+ New York Islanders @ Philadelphia Flyers Philadelphia Flyers ML   100    0.502   0.478  0.024        0.004       0.00
+ New York Islanders @ Philadelphia Flyers  New York Islanders ML  -120    0.498   0.522 -0.024       -0.087       0.00
+ New York Islanders @ Philadelphia Flyers               Over 6.0  -102    0.442   0.483 -0.041       -0.125       0.00
+ New York Islanders @ Philadelphia Flyers              Under 6.0  -118    0.558   0.517  0.041        0.031       0.91
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Nashville Predators at Detroit Red Wings: Justus Annunen, Unconfirmed (-0.11 goals/gm) vs Daniil Tarasov, Unconfirmed (+0.22 goals/gm); expected total 5.91
+  Winnipeg Jets at New Jersey Devils: Nico Daws (-0.02 goals/gm) vs Connor Hellebuyck (+0.05 goals/gm); expected total 6.55
+  Calgary Flames at New York Rangers: Dustin Wolf, Unconfirmed (-0.10 goals/gm) vs Joonas Korpisalo, Likely (-0.01 goals/gm); expected total 6.09
+  Toronto Maple Leafs at Pittsburgh Penguins: Sergei Bobrovsky (-0.08 goals/gm) vs Arturs Silovs (-0.04 goals/gm); expected total 6.92
+  Ottawa Senators at Carolina Hurricanes: Samuel Ersson, Unconfirmed (-0.17 goals/gm) vs Pyotr Kochetkov (+0.12 goals/gm); expected total 6.42
+  Washington Capitals at St. Louis Blues: Clay Stevenson (-0.02 goals/gm) vs Jordan Binnington (-0.25 goals/gm); expected total 7.24
+  New York Islanders at Philadelphia Flyers: Ilya Sorokin (+0.09 goals/gm) vs Joseph Woll (+0.01 goals/gm); expected total 5.86
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Pittsburgh Penguins: Rickard Rakell (Out, No. 1 F)
+Key players out, St. Louis Blues: Jimmy Snuggerud (Injured Reserve, No. 2 F)
