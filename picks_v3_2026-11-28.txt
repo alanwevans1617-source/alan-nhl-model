@@ -88,3 +88,25 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Utah Mammoth at Dallas Stars: Sebastian Cossa, Likely (-0.03 goals/gm) vs Jake Oettinger (+0.17 goals/gm); expected total 5.95
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 07:02 PM ET: San Jose Sharks at Colorado Avalanche (09:00 PM); Anaheim Ducks at Los Angeles Kings (09:00 PM)
+                                game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+San Jose Sharks @ Colorado Avalanche Colorado Avalanche ML  -235    0.700   0.670  0.029       -0.002       0.00
+San Jose Sharks @ Colorado Avalanche    San Jose Sharks ML   190    0.300   0.330 -0.029       -0.130       0.00
+San Jose Sharks @ Colorado Avalanche              Over 6.5  -105    0.530   0.489  0.041        0.036       0.94
+San Jose Sharks @ Colorado Avalanche             Under 6.5  -115    0.470   0.511 -0.041       -0.122       0.00
+   Anaheim Ducks @ Los Angeles Kings  Los Angeles Kings ML  -145    0.554   0.566 -0.012       -0.064       0.00
+   Anaheim Ducks @ Los Angeles Kings      Anaheim Ducks ML   120    0.446   0.434  0.012       -0.018       0.00
+   Anaheim Ducks @ Los Angeles Kings              Over 6.5  -102    0.528   0.483  0.045        0.046       1.17
+   Anaheim Ducks @ Los Angeles Kings             Under 6.5  -118    0.472   0.517 -0.045       -0.128       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  San Jose Sharks at Colorado Avalanche: Alex Nedeljkovic (+0.02 goals/gm) vs Scott Wedgewood (-0.11 goals/gm); expected total 6.73
+  Anaheim Ducks at Los Angeles Kings: Lukas Dostal (-0.10 goals/gm) vs Anton Forsberg (+0.01 goals/gm); expected total 6.70
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, San Jose Sharks: Jacob Trouba (Out, No. 1 D)
+Key players out, Colorado Avalanche: Martin Necas (Out, No. 2 F), Nathan MacKinnon (Injured Reserve, No. 1 F)
+Key players out, Anaheim Ducks: Leo Carlsson (Injured Reserve, No. 3 F)
