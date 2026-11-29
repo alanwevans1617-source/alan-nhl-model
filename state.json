@@ -103,11 +103,12 @@
       "Edmonton Oilers @ Seattle Kraken"
     ],
     "2026-11-29": [
-      "Minnesota Wild @ Chicago Blackhawks"
+      "Minnesota Wild @ Chicago Blackhawks",
+      "Vancouver Canucks @ Boston Bruins"
     ]
   },
   "morning_done": "2026-11-29",
-  "odds_credits_remaining": "372",
+  "odds_credits_remaining": "370",
   "odds_pulls": {
     "2026-11-18": 2,
     "2026-11-19": 4,
@@ -118,6 +119,6 @@
     "2026-11-25": 3,
     "2026-11-27": 5,
     "2026-11-28": 6,
-    "2026-11-29": 1
+    "2026-11-29": 2
   }
 }
