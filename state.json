@@ -112,11 +112,12 @@
       "New York Islanders @ Philadelphia Flyers",
       "Utah Mammoth @ Dallas Stars",
       "San Jose Sharks @ Colorado Avalanche",
-      "Anaheim Ducks @ Los Angeles Kings"
+      "Anaheim Ducks @ Los Angeles Kings",
+      "Edmonton Oilers @ Seattle Kraken"
     ]
   },
   "morning_done": "2026-11-28",
-  "odds_credits_remaining": "376",
+  "odds_credits_remaining": "374",
   "odds_pulls": {
     "2026-11-17": 3,
     "2026-11-18": 2,
@@ -127,6 +128,6 @@
     "2026-11-24": 1,
     "2026-11-25": 3,
     "2026-11-27": 5,
-    "2026-11-28": 5
+    "2026-11-28": 6
   }
 }
