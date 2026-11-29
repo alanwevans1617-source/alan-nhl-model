@@ -514,6 +514,19 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-11-27,v3,New York Rangers @ Chicago Blackhawks,Chicago Blackhawks ML,150,0.412,0.381,0.031,W,1.5,New York Rangers 1 - Chicago Blackhawks 2
 2026-11-27,v3,Winnipeg Jets @ New York Islanders,Under 6.5,-110,0.546,0.5,0.046,W,0.909,Winnipeg Jets 3 - New York Islanders 1
 2026-11-27,v3,Seattle Kraken @ Edmonton Oilers,Seattle Kraken ML,180,0.375,0.342,0.033,W,1.8,Seattle Kraken 4 - Edmonton Oilers 2
+2026-11-28,v3,Montreal Canadiens @ Vegas Golden Knights,Vegas Golden Knights ML,-110,0.585,0.5,0.085,W,0.909,Montreal Canadiens 2 - Vegas Golden Knights 6
+2026-11-28,v3,Tampa Bay Lightning @ Florida Panthers,Over 6.0,-118,0.563,0.517,0.046,L,-1.0,Tampa Bay Lightning 2 - Florida Panthers 1
+2026-11-28,v3,Nashville Predators @ Detroit Red Wings,Under 6.0,-115,0.548,0.511,0.037,W,0.87,Nashville Predators 3 - Detroit Red Wings 2
+2026-11-28,v3,Winnipeg Jets @ New Jersey Devils,Over 6.0,-118,0.567,0.517,0.049,L,-1.0,Winnipeg Jets 1 - New Jersey Devils 2
+2026-11-28,v3,Ottawa Senators @ Carolina Hurricanes,Ottawa Senators ML,220,0.349,0.299,0.05,L,-1.0,Ottawa Senators 2 - Carolina Hurricanes 3
+2026-11-28,v3,Washington Capitals @ St. Louis Blues,St. Louis Blues ML,110,0.513,0.453,0.06,L,-1.0,Washington Capitals 4 - St. Louis Blues 1
+2026-11-28,v3,Washington Capitals @ St. Louis Blues,Over 7.0,105,0.514,0.468,0.046,L,-1.0,Washington Capitals 4 - St. Louis Blues 1
+2026-11-28,v3,New York Islanders @ Philadelphia Flyers,Under 6.0,-118,0.558,0.517,0.041,W,0.847,New York Islanders 2 - Philadelphia Flyers 1
+2026-11-28,v3,Utah Mammoth @ Dallas Stars,Utah Mammoth ML,125,0.465,0.426,0.039,L,-1.0,Utah Mammoth 4 - Dallas Stars 7
+2026-11-28,v3,Utah Mammoth @ Dallas Stars,Under 6.0,-115,0.542,0.511,0.031,L,-1.0,Utah Mammoth 4 - Dallas Stars 7
+2026-11-28,v3,San Jose Sharks @ Colorado Avalanche,Over 6.5,-105,0.53,0.489,0.041,W,0.952,San Jose Sharks 3 - Colorado Avalanche 6
+2026-11-28,v3,Anaheim Ducks @ Los Angeles Kings,Over 6.5,-102,0.528,0.483,0.045,W,0.98,Anaheim Ducks 4 - Los Angeles Kings 5
+2026-11-28,v3,Edmonton Oilers @ Seattle Kraken,Seattle Kraken ML,140,0.449,0.398,0.051,L,-1.0,Edmonton Oilers 3 - Seattle Kraken 2 OT
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
