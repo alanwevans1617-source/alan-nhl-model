@@ -12,3 +12,33 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Ottawa Senators at Nashville Predators: no starters found in goalies.csv, no adjustment
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 04:46 PM ET: Carolina Hurricanes at New York Rangers (07:00 PM); Columbus Blue Jackets at Pittsburgh Penguins (07:00 PM); Philadelphia Flyers at Toronto Maple Leafs (07:30 PM); Chicago Blackhawks at Winnipeg Jets (07:30 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     Carolina Hurricanes @ New York Rangers      New York Rangers ML   170    0.394   0.353  0.041        0.064       0.94
+     Carolina Hurricanes @ New York Rangers   Carolina Hurricanes ML  -210    0.606   0.647 -0.041       -0.106       0.00
+     Carolina Hurricanes @ New York Rangers                 Over 6.0  -120    0.511   0.522 -0.010       -0.062       0.00
+     Carolina Hurricanes @ New York Rangers                Under 6.0   100    0.489   0.478  0.010       -0.023       0.00
+Columbus Blue Jackets @ Pittsburgh Penguins   Pittsburgh Penguins ML  -115    0.525   0.511  0.014       -0.019       0.00
+Columbus Blue Jackets @ Pittsburgh Penguins Columbus Blue Jackets ML  -105    0.475   0.489 -0.014       -0.072       0.00
+Columbus Blue Jackets @ Pittsburgh Penguins                 Over 6.0  -120    0.506   0.522 -0.015       -0.072       0.00
+Columbus Blue Jackets @ Pittsburgh Penguins                Under 6.0   100    0.494   0.478  0.015       -0.013       0.00
+  Philadelphia Flyers @ Toronto Maple Leafs   Toronto Maple Leafs ML  -135    0.509   0.553 -0.044       -0.114       0.00
+  Philadelphia Flyers @ Toronto Maple Leafs   Philadelphia Flyers ML   115    0.491   0.447  0.044        0.056       1.21
+  Philadelphia Flyers @ Toronto Maple Leafs                 Over 6.0  -118    0.504   0.517 -0.014       -0.069       0.00
+  Philadelphia Flyers @ Toronto Maple Leafs                Under 6.0  -102    0.496   0.483  0.014       -0.017       0.00
+         Chicago Blackhawks @ Winnipeg Jets         Winnipeg Jets ML  -285    0.631   0.706 -0.076       -0.148       0.00
+         Chicago Blackhawks @ Winnipeg Jets    Chicago Blackhawks ML   225    0.369   0.294  0.076        0.200       2.00
+         Chicago Blackhawks @ Winnipeg Jets                 Over 6.0  -120    0.521   0.522 -0.001       -0.045       0.00
+         Chicago Blackhawks @ Winnipeg Jets                Under 6.0   100    0.479   0.478  0.001       -0.042       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Carolina Hurricanes at New York Rangers: Brandon Bussi, Likely (-0.05 goals/gm) vs Joonas Korpisalo (+0.04 goals/gm); expected total 6.23
+  Columbus Blue Jackets at Pittsburgh Penguins: Cam Talbot (+0.10 goals/gm) vs Sergei Murashov (-0.01 goals/gm); expected total 6.21
+  Philadelphia Flyers at Toronto Maple Leafs: Dan Vladar (-0.05 goals/gm) vs Anthony Stolarz, Likely (+0.04 goals/gm); expected total 6.19
+  Chicago Blackhawks at Winnipeg Jets: Drew Commesso, Likely (+0.01 goals/gm) vs Stuart Skinner, Likely (+0.03 goals/gm); expected total 6.29
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
