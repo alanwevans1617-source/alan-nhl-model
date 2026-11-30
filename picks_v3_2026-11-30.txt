@@ -1,0 +1,14 @@
+
+Locked 10:41 AM ET: Ottawa Senators at Nashville Predators (01:00 PM)
+                                 game                    bet  odds  model_p  fair_p  edge  ev_per_unit  stake_pct
+Ottawa Senators @ Nashville Predators Nashville Predators ML   118    0.480   0.440  0.04        0.047        1.0
+Ottawa Senators @ Nashville Predators     Ottawa Senators ML  -140    0.520   0.560 -0.04       -0.109        0.0
+Ottawa Senators @ Nashville Predators               Over 6.0   100    0.508   0.478  0.03        0.016        0.0
+Ottawa Senators @ Nashville Predators              Under 6.0  -120    0.492   0.522 -0.03       -0.098        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Ottawa Senators at Nashville Predators: no starters found in goalies.csv, no adjustment
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
