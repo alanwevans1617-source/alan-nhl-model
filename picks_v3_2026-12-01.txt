@@ -1,0 +1,32 @@
+
+Locked 04:36 PM ET: Calgary Flames at Detroit Red Wings (07:00 PM); Florida Panthers at New York Islanders (07:00 PM); Vancouver Canucks at Washington Capitals (07:00 PM); San Jose Sharks at New Jersey Devils (07:30 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     Calgary Flames @ Detroit Red Wings   Detroit Red Wings ML  -145    0.609   0.566  0.043        0.028       1.02
+     Calgary Flames @ Detroit Red Wings      Calgary Flames ML   120    0.391   0.434 -0.043       -0.139       0.00
+     Calgary Flames @ Detroit Red Wings               Over 5.5  -115    0.450   0.511 -0.061       -0.158       0.00
+     Calgary Flames @ Detroit Red Wings              Under 5.5  -105    0.550   0.489  0.061        0.074       1.93
+  Florida Panthers @ New York Islanders  New York Islanders ML   110    0.503   0.457  0.046        0.057       1.30
+  Florida Panthers @ New York Islanders    Florida Panthers ML  -130    0.497   0.543 -0.046       -0.121       0.00
+  Florida Panthers @ New York Islanders               Over 5.5  -118    0.527   0.517  0.009       -0.027       0.00
+  Florida Panthers @ New York Islanders              Under 5.5  -102    0.473   0.483 -0.009       -0.062       0.00
+Vancouver Canucks @ Washington Capitals Washington Capitals ML  -375    0.714   0.759 -0.045       -0.095       0.00
+Vancouver Canucks @ Washington Capitals   Vancouver Canucks ML   300    0.286   0.241  0.045        0.144       1.20
+Vancouver Canucks @ Washington Capitals               Over 7.0   105    0.566   0.468  0.099        0.161       2.00
+Vancouver Canucks @ Washington Capitals              Under 7.0  -125    0.434   0.532 -0.099       -0.220       0.00
+    San Jose Sharks @ New Jersey Devils   New Jersey Devils ML  -285    0.684   0.710 -0.026       -0.077       0.00
+    San Jose Sharks @ New Jersey Devils     San Jose Sharks ML   230    0.316   0.290  0.026        0.044       0.00
+    San Jose Sharks @ New Jersey Devils               Over 6.5  -110    0.506   0.500  0.006       -0.033       0.00
+    San Jose Sharks @ New Jersey Devils              Under 6.5  -110    0.494   0.500 -0.006       -0.058       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Calgary Flames at Detroit Red Wings: Devin Cooley (+0.08 goals/gm) vs Daniil Tarasov (+0.22 goals/gm); expected total 5.55
+  Florida Panthers at New York Islanders: Jacob Markstrom, Unconfirmed (+0.05 goals/gm) vs Ilya Sorokin (+0.12 goals/gm); expected total 6.00
+  Vancouver Canucks at Washington Capitals: Kevin Lankinen (-0.25 goals/gm) vs Logan Thompson (-0.03 goals/gm); expected total 7.53
+  San Jose Sharks at New Jersey Devils: Yaroslav Askarov (+0.03 goals/gm) vs Connor Hellebuyck, Likely (+0.07 goals/gm); expected total 6.57
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Vancouver Canucks: Filip Chytil (Injured Reserve, No. 3 F), Elias Pettersson (Injured Reserve, No. 1 F)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)

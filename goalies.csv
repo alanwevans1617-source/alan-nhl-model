@@ -1,7 +1,10 @@
 date,start_utc,away,home,away_goalie,away_status,home_goalie,home_status,pulled
-2026-11-30,2026-11-30T18:00:00.000Z,Ottawa Senators,Nashville Predators,Linus Ullmark,Confirmed,Juuse Saros,Confirmed,2026-11-30 20:30
-2026-11-30,2026-12-01T00:00:00.000Z,Carolina Hurricanes,New York Rangers,Brandon Bussi,Confirmed,Joonas Korpisalo,Confirmed,2026-11-30 20:30
-2026-11-30,2026-12-01T00:00:00.000Z,Columbus Blue Jackets,Pittsburgh Penguins,Cam Talbot,Confirmed,Sergei Murashov,Confirmed,2026-11-30 20:30
-2026-11-30,2026-12-01T00:30:00.000Z,Chicago Blackhawks,Winnipeg Jets,Drew Commesso,Confirmed,Stuart Skinner,Confirmed,2026-11-30 20:30
-2026-11-30,2026-12-01T00:30:00.000Z,Philadelphia Flyers,Toronto Maple Leafs,Dan Vladar,Confirmed,Anthony Stolarz,Confirmed,2026-11-30 20:30
-2026-11-30,2026-12-01T02:30:00.000Z,Montreal Canadiens,Utah Mammoth,Jacob Fowler,Confirmed,Karel Vejmelka,Likely,2026-11-30 20:30
+2026-12-01,2026-12-02T00:00:00.000Z,Vancouver Canucks,Washington Capitals,Kevin Lankinen,Confirmed,Logan Thompson,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T00:00:00.000Z,Calgary Flames,Detroit Red Wings,Devin Cooley,Confirmed,Daniil Tarasov,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T00:00:00.000Z,Florida Panthers,New York Islanders,Jacob Markstrom,Unconfirmed,Ilya Sorokin,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T00:30:00.000Z,San Jose Sharks,New Jersey Devils,Yaroslav Askarov,Confirmed,Connor Hellebuyck,Likely,2026-12-01 16:36
+2026-12-01,2026-12-02T01:00:00.000Z,Buffalo Sabres,Edmonton Oilers,Colten Ellis,Likely,Devon Levi,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T01:00:00.000Z,Colorado Avalanche,Boston Bruins,Mackenzie Blackwood,Confirmed,Jeremy Swayman,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T02:40:00.000Z,Dallas Stars,Seattle Kraken,Jake Oettinger,Confirmed,Joey Daccord,Likely,2026-12-01 16:36
+2026-12-01,2026-12-02T03:00:00.000Z,Minnesota Wild,Anaheim Ducks,Jesper Wallstedt,Confirmed,Laurent Brossoit,Confirmed,2026-12-01 16:36
+2026-12-01,2026-12-02T03:00:00.000Z,Vegas Golden Knights,Los Angeles Kings,Carter Hart,Confirmed,Darcy Kuemper,Likely,2026-12-01 16:36

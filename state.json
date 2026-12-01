@@ -1,19 +1,5 @@
 {
   "locked": {
-    "2026-11-19": [
-      "Los Angeles Kings @ Toronto Maple Leafs",
-      "Philadelphia Flyers @ Ottawa Senators",
-      "St. Louis Blues @ Pittsburgh Penguins",
-      "Buffalo Sabres @ Washington Capitals",
-      "Montreal Canadiens @ Carolina Hurricanes",
-      "New York Islanders @ Winnipeg Jets",
-      "Edmonton Oilers @ Tampa Bay Lightning",
-      "Columbus Blue Jackets @ Chicago Blackhawks",
-      "Minnesota Wild @ Calgary Flames",
-      "Anaheim Ducks @ Colorado Avalanche",
-      "Vancouver Canucks @ Seattle Kraken",
-      "Dallas Stars @ Vegas Golden Knights"
-    ],
     "2026-11-21": [
       "Edmonton Oilers @ Carolina Hurricanes",
       "Chicago Blackhawks @ Calgary Flames",
@@ -108,12 +94,17 @@
       "Philadelphia Flyers @ Toronto Maple Leafs",
       "Chicago Blackhawks @ Winnipeg Jets",
       "Montreal Canadiens @ Utah Mammoth"
+    ],
+    "2026-12-01": [
+      "Calgary Flames @ Detroit Red Wings",
+      "Florida Panthers @ New York Islanders",
+      "Vancouver Canucks @ Washington Capitals",
+      "San Jose Sharks @ New Jersey Devils"
     ]
   },
   "morning_done": "2026-12-01",
-  "odds_credits_remaining": "498",
+  "odds_credits_remaining": "496",
   "odds_pulls": {
-    "2026-11-19": 4,
     "2026-11-21": 6,
     "2026-11-22": 4,
     "2026-11-23": 2,
@@ -122,6 +113,7 @@
     "2026-11-27": 5,
     "2026-11-28": 6,
     "2026-11-29": 2,
-    "2026-11-30": 3
+    "2026-11-30": 3,
+    "2026-12-01": 1
   }
 }
