@@ -30,3 +30,25 @@ Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.co
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
 Key players out, Vancouver Canucks: Filip Chytil (Injured Reserve, No. 3 F), Elias Pettersson (Injured Reserve, No. 1 F)
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+
+Locked 06:20 PM ET: Colorado Avalanche at Boston Bruins (08:00 PM); Buffalo Sabres at Edmonton Oilers (08:00 PM)
+                              game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Colorado Avalanche @ Boston Bruins      Boston Bruins ML   100    0.431   0.478 -0.047       -0.138        0.0
+Colorado Avalanche @ Boston Bruins Colorado Avalanche ML  -120    0.569   0.522  0.047        0.043        1.3
+Colorado Avalanche @ Boston Bruins              Over 6.0  -102    0.541   0.483  0.058        0.071        1.8
+Colorado Avalanche @ Boston Bruins             Under 6.0  -118    0.459   0.517 -0.058       -0.151        0.0
+  Buffalo Sabres @ Edmonton Oilers    Edmonton Oilers ML  -145    0.550   0.566 -0.016       -0.071        0.0
+  Buffalo Sabres @ Edmonton Oilers     Buffalo Sabres ML   120    0.450   0.434  0.016       -0.010        0.0
+  Buffalo Sabres @ Edmonton Oilers              Over 6.5  -105    0.492   0.489  0.002       -0.040        0.0
+  Buffalo Sabres @ Edmonton Oilers             Under 6.5  -115    0.508   0.511 -0.002       -0.049        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Colorado Avalanche at Boston Bruins: Mackenzie Blackwood (+0.06 goals/gm) vs Jeremy Swayman (+0.04 goals/gm); expected total 6.40
+  Buffalo Sabres at Edmonton Oilers: Colten Ellis, Likely (+0.01 goals/gm) vs Devon Levi (-0.02 goals/gm); expected total 6.46
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Colorado Avalanche: Martin Necas (Out, No. 2 F), Nathan MacKinnon (Injured Reserve, No. 1 F)
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), David Pastrnak (Injured Reserve, No. 1 F)
+Key players out, Buffalo Sabres: Zach Benson (Out, No. 1 F)
