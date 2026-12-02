@@ -52,3 +52,30 @@ Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.co
 Key players out, Colorado Avalanche: Martin Necas (Out, No. 2 F), Nathan MacKinnon (Injured Reserve, No. 1 F)
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), David Pastrnak (Injured Reserve, No. 1 F)
 Key players out, Buffalo Sabres: Zach Benson (Out, No. 1 F)
+
+Locked 08:01 PM ET: Dallas Stars at Seattle Kraken (09:40 PM); Minnesota Wild at Anaheim Ducks (10:00 PM); Vegas Golden Knights at Los Angeles Kings (10:00 PM)
+                                    game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+           Dallas Stars @ Seattle Kraken       Seattle Kraken ML   165    0.425   0.361  0.063        0.126       1.90
+           Dallas Stars @ Seattle Kraken         Dallas Stars ML  -200    0.575   0.639 -0.063       -0.137       0.00
+           Dallas Stars @ Seattle Kraken                Over 6.0  -102    0.441   0.483 -0.042       -0.127       0.00
+           Dallas Stars @ Seattle Kraken               Under 6.0  -118    0.559   0.517  0.042        0.033       0.99
+          Minnesota Wild @ Anaheim Ducks        Anaheim Ducks ML   125    0.379   0.426 -0.047       -0.148       0.00
+          Minnesota Wild @ Anaheim Ducks       Minnesota Wild ML  -150    0.621   0.574  0.047        0.035       1.33
+          Minnesota Wild @ Anaheim Ducks                Over 6.5  -105    0.501   0.489  0.012       -0.021       0.00
+          Minnesota Wild @ Anaheim Ducks               Under 6.5  -115    0.499   0.511 -0.012       -0.068       0.00
+Vegas Golden Knights @ Los Angeles Kings    Los Angeles Kings ML   105    0.462   0.468 -0.006       -0.054       0.00
+Vegas Golden Knights @ Los Angeles Kings Vegas Golden Knights ML  -125    0.538   0.532  0.006       -0.031       0.00
+Vegas Golden Knights @ Los Angeles Kings                Over 6.0  -115    0.497   0.511 -0.014       -0.071       0.00
+Vegas Golden Knights @ Los Angeles Kings               Under 6.0  -105    0.503   0.489  0.014       -0.018       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Dallas Stars at Seattle Kraken: Jake Oettinger (+0.16 goals/gm) vs Joey Daccord, Likely (-0.02 goals/gm); expected total 5.85
+  Minnesota Wild at Anaheim Ducks: Jesper Wallstedt (+0.16 goals/gm) vs Laurent Brossoit (+0.06 goals/gm); expected total 6.53
+  Vegas Golden Knights at Los Angeles Kings: Carter Hart (-0.03 goals/gm) vs Darcy Kuemper, Likely (-0.04 goals/gm); expected total 6.15
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Seattle Kraken: Bobby McMann (Injured Reserve, No. 3 F)
+Key players out, Minnesota Wild: Quinn Hughes (Injured Reserve, No. 1 D)
+Key players out, Anaheim Ducks: Leo Carlsson (Injured Reserve, No. 3 F)

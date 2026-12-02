@@ -1,0 +1,6 @@
+pulled_at,start,book,home,away,home_ml,away_ml,total_line,over,under
+2026-12-01 20:01,2026-12-01 20:10,betmgm,Boston Bruins,Colorado Avalanche,100,-120,6.0,100,-120
+2026-12-01 20:01,2026-12-01 20:10,betmgm,Edmonton Oilers,Buffalo Sabres,-135,115,6.5,-105,-115
+2026-12-01 20:01,2026-12-01 21:50,betmgm,Seattle Kraken,Dallas Stars,165,-200,6.0,-102,-118
+2026-12-01 20:01,2026-12-01 22:10,betmgm,Anaheim Ducks,Minnesota Wild,125,-150,6.5,-105,-115
+2026-12-01 20:01,2026-12-01 22:10,betmgm,Los Angeles Kings,Vegas Golden Knights,105,-125,6.0,-115,-105
