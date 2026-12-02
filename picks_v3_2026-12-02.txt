@@ -1,0 +1,21 @@
+
+Locked 06:10 PM ET: Tampa Bay Lightning at Montreal Canadiens (07:30 PM); Pittsburgh Penguins at St. Louis Blues (08:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Tampa Bay Lightning @ Montreal Canadiens  Montreal Canadiens ML  -140    0.481   0.560 -0.079       -0.176       0.00
+Tampa Bay Lightning @ Montreal Canadiens Tampa Bay Lightning ML   118    0.519   0.440  0.079        0.132       2.00
+Tampa Bay Lightning @ Montreal Canadiens               Over 6.0   100    0.488   0.478  0.009       -0.025       0.00
+Tampa Bay Lightning @ Montreal Canadiens              Under 6.0  -120    0.512   0.522 -0.009       -0.061       0.00
+   Pittsburgh Penguins @ St. Louis Blues     St. Louis Blues ML  -135    0.585   0.553  0.032        0.018       0.62
+   Pittsburgh Penguins @ St. Louis Blues Pittsburgh Penguins ML   115    0.415   0.447 -0.032       -0.108       0.00
+   Pittsburgh Penguins @ St. Louis Blues               Over 6.5  -110    0.507   0.500  0.007       -0.032       0.00
+   Pittsburgh Penguins @ St. Louis Blues              Under 6.5  -110    0.493   0.500 -0.007       -0.059       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Tampa Bay Lightning at Montreal Canadiens: Andrei Vasilevskiy, Likely (+0.05 goals/gm) vs Jacob Fowler (+0.18 goals/gm); expected total 6.10
+  Pittsburgh Penguins at St. Louis Blues: Arturs Silovs (-0.04 goals/gm) vs Joel Hofer (+0.16 goals/gm); expected total 6.56
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Out, No. 3 F)
+Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
