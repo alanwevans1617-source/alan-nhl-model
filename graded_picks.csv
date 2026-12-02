@@ -533,6 +533,16 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-11-30,v3,Philadelphia Flyers @ Toronto Maple Leafs,Philadelphia Flyers ML,115,0.491,0.447,0.044,L,-1.0,Philadelphia Flyers 2 - Toronto Maple Leafs 3
 2026-11-30,v3,Chicago Blackhawks @ Winnipeg Jets,Chicago Blackhawks ML,225,0.369,0.294,0.076,W,2.25,Chicago Blackhawks 3 - Winnipeg Jets 2
 2026-11-30,v3,Montreal Canadiens @ Utah Mammoth,Utah Mammoth ML,105,0.513,0.468,0.046,W,1.05,Montreal Canadiens 0 - Utah Mammoth 1 OT
+2026-12-01,v3,Calgary Flames @ Detroit Red Wings,Detroit Red Wings ML,-145,0.609,0.566,0.043,L,-1.0,Calgary Flames 3 - Detroit Red Wings 1
+2026-12-01,v3,Calgary Flames @ Detroit Red Wings,Under 5.5,-105,0.55,0.489,0.061,W,0.952,Calgary Flames 3 - Detroit Red Wings 1
+2026-12-01,v3,Florida Panthers @ New York Islanders,New York Islanders ML,110,0.503,0.457,0.046,L,-1.0,Florida Panthers 6 - New York Islanders 3
+2026-12-01,v3,Vancouver Canucks @ Washington Capitals,Vancouver Canucks ML,300,0.286,0.241,0.045,L,-1.0,Vancouver Canucks 0 - Washington Capitals 3
+2026-12-01,v3,Vancouver Canucks @ Washington Capitals,Over 7.0,105,0.566,0.468,0.099,L,-1.0,Vancouver Canucks 0 - Washington Capitals 3
+2026-12-01,v3,Colorado Avalanche @ Boston Bruins,Colorado Avalanche ML,-120,0.569,0.522,0.047,W,0.833,Colorado Avalanche 6 - Boston Bruins 3
+2026-12-01,v3,Colorado Avalanche @ Boston Bruins,Over 6.0,-102,0.541,0.483,0.058,W,0.98,Colorado Avalanche 6 - Boston Bruins 3
+2026-12-01,v3,Dallas Stars @ Seattle Kraken,Seattle Kraken ML,165,0.425,0.361,0.063,L,-1.0,Dallas Stars 4 - Seattle Kraken 2
+2026-12-01,v3,Dallas Stars @ Seattle Kraken,Under 6.0,-118,0.559,0.517,0.042,P,0.0,Dallas Stars 4 - Seattle Kraken 2
+2026-12-01,v3,Minnesota Wild @ Anaheim Ducks,Minnesota Wild ML,-150,0.621,0.574,0.047,W,0.667,Minnesota Wild 5 - Anaheim Ducks 4 OT
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
