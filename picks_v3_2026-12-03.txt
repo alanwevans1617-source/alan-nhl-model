@@ -38,3 +38,30 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   New York Islanders at Philadelphia Flyers: Ilya Sorokin (+0.09 goals/gm) vs Joseph Woll (+0.01 goals/gm); expected total 5.87
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Colorado Avalanche: Martin Necas (Out, No. 2 F), Nathan MacKinnon (Injured Reserve, No. 1 F)
+
+Locked 06:19 PM ET: Chicago Blackhawks at Nashville Predators (08:00 PM); Buffalo Sabres at Calgary Flames (08:00 PM); Washington Capitals at Edmonton Oilers (08:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Chicago Blackhawks @ Nashville Predators Nashville Predators ML  -200    0.636   0.639 -0.003       -0.047       0.00
+Chicago Blackhawks @ Nashville Predators  Chicago Blackhawks ML   165    0.364   0.361  0.003       -0.035       0.00
+Chicago Blackhawks @ Nashville Predators               Over 6.0  -105    0.482   0.489 -0.007       -0.059       0.00
+Chicago Blackhawks @ Nashville Predators              Under 6.0  -115    0.518   0.511  0.007       -0.031       0.00
+         Buffalo Sabres @ Calgary Flames      Calgary Flames ML   130    0.436   0.417  0.019        0.003       0.00
+         Buffalo Sabres @ Calgary Flames      Buffalo Sabres ML  -155    0.564   0.583 -0.019       -0.072       0.00
+         Buffalo Sabres @ Calgary Flames               Over 6.5   100    0.468   0.478 -0.010       -0.064       0.00
+         Buffalo Sabres @ Calgary Flames              Under 6.5  -120    0.532   0.522  0.010       -0.025       0.00
+   Washington Capitals @ Edmonton Oilers     Edmonton Oilers ML  -120    0.538   0.522  0.016       -0.014       0.00
+   Washington Capitals @ Edmonton Oilers Washington Capitals ML   100    0.462   0.478 -0.016       -0.076       0.00
+   Washington Capitals @ Edmonton Oilers               Over 6.5  -110    0.531   0.500  0.031        0.014       0.39
+   Washington Capitals @ Edmonton Oilers              Under 6.5  -110    0.469   0.500 -0.031       -0.105       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Chicago Blackhawks at Nashville Predators: Spencer Knight (+0.04 goals/gm) vs Juuse Saros (+0.10 goals/gm); expected total 6.07
+  Buffalo Sabres at Calgary Flames: Ukko-Pekka Luukkonen, Likely (-0.04 goals/gm) vs Dustin Wolf (-0.08 goals/gm); expected total 6.32
+  Washington Capitals at Edmonton Oilers: Logan Thompson (-0.00 goals/gm) vs Devon Levi (-0.01 goals/gm); expected total 6.72
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
