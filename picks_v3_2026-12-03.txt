@@ -1,0 +1,40 @@
+
+Locked 04:36 PM ET: Florida Panthers at Toronto Maple Leafs (07:00 PM); New Jersey Devils at Ottawa Senators (07:00 PM); Colorado Avalanche at Detroit Red Wings (07:00 PM); San Jose Sharks at New York Rangers (07:00 PM); Columbus Blue Jackets at Carolina Hurricanes (07:00 PM); New York Islanders at Philadelphia Flyers (07:30 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     Florida Panthers @ Toronto Maple Leafs   Toronto Maple Leafs ML   130    0.437   0.417  0.019        0.004       0.00
+     Florida Panthers @ Toronto Maple Leafs      Florida Panthers ML  -155    0.563   0.583 -0.019       -0.073       0.00
+     Florida Panthers @ Toronto Maple Leafs                 Over 6.0  -120    0.551   0.522  0.029        0.009       0.00
+     Florida Panthers @ Toronto Maple Leafs                Under 6.0   100    0.449   0.478 -0.029       -0.101       0.00
+        New Jersey Devils @ Ottawa Senators       Ottawa Senators ML  -145    0.540   0.566 -0.025       -0.087       0.00
+        New Jersey Devils @ Ottawa Senators     New Jersey Devils ML   120    0.460   0.434  0.025        0.012       0.00
+        New Jersey Devils @ Ottawa Senators                 Over 5.5  -115    0.539   0.511  0.028        0.007       0.00
+        New Jersey Devils @ Ottawa Senators                Under 5.5  -105    0.461   0.489 -0.028       -0.099       0.00
+     Colorado Avalanche @ Detroit Red Wings     Detroit Red Wings ML   120    0.419   0.434 -0.016       -0.079       0.00
+     Colorado Avalanche @ Detroit Red Wings    Colorado Avalanche ML  -145    0.581   0.566  0.016       -0.018       0.00
+     Colorado Avalanche @ Detroit Red Wings                 Over 6.0  -102    0.500   0.483  0.018       -0.009       0.00
+     Colorado Avalanche @ Detroit Red Wings                Under 6.0  -118    0.500   0.517 -0.018       -0.077       0.00
+         San Jose Sharks @ New York Rangers      New York Rangers ML  -175    0.621   0.609  0.011       -0.025       0.00
+         San Jose Sharks @ New York Rangers       San Jose Sharks ML   145    0.379   0.391 -0.011       -0.071       0.00
+         San Jose Sharks @ New York Rangers                 Over 6.5   100    0.463   0.478 -0.015       -0.074       0.00
+         San Jose Sharks @ New York Rangers                Under 6.5  -120    0.537   0.522  0.015       -0.016       0.00
+Columbus Blue Jackets @ Carolina Hurricanes   Carolina Hurricanes ML  -300    0.744   0.718  0.025       -0.009       0.00
+Columbus Blue Jackets @ Carolina Hurricanes Columbus Blue Jackets ML   240    0.256   0.282 -0.025       -0.128       0.00
+Columbus Blue Jackets @ Carolina Hurricanes                 Over 6.0  -105    0.521   0.489  0.032        0.017       0.45
+Columbus Blue Jackets @ Carolina Hurricanes                Under 6.0  -115    0.479   0.511 -0.032       -0.104       0.00
+   New York Islanders @ Philadelphia Flyers   Philadelphia Flyers ML  -110    0.507   0.500  0.007       -0.031       0.00
+   New York Islanders @ Philadelphia Flyers    New York Islanders ML  -110    0.493   0.500 -0.007       -0.060       0.00
+   New York Islanders @ Philadelphia Flyers                 Over 6.0  -102    0.444   0.483 -0.038       -0.120       0.00
+   New York Islanders @ Philadelphia Flyers                Under 6.0  -118    0.556   0.517  0.038        0.027       0.79
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Florida Panthers at Toronto Maple Leafs: Jacob Markstrom (+0.04 goals/gm) vs Sergei Bobrovsky (-0.05 goals/gm); expected total 6.45
+  New Jersey Devils at Ottawa Senators: Connor Hellebuyck, Likely (+0.09 goals/gm) vs Linus Ullmark (+0.19 goals/gm); expected total 6.07
+  Colorado Avalanche at Detroit Red Wings: Scott Wedgewood (-0.10 goals/gm) vs Daniil Tarasov (+0.21 goals/gm); expected total 6.17
+  San Jose Sharks at New York Rangers: Alex Nedeljkovic (-0.00 goals/gm) vs Dylan Garand (+0.01 goals/gm); expected total 6.29
+  Columbus Blue Jackets at Carolina Hurricanes: Jet Greaves (-0.10 goals/gm) vs Pyotr Kochetkov, Likely (+0.11 goals/gm); expected total 6.29
+  New York Islanders at Philadelphia Flyers: Ilya Sorokin (+0.09 goals/gm) vs Joseph Woll (+0.01 goals/gm); expected total 5.87
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Colorado Avalanche: Martin Necas (Out, No. 2 F), Nathan MacKinnon (Injured Reserve, No. 1 F)
