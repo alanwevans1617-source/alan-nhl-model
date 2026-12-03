@@ -19,3 +19,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Out, No. 3 F)
 Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
+
+Locked 08:12 PM ET: Winnipeg Jets at Utah Mammoth (09:30 PM)
+                        game              bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Winnipeg Jets @ Utah Mammoth  Utah Mammoth ML  -125    0.530   0.532 -0.003       -0.046       0.00
+Winnipeg Jets @ Utah Mammoth Winnipeg Jets ML   105    0.470   0.468  0.003       -0.036       0.00
+Winnipeg Jets @ Utah Mammoth         Over 6.0  -120    0.564   0.522  0.042        0.034       1.01
+Winnipeg Jets @ Utah Mammoth        Under 6.0   100    0.436   0.478 -0.042       -0.128       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Winnipeg Jets at Utah Mammoth: Stuart Skinner, Likely (+0.01 goals/gm) vs Karel Vejmelka, Likely (-0.06 goals/gm); expected total 6.53
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Utah Mammoth: Mikhail Sergachev (Injured Reserve, No. 1 D)

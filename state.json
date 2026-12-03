@@ -92,11 +92,12 @@
     ],
     "2026-12-02": [
       "Tampa Bay Lightning @ Montreal Canadiens",
-      "Pittsburgh Penguins @ St. Louis Blues"
+      "Pittsburgh Penguins @ St. Louis Blues",
+      "Winnipeg Jets @ Utah Mammoth"
     ]
   },
   "morning_done": "2026-12-02",
-  "odds_credits_remaining": "490",
+  "odds_credits_remaining": "488",
   "odds_pulls": {
     "2026-11-22": 4,
     "2026-11-23": 2,
@@ -107,6 +108,6 @@
     "2026-11-29": 2,
     "2026-11-30": 3,
     "2026-12-01": 3,
-    "2026-12-02": 1
+    "2026-12-02": 2
   }
 }
