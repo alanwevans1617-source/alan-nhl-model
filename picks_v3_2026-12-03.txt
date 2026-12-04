@@ -65,3 +65,29 @@ Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.co
 Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+
+Locked 08:30 PM ET: Dallas Stars at Seattle Kraken (10:00 PM); Utah Mammoth at Vegas Golden Knights (10:00 PM); Minnesota Wild at Los Angeles Kings (10:00 PM)
+                               game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+      Dallas Stars @ Seattle Kraken       Seattle Kraken ML   185    0.453   0.336  0.117        0.291       2.00
+      Dallas Stars @ Seattle Kraken         Dallas Stars ML  -225    0.547   0.664 -0.117       -0.210       0.00
+      Dallas Stars @ Seattle Kraken                Over 6.0  -115    0.494   0.511 -0.016       -0.076       0.00
+      Dallas Stars @ Seattle Kraken               Under 6.0  -105    0.506   0.489  0.016       -0.013       0.00
+Utah Mammoth @ Vegas Golden Knights Vegas Golden Knights ML  -185    0.562   0.622 -0.061       -0.134       0.00
+Utah Mammoth @ Vegas Golden Knights         Utah Mammoth ML   154    0.438   0.378  0.061        0.113       1.83
+Utah Mammoth @ Vegas Golden Knights                Over 6.5  -110    0.517   0.500  0.017       -0.013       0.00
+Utah Mammoth @ Vegas Golden Knights               Under 6.5  -110    0.483   0.500 -0.017       -0.078       0.00
+ Minnesota Wild @ Los Angeles Kings    Los Angeles Kings ML   125    0.390   0.426 -0.036       -0.123       0.00
+ Minnesota Wild @ Los Angeles Kings       Minnesota Wild ML  -150    0.610   0.574  0.036        0.017       0.64
+ Minnesota Wild @ Los Angeles Kings                Over 6.0  -110    0.443   0.500 -0.057       -0.154       0.00
+ Minnesota Wild @ Los Angeles Kings               Under 6.0  -110    0.557   0.500  0.057        0.063       1.72
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Dallas Stars at Seattle Kraken: Casey DeSmith (-0.11 goals/gm) vs Nikke Kokko, Likely, no stats (+0.00 goals/gm); expected total 6.14
+  Utah Mammoth at Vegas Golden Knights: Sebastian Cossa, Unconfirmed (-0.08 goals/gm) vs Adin Hill (+0.03 goals/gm); expected total 6.62
+  Minnesota Wild at Los Angeles Kings: Jesper Wallstedt (+0.15 goals/gm) vs Darcy Kuemper, Likely (-0.05 goals/gm); expected total 5.87
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Seattle Kraken: Bobby McMann (Injured Reserve, No. 3 F)
+Key players out, Utah Mammoth: Mikhail Sergachev (Injured Reserve, No. 1 D)
