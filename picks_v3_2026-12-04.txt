@@ -27,3 +27,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Chicago Blackhawks at St. Louis Blues: Drew Commesso, Likely (+0.07 goals/gm) vs Joel Hofer (+0.14 goals/gm); expected total 6.04
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
+
+Locked 06:47 PM ET: Buffalo Sabres at Vancouver Canucks (09:00 PM)
+                              game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Buffalo Sabres @ Vancouver Canucks Vancouver Canucks ML   155    0.370   0.374 -0.005       -0.057        0.0
+Buffalo Sabres @ Vancouver Canucks    Buffalo Sabres ML  -190    0.630   0.626  0.005       -0.038        0.0
+Buffalo Sabres @ Vancouver Canucks             Over 6.5  -120    0.518   0.522 -0.004       -0.050        0.0
+Buffalo Sabres @ Vancouver Canucks            Under 6.5   100    0.482   0.478  0.004       -0.036        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Buffalo Sabres at Vancouver Canucks: Colten Ellis, Likely (+0.02 goals/gm) vs Leevi Merilainen, Likely, no stats (+0.06 goals/gm); expected total 6.64
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Vancouver Canucks: Zeev Buium (Out, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F), Elias Pettersson (Injured Reserve, No. 1 F)

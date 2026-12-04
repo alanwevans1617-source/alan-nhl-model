@@ -95,11 +95,12 @@
     ],
     "2026-12-04": [
       "San Jose Sharks @ New York Islanders",
-      "Chicago Blackhawks @ St. Louis Blues"
+      "Chicago Blackhawks @ St. Louis Blues",
+      "Buffalo Sabres @ Vancouver Canucks"
     ]
   },
   "morning_done": "2026-12-04",
-  "odds_credits_remaining": "478",
+  "odds_credits_remaining": "476",
   "odds_pulls": {
     "2026-11-24": 1,
     "2026-11-25": 3,
@@ -110,6 +111,6 @@
     "2026-12-01": 3,
     "2026-12-02": 2,
     "2026-12-03": 3,
-    "2026-12-04": 2
+    "2026-12-04": 3
   }
 }
