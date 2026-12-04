@@ -94,11 +94,12 @@
       "Minnesota Wild @ Los Angeles Kings"
     ],
     "2026-12-04": [
-      "San Jose Sharks @ New York Islanders"
+      "San Jose Sharks @ New York Islanders",
+      "Chicago Blackhawks @ St. Louis Blues"
     ]
   },
   "morning_done": "2026-12-04",
-  "odds_credits_remaining": "480",
+  "odds_credits_remaining": "478",
   "odds_pulls": {
     "2026-11-24": 1,
     "2026-11-25": 3,
@@ -109,6 +110,6 @@
     "2026-12-01": 3,
     "2026-12-02": 2,
     "2026-12-03": 3,
-    "2026-12-04": 1
+    "2026-12-04": 2
   }
 }

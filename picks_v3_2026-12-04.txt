@@ -12,3 +12,18 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   San Jose Sharks at New York Islanders: Yaroslav Askarov (+0.02 goals/gm) vs Semyon Varlamov (+0.06 goals/gm); expected total 6.38
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 05:46 PM ET: Chicago Blackhawks at St. Louis Blues (08:00 PM)
+                                game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Chicago Blackhawks @ St. Louis Blues    St. Louis Blues ML  -295    0.641   0.711 -0.070       -0.141       0.00
+Chicago Blackhawks @ St. Louis Blues Chicago Blackhawks ML   230    0.359   0.289  0.070        0.183       1.99
+Chicago Blackhawks @ St. Louis Blues              Over 6.0  -115    0.475   0.511 -0.036       -0.112       0.00
+Chicago Blackhawks @ St. Louis Blues             Under 6.0  -105    0.525   0.489  0.036        0.025       0.67
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Chicago Blackhawks at St. Louis Blues: Drew Commesso, Likely (+0.07 goals/gm) vs Joel Hofer (+0.14 goals/gm); expected total 6.04
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
