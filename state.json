@@ -105,11 +105,12 @@
       "Tampa Bay Lightning @ Ottawa Senators",
       "Colorado Avalanche @ New York Rangers",
       "Toronto Maple Leafs @ Carolina Hurricanes",
-      "Winnipeg Jets @ Vegas Golden Knights"
+      "Winnipeg Jets @ Vegas Golden Knights",
+      "Philadelphia Flyers @ Minnesota Wild"
     ]
   },
   "morning_done": "2026-12-05",
-  "odds_credits_remaining": "466",
+  "odds_credits_remaining": "464",
   "odds_pulls": {
     "2026-11-25": 3,
     "2026-11-27": 5,
@@ -120,6 +121,6 @@
     "2026-12-02": 2,
     "2026-12-03": 3,
     "2026-12-04": 4,
-    "2026-12-05": 4
+    "2026-12-05": 5
   }
 }

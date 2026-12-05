@@ -87,3 +87,17 @@ Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Ha
 Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
 Key players out, Carolina Hurricanes: Andrei Svechnikov (Out, No. 3 F)
 Key players out, Vegas Golden Knights: Mark Stone (Out, No. 3 F)
+
+Locked 06:20 PM ET: Philadelphia Flyers at Minnesota Wild (08:00 PM)
+                                game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Philadelphia Flyers @ Minnesota Wild      Minnesota Wild ML  -200    0.623   0.639 -0.016       -0.066        0.0
+Philadelphia Flyers @ Minnesota Wild Philadelphia Flyers ML   165    0.377   0.361  0.016       -0.000        0.0
+Philadelphia Flyers @ Minnesota Wild               Over 6.0  -110    0.499   0.500 -0.001       -0.047        0.0
+Philadelphia Flyers @ Minnesota Wild              Under 6.0  -110    0.501   0.500  0.001       -0.044        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Philadelphia Flyers at Minnesota Wild: Joseph Woll (-0.00 goals/gm) vs Filip Gustavsson, Likely (-0.13 goals/gm); expected total 6.17
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
