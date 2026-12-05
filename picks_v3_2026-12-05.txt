@@ -54,3 +54,36 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+
+Locked 05:22 PM ET: Tampa Bay Lightning at Ottawa Senators (07:00 PM); Colorado Avalanche at New York Rangers (07:00 PM); Toronto Maple Leafs at Carolina Hurricanes (07:00 PM); Winnipeg Jets at Vegas Golden Knights (07:00 PM)
+                                     game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+    Tampa Bay Lightning @ Ottawa Senators      Ottawa Senators ML  -160    0.529   0.591 -0.062       -0.140       0.00
+    Tampa Bay Lightning @ Ottawa Senators  Tampa Bay Lightning ML   135    0.471   0.409  0.062        0.107       1.98
+    Tampa Bay Lightning @ Ottawa Senators                Over 5.5   100    0.523   0.478  0.045        0.046       1.16
+    Tampa Bay Lightning @ Ottawa Senators               Under 5.5  -120    0.477   0.522 -0.045       -0.126       0.00
+    Colorado Avalanche @ New York Rangers     New York Rangers ML   130    0.417   0.417  0.000       -0.040       0.00
+    Colorado Avalanche @ New York Rangers   Colorado Avalanche ML  -155    0.583   0.583 -0.000       -0.042       0.00
+    Colorado Avalanche @ New York Rangers                Over 6.0  -115    0.546   0.511  0.035        0.020       0.57
+    Colorado Avalanche @ New York Rangers               Under 6.0  -105    0.454   0.489 -0.035       -0.113       0.00
+Toronto Maple Leafs @ Carolina Hurricanes  Carolina Hurricanes ML  -275    0.721   0.701  0.020       -0.017       0.00
+Toronto Maple Leafs @ Carolina Hurricanes  Toronto Maple Leafs ML   220    0.279   0.299 -0.020       -0.106       0.00
+Toronto Maple Leafs @ Carolina Hurricanes                Over 6.5  -110    0.503   0.500  0.003       -0.039       0.00
+Toronto Maple Leafs @ Carolina Hurricanes               Under 6.5  -110    0.497   0.500 -0.003       -0.052       0.00
+     Winnipeg Jets @ Vegas Golden Knights Vegas Golden Knights ML  -160    0.573   0.591 -0.018       -0.069       0.00
+     Winnipeg Jets @ Vegas Golden Knights        Winnipeg Jets ML   135    0.427   0.409  0.018        0.004       0.00
+     Winnipeg Jets @ Vegas Golden Knights                Over 6.5   100    0.487   0.478  0.009       -0.026       0.00
+     Winnipeg Jets @ Vegas Golden Knights               Under 6.5  -120    0.513   0.522 -0.009       -0.059       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Tampa Bay Lightning at Ottawa Senators: Andrei Vasilevskiy, Unconfirmed (+0.06 goals/gm) vs Linus Ullmark (+0.16 goals/gm); expected total 5.98
+  Colorado Avalanche at New York Rangers: Scott Wedgewood (-0.06 goals/gm) vs Joonas Korpisalo (+0.03 goals/gm); expected total 6.42
+  Toronto Maple Leafs at Carolina Hurricanes: Anthony Stolarz (+0.04 goals/gm) vs Brandon Bussi, Likely (-0.00 goals/gm); expected total 6.56
+  Winnipeg Jets at Vegas Golden Knights: Stuart Skinner, Unconfirmed (+0.00 goals/gm) vs Carter Hart, Unconfirmed (-0.02 goals/gm); expected total 6.44
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
+Key players out, Carolina Hurricanes: Andrei Svechnikov (Out, No. 3 F)
+Key players out, Vegas Golden Knights: Mark Stone (Out, No. 3 F)
