@@ -1,8 +1,5 @@
 {
   "locked": {
-    "2026-11-24": [
-      "Vegas Golden Knights @ Edmonton Oilers"
-    ],
     "2026-11-25": [
       "Winnipeg Jets @ Boston Bruins",
       "New York Rangers @ Buffalo Sabres",
@@ -98,12 +95,15 @@
       "Chicago Blackhawks @ St. Louis Blues",
       "Buffalo Sabres @ Vancouver Canucks",
       "Seattle Kraken @ Anaheim Ducks"
+    ],
+    "2026-12-05": [
+      "Detroit Red Wings @ Boston Bruins",
+      "Florida Panthers @ Montreal Canadiens"
     ]
   },
   "morning_done": "2026-12-05",
-  "odds_credits_remaining": "474",
+  "odds_credits_remaining": "472",
   "odds_pulls": {
-    "2026-11-24": 1,
     "2026-11-25": 3,
     "2026-11-27": 5,
     "2026-11-28": 6,
@@ -112,6 +112,7 @@
     "2026-12-01": 3,
     "2026-12-02": 2,
     "2026-12-03": 3,
-    "2026-12-04": 4
+    "2026-12-04": 4,
+    "2026-12-05": 1
   }
 }
