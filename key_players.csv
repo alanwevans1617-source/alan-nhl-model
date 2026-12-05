@@ -25,10 +25,10 @@ Carolina Hurricanes,Sebastian Aho,sebastianaho,F,1,C,28,19.8
 Carolina Hurricanes,Jackson Blake,jacksonblake,F,2,R,28,18.0
 Carolina Hurricanes,Andrei Svechnikov,andreisvechnikov,F,3,R,27,17.3
 Chicago Blackhawks,Bowen Byram,bowenbyram,D,1,D,6,24.7
-Chicago Blackhawks,Alex Vlasic,alexvlasic,D,2,D,29,22.2
+Chicago Blackhawks,Alex Vlasic,alexvlasic,D,2,D,30,22.3
 Chicago Blackhawks,Connor Bedard,connorbedard,F,1,C,15,20.1
-Chicago Blackhawks,Frank Nazar,franknazar,F,2,C,27,18.3
-Chicago Blackhawks,Roman Kantserov,romankantserov,F,3,R,29,18.2
+Chicago Blackhawks,Frank Nazar,franknazar,F,2,C,28,18.3
+Chicago Blackhawks,Roman Kantserov,romankantserov,F,3,R,30,18.2
 Colorado Avalanche,Cale Makar,calemakar,D,1,D,24,23.0
 Colorado Avalanche,Devon Toews,devontoews,D,2,D,28,22.3
 Colorado Avalanche,Nathan MacKinnon,nathanmackinnon,F,1,C,20,20.2
@@ -84,11 +84,11 @@ New Jersey Devils,Brett Pesce,brettpesce,D,2,D,27,21.3
 New Jersey Devils,Jack Hughes,jackhughes,F,1,C,29,20.8
 New Jersey Devils,Nico Hischier,nicohischier,F,2,C,29,18.2
 New Jersey Devils,Timo Meier,timomeier,F,3,R,29,17.1
-New York Islanders,Matthew Schaefer,matthewschaefer,D,1,D,28,26.7
-New York Islanders,Logan Stanley,loganstanley,D,2,D,26,20.9
-New York Islanders,Bo Horvat,bohorvat,F,1,C,28,20.8
-New York Islanders,Simon Holmstrom,simonholmstrom,F,2,R,28,18.1
-New York Islanders,Mathew Barzal,mathewbarzal,F,3,C,10,17.7
+New York Islanders,Matthew Schaefer,matthewschaefer,D,1,D,29,26.8
+New York Islanders,Logan Stanley,loganstanley,D,2,D,27,20.6
+New York Islanders,Bo Horvat,bohorvat,F,1,C,29,20.8
+New York Islanders,Simon Holmstrom,simonholmstrom,F,2,R,29,18.0
+New York Islanders,Mathew Barzal,mathewbarzal,F,3,C,11,17.6
 New York Rangers,Adam Fox,adamfox,D,1,D,28,22.8
 New York Rangers,Vladislav Gavrikov,vladislavgavrikov,D,2,D,28,21.2
 New York Rangers,Mika Zibanejad,mikazibanejad,F,1,C,28,20.4
@@ -109,21 +109,21 @@ Pittsburgh Penguins,Kris Letang,krisletang,D,2,D,28,20.0
 Pittsburgh Penguins,Rickard Rakell,rickardrakell,F,1,R,27,19.7
 Pittsburgh Penguins,Sidney Crosby,sidneycrosby,F,2,C,28,19.6
 Pittsburgh Penguins,Evgeni Malkin,evgenimalkin,F,3,C,24,17.9
-San Jose Sharks,Jacob Trouba,jacobtrouba,D,1,D,27,22.0
-San Jose Sharks,Darnell Nurse,darnellnurse,D,2,D,30,21.3
-San Jose Sharks,Macklin Celebrini,macklincelebrini,F,1,C,29,22.6
-San Jose Sharks,Alexander Wennberg,alexanderwennberg,F,2,C,19,19.7
-San Jose Sharks,Will Smith,willsmith,F,3,C,31,18.9
+San Jose Sharks,Jacob Trouba,jacobtrouba,D,1,D,28,21.9
+San Jose Sharks,Darnell Nurse,darnellnurse,D,2,D,31,21.4
+San Jose Sharks,Macklin Celebrini,macklincelebrini,F,1,C,30,22.6
+San Jose Sharks,Alexander Wennberg,alexanderwennberg,F,2,C,20,19.6
+San Jose Sharks,Will Smith,willsmith,F,3,C,32,18.8
 Seattle Kraken,Brandon Montour,brandonmontour,D,1,D,25,24.4
 Seattle Kraken,Vince Dunn,vincedunn,D,2,D,26,22.6
 Seattle Kraken,Matty Beniers,mattybeniers,F,1,C,26,18.4
 Seattle Kraken,Chandler Stephenson,chandlerstephenson,F,2,C,26,18.0
 Seattle Kraken,Bobby McMann,bobbymcmann,F,3,C,24,16.7
-St. Louis Blues,Philip Broberg,philipbroberg,D,1,D,28,25.0
-St. Louis Blues,Colton Parayko,coltonparayko,D,2,D,26,20.7
-St. Louis Blues,Robert Thomas,robertthomas,F,1,C,28,20.3
-St. Louis Blues,Jimmy Snuggerud,jimmysnuggerud,F,2,R,25,17.9
-St. Louis Blues,Dylan Holloway,dylanholloway,F,3,L,28,17.6
+St. Louis Blues,Philip Broberg,philipbroberg,D,1,D,29,25.0
+St. Louis Blues,Colton Parayko,coltonparayko,D,2,D,27,20.7
+St. Louis Blues,Robert Thomas,robertthomas,F,1,C,29,20.3
+St. Louis Blues,Jimmy Snuggerud,jimmysnuggerud,F,2,R,26,18.0
+St. Louis Blues,Dylan Holloway,dylanholloway,F,3,L,29,17.5
 Tampa Bay Lightning,John Carlson,johncarlson,D,1,D,27,19.6
 Tampa Bay Lightning,J.J. Moser,jjmoser,D,2,D,27,18.9
 Tampa Bay Lightning,Jake Guentzel,jakeguentzel,F,1,C,27,21.2
