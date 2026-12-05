@@ -42,3 +42,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Buffalo Sabres at Vancouver Canucks: Colten Ellis, Likely (+0.02 goals/gm) vs Leevi Merilainen, Likely, no stats (+0.06 goals/gm); expected total 6.64
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Vancouver Canucks: Zeev Buium (Out, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F), Elias Pettersson (Injured Reserve, No. 1 F)
+
+Locked 08:14 PM ET: Seattle Kraken at Anaheim Ducks (10:00 PM)
+                          game               bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Seattle Kraken @ Anaheim Ducks  Anaheim Ducks ML  -210    0.546   0.647 -0.101       -0.195       0.00
+Seattle Kraken @ Anaheim Ducks Seattle Kraken ML   170    0.454   0.353  0.101        0.227       2.00
+Seattle Kraken @ Anaheim Ducks          Over 6.5  -130    0.578   0.537  0.042        0.023       0.75
+Seattle Kraken @ Anaheim Ducks         Under 6.5   105    0.422   0.463 -0.042       -0.135       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Seattle Kraken at Anaheim Ducks: Joey Daccord, Likely (+0.00 goals/gm) vs Lukas Dostal (-0.12 goals/gm); expected total 7.03
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Seattle Kraken: Bobby McMann (Injured Reserve, No. 3 F)
