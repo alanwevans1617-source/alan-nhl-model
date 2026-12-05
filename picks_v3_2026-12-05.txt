@@ -33,3 +33,24 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Columbus Blue Jackets at Nashville Predators: Cam Talbot (+0.11 goals/gm) vs Juuse Saros, Unconfirmed (+0.11 goals/gm); expected total 5.83
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 01:22 PM ET: New Jersey Devils at Pittsburgh Penguins (03:00 PM); Washington Capitals at Calgary Flames (03:30 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+New Jersey Devils @ Pittsburgh Penguins Pittsburgh Penguins ML   115    0.408   0.447 -0.039       -0.122       0.00
+New Jersey Devils @ Pittsburgh Penguins   New Jersey Devils ML  -135    0.592   0.553  0.039        0.030       1.00
+New Jersey Devils @ Pittsburgh Penguins               Over 6.5  -120    0.524   0.522  0.002       -0.040       0.00
+New Jersey Devils @ Pittsburgh Penguins              Under 6.5   100    0.476   0.478 -0.002       -0.047       0.00
+   Washington Capitals @ Calgary Flames      Calgary Flames ML   135    0.447   0.409  0.038        0.051       0.94
+   Washington Capitals @ Calgary Flames Washington Capitals ML  -160    0.553   0.591 -0.038       -0.102       0.00
+   Washington Capitals @ Calgary Flames               Over 6.5   100    0.479   0.478  0.001       -0.041       0.00
+   Washington Capitals @ Calgary Flames              Under 6.5  -120    0.521   0.522 -0.001       -0.045       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New Jersey Devils at Pittsburgh Penguins: Connor Hellebuyck, Unconfirmed (+0.11 goals/gm) vs Arturs Silovs (-0.03 goals/gm); expected total 6.67
+  Washington Capitals at Calgary Flames: Logan Thompson, Unconfirmed (-0.00 goals/gm) vs Devin Cooley (+0.12 goals/gm); expected total 6.39
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
