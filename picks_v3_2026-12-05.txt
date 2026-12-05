@@ -19,3 +19,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Boston Bruins: David Pastrnak (Injured Reserve, No. 1 F), Hampus Lindholm (Injured Reserve, No. 2 D)
 Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
+
+Locked 12:26 PM ET: Columbus Blue Jackets at Nashville Predators (02:00 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Columbus Blue Jackets @ Nashville Predators   Nashville Predators ML  -140    0.584   0.560  0.024        0.001        0.0
+Columbus Blue Jackets @ Nashville Predators Columbus Blue Jackets ML   118    0.416   0.440 -0.024       -0.093        0.0
+Columbus Blue Jackets @ Nashville Predators                 Over 6.0  -115    0.436   0.511 -0.075       -0.186        0.0
+Columbus Blue Jackets @ Nashville Predators                Under 6.0  -105    0.564   0.489  0.075        0.102        2.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Columbus Blue Jackets at Nashville Predators: Cam Talbot (+0.11 goals/gm) vs Juuse Saros, Unconfirmed (+0.11 goals/gm); expected total 5.83
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
