@@ -47,3 +47,23 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
 Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
+
+Locked 06:22 PM ET: Winnipeg Jets at Anaheim Ducks (08:00 PM); Buffalo Sabres at Seattle Kraken (08:00 PM)
+                           game               bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+  Winnipeg Jets @ Anaheim Ducks  Anaheim Ducks ML  -155    0.482   0.583 -0.101       -0.208       0.00
+  Winnipeg Jets @ Anaheim Ducks  Winnipeg Jets ML   130    0.518   0.417  0.101        0.192       2.00
+  Winnipeg Jets @ Anaheim Ducks          Over 6.5  -130    0.587   0.543  0.044        0.038       1.23
+  Winnipeg Jets @ Anaheim Ducks         Under 6.5   110    0.413   0.457 -0.044       -0.132       0.00
+Buffalo Sabres @ Seattle Kraken Seattle Kraken ML   140    0.440   0.401  0.039        0.056       1.00
+Buffalo Sabres @ Seattle Kraken Buffalo Sabres ML  -165    0.560   0.599 -0.039       -0.101       0.00
+Buffalo Sabres @ Seattle Kraken          Over 6.5  -120    0.506   0.522 -0.016       -0.072       0.00
+Buffalo Sabres @ Seattle Kraken         Under 6.5   100    0.494   0.478  0.016       -0.012       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Winnipeg Jets at Anaheim Ducks: Stuart Skinner, Unconfirmed (+0.00 goals/gm) vs Lukas Dostal, Unconfirmed (-0.14 goals/gm); expected total 7.08
+  Buffalo Sabres at Seattle Kraken: Ukko-Pekka Luukkonen, Unconfirmed (+0.03 goals/gm) vs Joey Daccord, Unconfirmed (-0.05 goals/gm); expected total 6.56
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Seattle Kraken: Bobby McMann (Injured Reserve, No. 3 F)

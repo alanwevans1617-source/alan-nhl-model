@@ -98,11 +98,13 @@
       "San Jose Sharks @ Pittsburgh Penguins",
       "Nashville Predators @ St. Louis Blues",
       "Ottawa Senators @ Montreal Canadiens",
-      "Edmonton Oilers @ Chicago Blackhawks"
+      "Edmonton Oilers @ Chicago Blackhawks",
+      "Winnipeg Jets @ Anaheim Ducks",
+      "Buffalo Sabres @ Seattle Kraken"
     ]
   },
   "morning_done": "2026-12-06",
-  "odds_credits_remaining": "456",
+  "odds_credits_remaining": "454",
   "odds_pulls": {
     "2026-11-27": 5,
     "2026-11-28": 6,
@@ -113,6 +115,6 @@
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-05": 6,
-    "2026-12-06": 3
+    "2026-12-06": 4
   }
 }
