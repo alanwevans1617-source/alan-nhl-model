@@ -558,6 +558,13 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-04,v3,Chicago Blackhawks @ St. Louis Blues,Under 6.0,-105,0.525,0.489,0.036,W,0.952,Chicago Blackhawks 0 - St. Louis Blues 3
 2026-12-04,v3,Seattle Kraken @ Anaheim Ducks,Seattle Kraken ML,170,0.454,0.353,0.101,L,-1.0,Seattle Kraken 4 - Anaheim Ducks 7
 2026-12-04,v3,Seattle Kraken @ Anaheim Ducks,Over 6.5,-130,0.578,0.537,0.042,W,0.769,Seattle Kraken 4 - Anaheim Ducks 7
+2026-12-05,v3,Columbus Blue Jackets @ Nashville Predators,Under 6.0,-105,0.564,0.489,0.075,W,0.952,Columbus Blue Jackets 2 - Nashville Predators 1
+2026-12-05,v3,New Jersey Devils @ Pittsburgh Penguins,New Jersey Devils ML,-135,0.592,0.553,0.039,W,0.741,New Jersey Devils 7 - Pittsburgh Penguins 4
+2026-12-05,v3,Washington Capitals @ Calgary Flames,Calgary Flames ML,135,0.447,0.409,0.038,L,-1.0,Washington Capitals 10 - Calgary Flames 3
+2026-12-05,v3,Tampa Bay Lightning @ Ottawa Senators,Tampa Bay Lightning ML,135,0.471,0.409,0.062,L,-1.0,Tampa Bay Lightning 0 - Ottawa Senators 4
+2026-12-05,v3,Tampa Bay Lightning @ Ottawa Senators,Over 5.5,100,0.523,0.478,0.045,L,-1.0,Tampa Bay Lightning 0 - Ottawa Senators 4
+2026-12-05,v3,Colorado Avalanche @ New York Rangers,Over 6.0,-115,0.546,0.511,0.035,W,0.87,Colorado Avalanche 4 - New York Rangers 3 OT
+2026-12-05,v3,Dallas Stars @ Vancouver Canucks,Vancouver Canucks ML,280,0.288,0.253,0.035,L,-1.0,Dallas Stars 5 - Vancouver Canucks 2
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
