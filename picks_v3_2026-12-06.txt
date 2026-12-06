@@ -26,3 +26,24 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Nashville Predators at St. Louis Blues: Justus Annunen, Unconfirmed (-0.07 goals/gm) vs Joel Hofer, Unconfirmed (+0.18 goals/gm); expected total 6.04
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 05:25 PM ET: Ottawa Senators at Montreal Canadiens (07:00 PM); Edmonton Oilers at Chicago Blackhawks (07:00 PM)
+                                game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Ottawa Senators @ Montreal Canadiens Montreal Canadiens ML  -120    0.453   0.522 -0.069       -0.170       0.00
+Ottawa Senators @ Montreal Canadiens    Ottawa Senators ML   100    0.547   0.478  0.069        0.095       2.00
+Ottawa Senators @ Montreal Canadiens              Over 6.0  -105    0.534   0.489  0.044        0.042       1.10
+Ottawa Senators @ Montreal Canadiens             Under 6.0  -115    0.466   0.511 -0.044       -0.128       0.00
+Edmonton Oilers @ Chicago Blackhawks Chicago Blackhawks ML   180    0.381   0.342  0.039        0.068       0.94
+Edmonton Oilers @ Chicago Blackhawks    Edmonton Oilers ML  -220    0.619   0.658 -0.039       -0.100       0.00
+Edmonton Oilers @ Chicago Blackhawks              Over 6.0  -110    0.502   0.500  0.002       -0.041       0.00
+Edmonton Oilers @ Chicago Blackhawks             Under 6.0  -110    0.498   0.500 -0.002       -0.050       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Ottawa Senators at Montreal Canadiens: Samuel Ersson, Likely (-0.14 goals/gm) vs Jakub Dobes (-0.20 goals/gm); expected total 6.36
+  Edmonton Oilers at Chicago Blackhawks: Devon Levi (+0.01 goals/gm) vs Spencer Knight, Likely (+0.00 goals/gm); expected total 6.19
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
+Key players out, Chicago Blackhawks: Connor Bedard (Injured Reserve, No. 1 F), Bowen Byram (Injured Reserve, No. 1 D)
