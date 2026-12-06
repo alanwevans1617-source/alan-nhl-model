@@ -95,11 +95,12 @@
       "Dallas Stars @ Vancouver Canucks"
     ],
     "2026-12-06": [
-      "San Jose Sharks @ Pittsburgh Penguins"
+      "San Jose Sharks @ Pittsburgh Penguins",
+      "Nashville Predators @ St. Louis Blues"
     ]
   },
   "morning_done": "2026-12-06",
-  "odds_credits_remaining": "460",
+  "odds_credits_remaining": "458",
   "odds_pulls": {
     "2026-11-27": 5,
     "2026-11-28": 6,
@@ -110,6 +111,6 @@
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-05": 6,
-    "2026-12-06": 1
+    "2026-12-06": 2
   }
 }
