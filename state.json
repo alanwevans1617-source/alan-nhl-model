@@ -88,11 +88,12 @@
     "2026-12-07": [
       "Colorado Avalanche @ New York Islanders",
       "Columbus Blue Jackets @ Tampa Bay Lightning",
-      "New Jersey Devils @ New York Rangers"
+      "New Jersey Devils @ New York Rangers",
+      "Washington Capitals @ Vancouver Canucks"
     ]
   },
   "morning_done": "2026-12-07",
-  "odds_credits_remaining": "450",
+  "odds_credits_remaining": "448",
   "odds_pulls": {
     "2026-11-28": 6,
     "2026-11-29": 2,
@@ -103,6 +104,6 @@
     "2026-12-04": 4,
     "2026-12-05": 6,
     "2026-12-06": 4,
-    "2026-12-07": 2
+    "2026-12-07": 3
   }
 }

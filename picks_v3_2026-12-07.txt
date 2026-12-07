@@ -34,3 +34,19 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
 Key players out, New Jersey Devils: Brett Pesce (Out, No. 2 D)
+
+Locked 06:36 PM ET: Washington Capitals at Vancouver Canucks (09:00 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Washington Capitals @ Vancouver Canucks   Vancouver Canucks ML   240    0.351   0.282  0.069        0.193       2.00
+Washington Capitals @ Vancouver Canucks Washington Capitals ML  -300    0.649   0.718 -0.069       -0.134       0.00
+Washington Capitals @ Vancouver Canucks               Over 6.5  -125    0.587   0.532  0.054        0.056       1.76
+Washington Capitals @ Vancouver Canucks              Under 6.5   105    0.413   0.468 -0.054       -0.153       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Washington Capitals at Vancouver Canucks: Logan Thompson (-0.01 goals/gm) vs Leevi Merilainen, no stats (+0.08 goals/gm); expected total 7.10
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+Key players out, Vancouver Canucks: Elias Pettersson (Injured Reserve, No. 1 F), Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
