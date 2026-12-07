@@ -13,3 +13,24 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Colorado Avalanche at New York Islanders: Scott Wedgewood, Unconfirmed (-0.06 goals/gm) vs Ilya Sorokin, Likely (+0.11 goals/gm); expected total 6.36
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
+
+Locked 04:36 PM ET: Columbus Blue Jackets at Tampa Bay Lightning (07:00 PM); New Jersey Devils at New York Rangers (07:00 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Columbus Blue Jackets @ Tampa Bay Lightning   Tampa Bay Lightning ML  -135    0.623   0.553  0.071        0.085       2.00
+Columbus Blue Jackets @ Tampa Bay Lightning Columbus Blue Jackets ML   115    0.377   0.447 -0.071       -0.190       0.00
+Columbus Blue Jackets @ Tampa Bay Lightning                 Over 5.5  -105    0.537   0.489  0.047        0.047       1.25
+Columbus Blue Jackets @ Tampa Bay Lightning                Under 5.5  -115    0.463   0.511 -0.047       -0.133       0.00
+       New Jersey Devils @ New York Rangers      New York Rangers ML   125    0.443   0.426  0.017       -0.004       0.00
+       New Jersey Devils @ New York Rangers     New Jersey Devils ML  -150    0.557   0.574 -0.017       -0.071       0.00
+       New Jersey Devils @ New York Rangers                 Over 6.0  -115    0.515   0.511  0.004       -0.037       0.00
+       New Jersey Devils @ New York Rangers                Under 6.0  -105    0.485   0.489 -0.004       -0.053       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Columbus Blue Jackets at Tampa Bay Lightning: Jet Greaves (-0.06 goals/gm) vs Andrei Vasilevskiy, Likely (+0.05 goals/gm); expected total 6.05
+  New Jersey Devils at New York Rangers: Connor Hellebuyck (+0.11 goals/gm) vs Joonas Korpisalo (+0.03 goals/gm); expected total 6.25
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, New Jersey Devils: Brett Pesce (Out, No. 2 D)
