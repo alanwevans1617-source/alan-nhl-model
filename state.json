@@ -82,11 +82,14 @@
       "Boston Bruins @ Florida Panthers",
       "New York Rangers @ Carolina Hurricanes",
       "Philadelphia Flyers @ Winnipeg Jets",
-      "Chicago Blackhawks @ Pittsburgh Penguins"
+      "Chicago Blackhawks @ Pittsburgh Penguins",
+      "Colorado Avalanche @ St. Louis Blues",
+      "Nashville Predators @ Calgary Flames",
+      "Edmonton Oilers @ Minnesota Wild"
     ]
   },
   "morning_done": "2026-12-08",
-  "odds_credits_remaining": "446",
+  "odds_credits_remaining": "444",
   "odds_pulls": {
     "2026-11-29": 2,
     "2026-11-30": 3,
@@ -97,6 +100,6 @@
     "2026-12-05": 6,
     "2026-12-06": 4,
     "2026-12-07": 3,
-    "2026-12-08": 1
+    "2026-12-08": 2
   }
 }
