@@ -1,0 +1,43 @@
+
+Locked 04:44 PM ET: Vegas Golden Knights at Montreal Canadiens (07:00 PM); Anaheim Ducks at Ottawa Senators (07:00 PM); Boston Bruins at Florida Panthers (07:00 PM); New York Rangers at Carolina Hurricanes (07:00 PM); Philadelphia Flyers at Winnipeg Jets (07:00 PM); Chicago Blackhawks at Pittsburgh Penguins (07:30 PM)
+                                     game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Vegas Golden Knights @ Montreal Canadiens   Montreal Canadiens ML  -110    0.491   0.500 -0.009       -0.063       0.00
+Vegas Golden Knights @ Montreal Canadiens Vegas Golden Knights ML  -110    0.509   0.500  0.009       -0.028       0.00
+Vegas Golden Knights @ Montreal Canadiens                Over 6.0  -110    0.460   0.500 -0.040       -0.122       0.00
+Vegas Golden Knights @ Montreal Canadiens               Under 6.0  -110    0.540   0.500  0.040        0.031       0.85
+          Anaheim Ducks @ Ottawa Senators      Ottawa Senators ML  -200    0.645   0.639  0.007       -0.032       0.00
+          Anaheim Ducks @ Ottawa Senators        Anaheim Ducks ML   165    0.355   0.361 -0.007       -0.060       0.00
+          Anaheim Ducks @ Ottawa Senators                Over 6.5  -105    0.522   0.489  0.033        0.020       0.52
+          Anaheim Ducks @ Ottawa Senators               Under 6.5  -115    0.478   0.511 -0.033       -0.107       0.00
+         Boston Bruins @ Florida Panthers     Florida Panthers ML  -140    0.517   0.560 -0.043       -0.113       0.00
+         Boston Bruins @ Florida Panthers        Boston Bruins ML   118    0.483   0.440  0.043        0.052       1.11
+         Boston Bruins @ Florida Panthers                Over 6.0  -115    0.534   0.511  0.023       -0.002       0.00
+         Boston Bruins @ Florida Panthers               Under 6.0  -105    0.466   0.489 -0.023       -0.090       0.00
+   New York Rangers @ Carolina Hurricanes  Carolina Hurricanes ML  -425    0.705   0.775 -0.070       -0.129       0.00
+   New York Rangers @ Carolina Hurricanes     New York Rangers ML   325    0.295   0.225  0.070        0.253       1.95
+   New York Rangers @ Carolina Hurricanes                Over 6.5  -105    0.480   0.489 -0.009       -0.062       0.00
+   New York Rangers @ Carolina Hurricanes               Under 6.5  -115    0.520   0.511  0.009       -0.029       0.00
+      Philadelphia Flyers @ Winnipeg Jets        Winnipeg Jets ML  -125    0.544   0.532  0.011       -0.021       0.00
+      Philadelphia Flyers @ Winnipeg Jets  Philadelphia Flyers ML   105    0.456   0.468 -0.011       -0.065       0.00
+      Philadelphia Flyers @ Winnipeg Jets                Over 6.0  -102    0.484   0.483  0.002       -0.041       0.00
+      Philadelphia Flyers @ Winnipeg Jets               Under 6.0  -118    0.516   0.517 -0.002       -0.047       0.00
+ Chicago Blackhawks @ Pittsburgh Penguins  Pittsburgh Penguins ML  -220    0.607   0.658 -0.052       -0.118       0.00
+ Chicago Blackhawks @ Pittsburgh Penguins   Chicago Blackhawks ML   180    0.393   0.342  0.052        0.102       1.41
+ Chicago Blackhawks @ Pittsburgh Penguins                Over 6.5   100    0.499   0.478  0.021       -0.001       0.00
+ Chicago Blackhawks @ Pittsburgh Penguins               Under 6.5  -120    0.501   0.522 -0.021       -0.082       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Vegas Golden Knights at Montreal Canadiens: Adin Hill (+0.05 goals/gm) vs Jacob Fowler (+0.18 goals/gm); expected total 5.96
+  Anaheim Ducks at Ottawa Senators: Lukas Dostal, Unconfirmed (-0.13 goals/gm) vs Linus Ullmark (+0.18 goals/gm); expected total 6.67
+  Boston Bruins at Florida Panthers: Jeremy Swayman (+0.05 goals/gm) vs Jacob Markstrom (+0.06 goals/gm); expected total 6.36
+  New York Rangers at Carolina Hurricanes: Dylan Garand (+0.01 goals/gm) vs Pyotr Kochetkov, Likely (+0.12 goals/gm); expected total 6.41
+  Philadelphia Flyers at Winnipeg Jets: Joseph Woll (+0.01 goals/gm) vs Nico Daws (+0.02 goals/gm); expected total 6.09
+  Chicago Blackhawks at Pittsburgh Penguins: Spencer Knight, Likely (+0.01 goals/gm) vs Sergei Murashov (-0.01 goals/gm); expected total 6.52
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Montreal Canadiens: Mike Matheson (Injured Reserve, No. 2 D)
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, New York Rangers: Mika Zibanejad (Injured Reserve, No. 1 F)
+Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
