@@ -572,6 +572,10 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-06,v3,Winnipeg Jets @ Anaheim Ducks,Winnipeg Jets ML,130,0.518,0.417,0.101,L,-1.0,Winnipeg Jets 3 - Anaheim Ducks 4
 2026-12-06,v3,Winnipeg Jets @ Anaheim Ducks,Over 6.5,-130,0.587,0.543,0.044,W,0.769,Winnipeg Jets 3 - Anaheim Ducks 4
 2026-12-06,v3,Buffalo Sabres @ Seattle Kraken,Seattle Kraken ML,140,0.44,0.401,0.039,W,1.4,Buffalo Sabres 3 - Seattle Kraken 5
+2026-12-07,v3,Columbus Blue Jackets @ Tampa Bay Lightning,Tampa Bay Lightning ML,-135,0.623,0.553,0.071,L,-1.0,Columbus Blue Jackets 3 - Tampa Bay Lightning 2 SO
+2026-12-07,v3,Columbus Blue Jackets @ Tampa Bay Lightning,Over 5.5,-105,0.537,0.489,0.047,L,-1.0,Columbus Blue Jackets 3 - Tampa Bay Lightning 2 SO
+2026-12-07,v3,Washington Capitals @ Vancouver Canucks,Vancouver Canucks ML,240,0.351,0.282,0.069,L,-1.0,Washington Capitals 4 - Vancouver Canucks 2
+2026-12-07,v3,Washington Capitals @ Vancouver Canucks,Over 6.5,-125,0.587,0.532,0.054,L,-1.0,Washington Capitals 4 - Vancouver Canucks 2
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2

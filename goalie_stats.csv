@@ -1,11 +1,11 @@
 name,key,team,games,shots,goals,xgoals,gsax,sv_pct,saved_per_game
+Ilya Sorokin,ilyasorokin,New York Islanders,21,609,50,64.88,14.88,0.918,0.251
 Jake Oettinger,jakeoettinger,Dallas Stars,23,513,47,60.72,13.72,0.908,0.246
 Joel Hofer,joelhofer,St. Louis Blues,21,600,48,61.8,13.8,0.92,0.234
 Jacob Fowler,jacobfowler,Montreal Canadiens,19,528,46,59.0,13.0,0.913,0.231
 Jesper Wallstedt,jesperwallstedt,Minnesota Wild,26,679,58,72.18,14.18,0.915,0.229
 Daniil Tarasov,daniiltarasov,Detroit Red Wings,13,314,25,35.6,10.6,0.92,0.219
 Linus Ullmark,linusullmark,Ottawa Senators,18,432,30,41.51,11.51,0.931,0.218
-Ilya Sorokin,ilyasorokin,New York Islanders,20,573,49,60.96,11.96,0.914,0.206
 Cam Talbot,camtalbot,Columbus Blue Jackets,16,424,39,48.74,9.74,0.908,0.185
 Pyotr Kochetkov,pyotrkochetkov,Carolina Hurricanes,17,355,32,40.9,8.9,0.91,0.178
 Juuse Saros,juusesaros,Nashville Predators,22,625,53,62.55,9.55,0.915,0.159
@@ -13,22 +13,23 @@ Semyon Varlamov,semyonvarlamov,New York Islanders,10,256,27,33.88,6.88,0.895,0.1
 Igor Shesterkin,igorshesterkin,New York Rangers,5,109,8,12.96,4.96,0.927,0.121
 Michael DiPietro,michaeldipietro,Boston Bruins,8,205,17,21.97,4.97,0.917,0.112
 Jeremy Swayman,jeremyswayman,Boston Bruins,21,565,57,62.98,5.98,0.899,0.104
+Connor Hellebuyck,connorhellebuyck,New Jersey Devils,15,371,33,38.05,5.05,0.911,0.1
 Drew Commesso,drewcommesso,Chicago Blackhawks,4,101,8,12.08,4.08,0.921,0.1
 Jacob Markstrom,jacobmarkstrom,Florida Panthers,17,409,41,45.82,4.82,0.9,0.093
-Connor Hellebuyck,connorhellebuyck,New Jersey Devils,14,348,31,35.17,4.17,0.911,0.084
+Andrei Vasilevskiy,andreivasilevskiy,Tampa Bay Lightning,22,524,53,58.02,5.02,0.899,0.089
 Devin Cooley,devincooley,Calgary Flames,14,392,38,41.44,3.44,0.903,0.067
 Adin Hill,adinhill,Vegas Golden Knights,15,362,35,38.27,3.27,0.903,0.065
-Joonas Korpisalo,joonaskorpisalo,New York Rangers,7,217,19,21.83,2.83,0.912,0.063
-Andrei Vasilevskiy,andreivasilevskiy,Tampa Bay Lightning,21,503,51,54.49,3.49,0.899,0.063
 Akira Schmid,akiraschmid,Florida Panthers,13,329,37,39.4,2.4,0.888,0.049
-Dylan Garand,dylangarand,New York Rangers,18,430,41,43.47,2.47,0.905,0.047
+Ilya Nabokov,ilyanabokov,Colorado Avalanche,1,28,1,2.72,1.72,0.964,0.045
 Brandon Bussi,brandonbussi,Carolina Hurricanes,12,302,30,32.08,2.08,0.901,0.043
 Mackenzie Blackwood,mackenzieblackwood,Colorado Avalanche,20,511,48,50.24,2.24,0.906,0.04
 Devon Levi,devonlevi,Edmonton Oilers,18,486,49,50.68,1.68,0.899,0.031
 Anthony Stolarz,anthonystolarz,Toronto Maple Leafs,15,427,40,41.52,1.52,0.906,0.029
 Nikita Tolopilo,nikitatolopilo,Vancouver Canucks,2,48,6,6.92,0.92,0.875,0.024
 Matt Murray,mattmurray,Nashville Predators,1,20,2,2.83,0.83,0.9,0.022
+Dylan Garand,dylangarand,New York Rangers,19,440,43,44.1,1.1,0.902,0.021
 Nico Daws,nicodaws,Winnipeg Jets,12,278,28,28.82,0.82,0.899,0.017
+Jet Greaves,jetgreaves,Columbus Blue Jackets,14,365,39,39.8,0.8,0.893,0.016
 Tristan Jarry,tristanjarry,Edmonton Oilers,12,333,32,32.77,0.77,0.904,0.016
 Colten Ellis,coltenellis,Buffalo Sabres,10,228,29,29.65,0.65,0.873,0.014
 Yaroslav Askarov,yaroslavaskarov,San Jose Sharks,22,635,69,69.67,0.67,0.891,0.011
@@ -39,8 +40,8 @@ Ukko-Pekka Luukkonen,ukkopekkaluukkonen,Buffalo Sabres,18,465,54,54.13,0.13,0.88
 Matt Tomkins,matttomkins,Edmonton Oilers,2,50,6,6.01,0.01,0.88,0.0
 Filip Gustavsson,filipgustavsson,Minnesota Wild,3,63,6,5.92,-0.08,0.905,-0.002
 Stuart Skinner,stuartskinner,Winnipeg Jets,22,588,67,66.74,-0.26,0.886,-0.004
+Joonas Korpisalo,joonaskorpisalo,New York Rangers,8,247,26,25.73,-0.27,0.895,-0.006
 Carter Hart,carterhart,Vegas Golden Knights,17,429,48,47.63,-0.37,0.888,-0.007
-Jet Greaves,jetgreaves,Columbus Blue Jackets,13,328,37,36.62,-0.38,0.887,-0.008
 Michal Postava,michalpostava,Detroit Red Wings,2,35,4,3.71,-0.29,0.886,-0.008
 Joseph Woll,josephwoll,Philadelphia Flyers,17,475,53,52.4,-0.6,0.888,-0.011
 Arsenii Sergeev,arseniisergeev,Calgary Flames,1,34,5,4.14,-0.86,0.853,-0.023
@@ -48,13 +49,13 @@ Anton Forsberg,antonforsberg,Los Angeles Kings,11,282,27,25.81,-1.19,0.904,-0.02
 Cooper Black,cooperblack,Florida Panthers,1,21,3,1.99,-1.01,0.857,-0.027
 Spencer Martin,spencermartin,New York Rangers,1,18,3,1.91,-1.09,0.833,-0.029
 Laurent Brossoit,laurentbrossoit,Anaheim Ducks,8,200,26,24.6,-1.4,0.87,-0.032
-Logan Thompson,loganthompson,Washington Capitals,20,508,58,56.06,-1.94,0.886,-0.035
 Clay Stevenson,claystevenson,Washington Capitals,6,139,17,15.49,-1.51,0.878,-0.036
 Alex Lyon,alexlyon,Buffalo Sabres,5,136,14,12.5,-1.5,0.897,-0.036
+Logan Thompson,loganthompson,Washington Capitals,21,527,60,57.92,-2.08,0.886,-0.037
 Samuel Ersson,samuelersson,Ottawa Senators,13,307,35,32.93,-2.07,0.886,-0.043
 Justus Annunen,justusannunen,Nashville Predators,9,224,29,26.63,-2.37,0.871,-0.052
-James Reimer,jamesreimer,New York Rangers,1,8,3,1.03,-1.97,0.625,-0.053
 Sergei Murashov,sergeimurashov,Pittsburgh Penguins,12,358,39,36.33,-2.67,0.891,-0.053
+James Reimer,jamesreimer,New York Rangers,1,8,3,1.03,-1.97,0.625,-0.053
 Calvin Pickard,calvinpickard,Minnesota Wild,3,76,11,8.76,-2.24,0.855,-0.056
 Sergei Bobrovsky,sergeibobrovsky,Toronto Maple Leafs,16,469,56,52.9,-3.1,0.881,-0.057
 Scott Wedgewood,scottwedgewood,Colorado Avalanche,10,267,28,25.17,-2.83,0.895,-0.061
@@ -67,8 +68,8 @@ Casey DeSmith,caseydesmith,Dallas Stars,8,168,21,16.7,-4.3,0.875,-0.1
 Darcy Kuemper,darcykuemper,Los Angeles Kings,17,459,51,45.3,-5.7,0.889,-0.106
 Dennis Hildeby,dennishildeby,Tampa Bay Lightning,7,177,24,19.25,-4.75,0.864,-0.109
 Arturs Silovs,arturssilovs,Pittsburgh Penguins,18,467,59,52.85,-6.15,0.874,-0.114
-Leevi Merilinen,leevimerilinen,Vancouver Canucks,22,632,76,68.63,-7.37,0.88,-0.122
 Dustin Wolf,dustinwolf,Calgary Flames,18,479,61,54.12,-6.88,0.873,-0.126
+Leevi Merilinen,leevimerilinen,Vancouver Canucks,23,653,79,71.05,-7.95,0.879,-0.13
 Jakub Dobes,jakubdobes,Montreal Canadiens,12,296,41,34.51,-6.49,0.861,-0.136
 Charlie Lindgren,charlielindgren,Washington Capitals,8,185,28,21.68,-6.32,0.849,-0.145
 Arvid Soderblom,arvidsoderblom,Chicago Blackhawks,5,133,21,14.88,-6.12,0.842,-0.146
