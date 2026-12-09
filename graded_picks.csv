@@ -576,6 +576,15 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-07,v3,Columbus Blue Jackets @ Tampa Bay Lightning,Over 5.5,-105,0.537,0.489,0.047,L,-1.0,Columbus Blue Jackets 3 - Tampa Bay Lightning 2 SO
 2026-12-07,v3,Washington Capitals @ Vancouver Canucks,Vancouver Canucks ML,240,0.351,0.282,0.069,L,-1.0,Washington Capitals 4 - Vancouver Canucks 2
 2026-12-07,v3,Washington Capitals @ Vancouver Canucks,Over 6.5,-125,0.587,0.532,0.054,L,-1.0,Washington Capitals 4 - Vancouver Canucks 2
+2026-12-08,v3,Vegas Golden Knights @ Montreal Canadiens,Under 6.0,-110,0.54,0.5,0.04,L,-1.0,Vegas Golden Knights 5 - Montreal Canadiens 3
+2026-12-08,v3,Anaheim Ducks @ Ottawa Senators,Over 6.5,-105,0.522,0.489,0.033,W,0.952,Anaheim Ducks 1 - Ottawa Senators 6
+2026-12-08,v3,Boston Bruins @ Florida Panthers,Boston Bruins ML,118,0.483,0.44,0.043,L,-1.0,Boston Bruins 3 - Florida Panthers 7
+2026-12-08,v3,New York Rangers @ Carolina Hurricanes,New York Rangers ML,325,0.295,0.225,0.07,L,-1.0,New York Rangers 0 - Carolina Hurricanes 6
+2026-12-08,v3,Chicago Blackhawks @ Pittsburgh Penguins,Chicago Blackhawks ML,180,0.393,0.342,0.052,L,-1.0,Chicago Blackhawks 3 - Pittsburgh Penguins 5
+2026-12-08,v3,Colorado Avalanche @ St. Louis Blues,Colorado Avalanche ML,-115,0.562,0.511,0.052,L,-1.0,Colorado Avalanche 2 - St. Louis Blues 5
+2026-12-08,v3,Nashville Predators @ Calgary Flames,Nashville Predators ML,-150,0.609,0.574,0.034,L,-1.0,Nashville Predators 5 - Calgary Flames 6
+2026-12-08,v3,Nashville Predators @ Calgary Flames,Under 6.0,-110,0.547,0.5,0.047,L,-1.0,Nashville Predators 5 - Calgary Flames 6
+2026-12-08,v3,Seattle Kraken @ San Jose Sharks,Seattle Kraken ML,120,0.512,0.434,0.078,L,-1.0,Seattle Kraken 4 - San Jose Sharks 5 OT
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
