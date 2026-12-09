@@ -1,9 +1,5 @@
 {
   "locked": {
-    "2026-11-29": [
-      "Minnesota Wild @ Chicago Blackhawks",
-      "Vancouver Canucks @ Boston Bruins"
-    ],
     "2026-11-30": [
       "Ottawa Senators @ Nashville Predators",
       "Carolina Hurricanes @ New York Rangers",
@@ -87,12 +83,15 @@
       "Nashville Predators @ Calgary Flames",
       "Edmonton Oilers @ Minnesota Wild",
       "Seattle Kraken @ San Jose Sharks"
+    ],
+    "2026-12-09": [
+      "Detroit Red Wings @ New Jersey Devils",
+      "Toronto Maple Leafs @ Dallas Stars"
     ]
   },
   "morning_done": "2026-12-09",
-  "odds_credits_remaining": "442",
+  "odds_credits_remaining": "440",
   "odds_pulls": {
-    "2026-11-29": 2,
     "2026-11-30": 3,
     "2026-12-01": 3,
     "2026-12-02": 2,
@@ -101,6 +100,7 @@
     "2026-12-05": 6,
     "2026-12-06": 4,
     "2026-12-07": 3,
-    "2026-12-08": 3
+    "2026-12-08": 3,
+    "2026-12-09": 1
   }
 }

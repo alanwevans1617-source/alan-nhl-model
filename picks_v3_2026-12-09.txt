@@ -1,0 +1,20 @@
+
+Locked 05:43 PM ET: Detroit Red Wings at New Jersey Devils (07:00 PM); Toronto Maple Leafs at Dallas Stars (07:30 PM)
+                                 game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Detroit Red Wings @ New Jersey Devils   New Jersey Devils ML  -200    0.642   0.639  0.004       -0.037       0.00
+Detroit Red Wings @ New Jersey Devils   Detroit Red Wings ML   165    0.358   0.361 -0.004       -0.052       0.00
+Detroit Red Wings @ New Jersey Devils               Over 6.0  -105    0.472   0.489 -0.017       -0.078       0.00
+Detroit Red Wings @ New Jersey Devils              Under 6.0  -115    0.528   0.511  0.017       -0.013       0.00
+   Toronto Maple Leafs @ Dallas Stars        Dallas Stars ML  -185    0.635   0.623  0.012       -0.021       0.00
+   Toronto Maple Leafs @ Dallas Stars Toronto Maple Leafs ML   155    0.365   0.377 -0.012       -0.070       0.00
+   Toronto Maple Leafs @ Dallas Stars               Over 6.0  -105    0.450   0.489 -0.039       -0.121       0.00
+   Toronto Maple Leafs @ Dallas Stars              Under 6.0  -115    0.550   0.511  0.039        0.028       0.81
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Detroit Red Wings at New Jersey Devils: Daniil Tarasov (+0.21 goals/gm) vs Connor Hellebuyck, Likely (+0.12 goals/gm); expected total 6.02
+  Toronto Maple Leafs at Dallas Stars: Sergei Bobrovsky (-0.05 goals/gm) vs Jake Oettinger (+0.17 goals/gm); expected total 5.90
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
