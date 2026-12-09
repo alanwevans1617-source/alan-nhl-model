@@ -67,3 +67,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+
+Locked 08:13 PM ET: Seattle Kraken at San Jose Sharks (10:00 PM)
+                            game                bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Seattle Kraken @ San Jose Sharks San Jose Sharks ML  -145    0.488   0.566 -0.078       -0.176        0.0
+Seattle Kraken @ San Jose Sharks  Seattle Kraken ML   120    0.512   0.434  0.078        0.127        2.0
+Seattle Kraken @ San Jose Sharks           Over 6.5  -115    0.502   0.511 -0.009       -0.061        0.0
+Seattle Kraken @ San Jose Sharks          Under 6.5  -105    0.498   0.489  0.009       -0.028        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Seattle Kraken at San Jose Sharks: Nikke Kokko, Likely (+0.02 goals/gm) vs Yaroslav Askarov (+0.02 goals/gm); expected total 6.53
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
