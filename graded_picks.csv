@@ -585,6 +585,7 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-08,v3,Nashville Predators @ Calgary Flames,Nashville Predators ML,-150,0.609,0.574,0.034,L,-1.0,Nashville Predators 5 - Calgary Flames 6
 2026-12-08,v3,Nashville Predators @ Calgary Flames,Under 6.0,-110,0.547,0.5,0.047,L,-1.0,Nashville Predators 5 - Calgary Flames 6
 2026-12-08,v3,Seattle Kraken @ San Jose Sharks,Seattle Kraken ML,120,0.512,0.434,0.078,L,-1.0,Seattle Kraken 4 - San Jose Sharks 5 OT
+2026-12-09,v3,Toronto Maple Leafs @ Dallas Stars,Under 6.0,-115,0.55,0.511,0.039,W,0.87,Toronto Maple Leafs 0 - Dallas Stars 3
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
