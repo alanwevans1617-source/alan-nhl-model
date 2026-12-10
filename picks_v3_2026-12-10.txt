@@ -51,3 +51,30 @@ Key players out, Boston Bruins: David Pastrnak (Injured Reserve, No. 1 F), Hampu
 Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
 Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
+
+Locked 06:38 PM ET: St. Louis Blues at Utah Mammoth (09:00 PM); Nashville Predators at Vancouver Canucks (09:00 PM); Washington Capitals at Seattle Kraken (09:30 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+         St. Louis Blues @ Utah Mammoth        Utah Mammoth ML  -150    0.521   0.574 -0.054       -0.132       0.00
+         St. Louis Blues @ Utah Mammoth     St. Louis Blues ML   125    0.479   0.426  0.054        0.078       1.57
+         St. Louis Blues @ Utah Mammoth               Over 6.5  -102    0.506   0.483  0.024        0.002       0.00
+         St. Louis Blues @ Utah Mammoth              Under 6.5  -118    0.494   0.517 -0.024       -0.088       0.00
+Nashville Predators @ Vancouver Canucks   Vancouver Canucks ML   240    0.343   0.282  0.061        0.166       1.73
+Nashville Predators @ Vancouver Canucks Nashville Predators ML  -300    0.657   0.718 -0.061       -0.124       0.00
+Nashville Predators @ Vancouver Canucks               Over 6.5  -110    0.508   0.500  0.008       -0.031       0.00
+Nashville Predators @ Vancouver Canucks              Under 6.5  -110    0.492   0.500 -0.008       -0.060       0.00
+   Washington Capitals @ Seattle Kraken      Seattle Kraken ML   165    0.431   0.361  0.070        0.143       2.00
+   Washington Capitals @ Seattle Kraken Washington Capitals ML  -200    0.569   0.639 -0.070       -0.147       0.00
+   Washington Capitals @ Seattle Kraken               Over 6.5  -130    0.559   0.543  0.017       -0.011       0.00
+   Washington Capitals @ Seattle Kraken              Under 6.5   110    0.441   0.457 -0.017       -0.074       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  St. Louis Blues at Utah Mammoth: no starters found in goalies.csv, no adjustment
+  Nashville Predators at Vancouver Canucks: no starters found in goalies.csv, no adjustment
+  Washington Capitals at Seattle Kraken: no starters found in goalies.csv, no adjustment
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Utah Mammoth: Mikhail Sergachev (Injured Reserve, No. 1 D)
+Key players out, Vancouver Canucks: Elias Pettersson (Injured Reserve, No. 1 F), Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
