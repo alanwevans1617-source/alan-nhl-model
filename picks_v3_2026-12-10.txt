@@ -1,0 +1,53 @@
+
+Locked 05:07 PM ET: Edmonton Oilers at Buffalo Sabres (07:00 PM); Anaheim Ducks at Montreal Canadiens (07:00 PM); Vegas Golden Knights at Ottawa Senators (07:00 PM); Boston Bruins at Tampa Bay Lightning (07:00 PM); Pittsburgh Penguins at Florida Panthers (07:00 PM); Calgary Flames at New York Islanders (07:00 PM); Minnesota Wild at Columbus Blue Jackets (07:00 PM); Chicago Blackhawks at Winnipeg Jets (07:00 PM)
+                                  game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+      Edmonton Oilers @ Buffalo Sabres        Buffalo Sabres ML   110    0.479   0.457  0.021        0.005       0.00
+      Edmonton Oilers @ Buffalo Sabres       Edmonton Oilers ML  -130    0.521   0.543 -0.021       -0.078       0.00
+      Edmonton Oilers @ Buffalo Sabres                 Over 6.5  -115    0.488   0.511 -0.023       -0.088       0.00
+      Edmonton Oilers @ Buffalo Sabres                Under 6.5  -105    0.512   0.489  0.023       -0.000       0.00
+    Anaheim Ducks @ Montreal Canadiens    Montreal Canadiens ML  -175    0.587   0.609 -0.022       -0.078       0.00
+    Anaheim Ducks @ Montreal Canadiens         Anaheim Ducks ML   145    0.413   0.391  0.022        0.012       0.00
+    Anaheim Ducks @ Montreal Canadiens                 Over 7.0   110    0.404   0.457 -0.053       -0.151       0.00
+    Anaheim Ducks @ Montreal Canadiens                Under 7.0  -130    0.596   0.543  0.053        0.054       1.76
+Vegas Golden Knights @ Ottawa Senators       Ottawa Senators ML  -135    0.572   0.553  0.019       -0.004       0.00
+Vegas Golden Knights @ Ottawa Senators  Vegas Golden Knights ML   115    0.428   0.447 -0.019       -0.080       0.00
+Vegas Golden Knights @ Ottawa Senators                 Over 5.5  -118    0.527   0.517  0.010       -0.026       0.00
+Vegas Golden Knights @ Ottawa Senators                Under 5.5  -102    0.473   0.483 -0.010       -0.064       0.00
+   Boston Bruins @ Tampa Bay Lightning   Tampa Bay Lightning ML  -170    0.575   0.602 -0.027       -0.086       0.00
+   Boston Bruins @ Tampa Bay Lightning         Boston Bruins ML   140    0.425   0.398  0.027        0.020       0.00
+   Boston Bruins @ Tampa Bay Lightning                 Over 6.0   100    0.528   0.478  0.050        0.057       1.41
+   Boston Bruins @ Tampa Bay Lightning                Under 6.0  -120    0.472   0.522 -0.050       -0.135       0.00
+Pittsburgh Penguins @ Florida Panthers      Florida Panthers ML  -210    0.590   0.647 -0.057       -0.130       0.00
+Pittsburgh Penguins @ Florida Panthers   Pittsburgh Penguins ML   170    0.410   0.353  0.057        0.108       1.59
+Pittsburgh Penguins @ Florida Panthers                 Over 6.5  -110    0.530   0.500  0.030        0.012       0.00
+Pittsburgh Penguins @ Florida Panthers                Under 6.5  -110    0.470   0.500 -0.030       -0.102       0.00
+   Calgary Flames @ New York Islanders    New York Islanders ML  -180    0.622   0.616  0.005       -0.033       0.00
+   Calgary Flames @ New York Islanders        Calgary Flames ML   150    0.378   0.384 -0.005       -0.054       0.00
+   Calgary Flames @ New York Islanders                 Over 6.0  -105    0.472   0.489 -0.017       -0.079       0.00
+   Calgary Flames @ New York Islanders                Under 6.0  -115    0.528   0.511  0.017       -0.012       0.00
+Minnesota Wild @ Columbus Blue Jackets Columbus Blue Jackets ML   120    0.421   0.434 -0.013       -0.073       0.00
+Minnesota Wild @ Columbus Blue Jackets        Minnesota Wild ML  -145    0.579   0.566  0.013       -0.022       0.00
+Minnesota Wild @ Columbus Blue Jackets                 Over 6.0   100    0.476   0.478 -0.003       -0.049       0.00
+Minnesota Wild @ Columbus Blue Jackets                Under 6.0  -120    0.524   0.522  0.003       -0.039       0.00
+    Chicago Blackhawks @ Winnipeg Jets         Winnipeg Jets ML  -235    0.624   0.670 -0.047       -0.111       0.00
+    Chicago Blackhawks @ Winnipeg Jets    Chicago Blackhawks ML   190    0.376   0.330  0.047        0.092       1.21
+    Chicago Blackhawks @ Winnipeg Jets                 Over 6.0  -120    0.497   0.522 -0.024       -0.088       0.00
+    Chicago Blackhawks @ Winnipeg Jets                Under 6.0   100    0.503   0.478  0.024        0.005       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Edmonton Oilers at Buffalo Sabres: Tristan Jarry (-0.00 goals/gm) vs Colten Ellis (+0.01 goals/gm); expected total 6.44
+  Anaheim Ducks at Montreal Canadiens: Ville Husso, Unconfirmed (+0.00 goals/gm) vs Jacob Fowler (+0.17 goals/gm); expected total 6.65
+  Vegas Golden Knights at Ottawa Senators: Carter Hart (-0.03 goals/gm) vs Linus Ullmark (+0.18 goals/gm); expected total 6.00
+  Boston Bruins at Tampa Bay Lightning: Michael DiPietro (+0.07 goals/gm) vs Andrei Vasilevskiy, Unconfirmed (+0.07 goals/gm); expected total 6.33
+  Pittsburgh Penguins at Florida Panthers: Arturs Silovs (-0.07 goals/gm) vs Jacob Markstrom (+0.06 goals/gm); expected total 6.71
+  Calgary Flames at New York Islanders: Dustin Wolf (-0.10 goals/gm) vs Ilya Sorokin (+0.14 goals/gm); expected total 6.02
+  Minnesota Wild at Columbus Blue Jackets: Filip Gustavsson (-0.08 goals/gm) vs Jet Greaves (-0.04 goals/gm); expected total 6.04
+  Chicago Blackhawks at Winnipeg Jets: Drew Commesso, Likely (+0.11 goals/gm) vs Nico Daws (+0.06 goals/gm); expected total 6.16
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Boston Bruins: David Pastrnak (Injured Reserve, No. 1 F), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
