@@ -18,3 +18,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Toronto Maple Leafs at Dallas Stars: Sergei Bobrovsky (-0.05 goals/gm) vs Jake Oettinger (+0.17 goals/gm); expected total 5.90
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+
+Locked 08:29 PM ET: San Jose Sharks at Los Angeles Kings (09:30 PM)
+                               game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+San Jose Sharks @ Los Angeles Kings Los Angeles Kings ML  -190    0.603   0.625 -0.022       -0.079        0.0
+San Jose Sharks @ Los Angeles Kings   San Jose Sharks ML   154    0.397   0.375  0.022        0.008        0.0
+San Jose Sharks @ Los Angeles Kings             Over 6.5  -105    0.476   0.489 -0.013       -0.071        0.0
+San Jose Sharks @ Los Angeles Kings            Under 6.5  -115    0.524   0.511  0.013       -0.020        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  San Jose Sharks at Los Angeles Kings: Yaroslav Askarov (-0.00 goals/gm) vs Darcy Kuemper, Likely (-0.07 goals/gm); expected total 6.37
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
