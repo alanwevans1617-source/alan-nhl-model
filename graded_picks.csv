@@ -586,6 +586,13 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-08,v3,Nashville Predators @ Calgary Flames,Under 6.0,-110,0.547,0.5,0.047,L,-1.0,Nashville Predators 5 - Calgary Flames 6
 2026-12-08,v3,Seattle Kraken @ San Jose Sharks,Seattle Kraken ML,120,0.512,0.434,0.078,L,-1.0,Seattle Kraken 4 - San Jose Sharks 5 OT
 2026-12-09,v3,Toronto Maple Leafs @ Dallas Stars,Under 6.0,-115,0.55,0.511,0.039,W,0.87,Toronto Maple Leafs 0 - Dallas Stars 3
+2026-12-10,v3,Anaheim Ducks @ Montreal Canadiens,Under 7.0,-130,0.596,0.543,0.053,P,0.0,Anaheim Ducks 4 - Montreal Canadiens 3 OT
+2026-12-10,v3,Boston Bruins @ Tampa Bay Lightning,Over 6.0,100,0.528,0.478,0.05,P,0.0,Boston Bruins 5 - Tampa Bay Lightning 1
+2026-12-10,v3,Pittsburgh Penguins @ Florida Panthers,Pittsburgh Penguins ML,170,0.41,0.353,0.057,L,-1.0,Pittsburgh Penguins 0 - Florida Panthers 2
+2026-12-10,v3,Chicago Blackhawks @ Winnipeg Jets,Chicago Blackhawks ML,190,0.376,0.33,0.047,L,-1.0,Chicago Blackhawks 2 - Winnipeg Jets 5
+2026-12-10,v3,St. Louis Blues @ Utah Mammoth,St. Louis Blues ML,125,0.479,0.426,0.054,L,-1.0,St. Louis Blues 1 - Utah Mammoth 3
+2026-12-10,v3,Nashville Predators @ Vancouver Canucks,Vancouver Canucks ML,240,0.343,0.282,0.061,L,-1.0,Nashville Predators 5 - Vancouver Canucks 1
+2026-12-10,v3,Washington Capitals @ Seattle Kraken,Seattle Kraken ML,165,0.431,0.361,0.07,L,-1.0,Washington Capitals 6 - Seattle Kraken 3
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
