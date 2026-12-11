@@ -1,0 +1,25 @@
+
+Locked 05:41 PM ET: New York Rangers at Detroit Red Wings (07:00 PM); Calgary Flames at Philadelphia Flyers (07:00 PM); New York Islanders at Carolina Hurricanes (07:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+    New York Rangers @ Detroit Red Wings   Detroit Red Wings ML  -130    0.525   0.543 -0.018       -0.072       0.00
+    New York Rangers @ Detroit Red Wings    New York Rangers ML   110    0.475   0.457  0.018       -0.002       0.00
+    New York Rangers @ Detroit Red Wings               Over 6.0  -110    0.449   0.500 -0.051       -0.143       0.00
+    New York Rangers @ Detroit Red Wings              Under 6.0  -110    0.551   0.500  0.051        0.052       1.42
+    Calgary Flames @ Philadelphia Flyers Philadelphia Flyers ML  -210    0.588   0.647 -0.058       -0.132       0.00
+    Calgary Flames @ Philadelphia Flyers      Calgary Flames ML   170    0.412   0.353  0.058        0.112       1.65
+    Calgary Flames @ Philadelphia Flyers               Over 6.0  -110    0.467   0.500 -0.033       -0.109       0.00
+    Calgary Flames @ Philadelphia Flyers              Under 6.0  -110    0.533   0.500  0.033        0.018       0.51
+New York Islanders @ Carolina Hurricanes Carolina Hurricanes ML  -425    0.707   0.775 -0.068       -0.127       0.00
+New York Islanders @ Carolina Hurricanes  New York Islanders ML   325    0.293   0.225  0.068        0.247       1.90
+New York Islanders @ Carolina Hurricanes               Over 6.5  -102    0.471   0.483 -0.012       -0.067       0.00
+New York Islanders @ Carolina Hurricanes              Under 6.5  -118    0.529   0.517  0.012       -0.023       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New York Rangers at Detroit Red Wings: Joonas Korpisalo, Likely (-0.02 goals/gm) vs Daniil Tarasov (+0.16 goals/gm); expected total 5.90
+  Calgary Flames at Philadelphia Flyers: Devin Cooley (+0.05 goals/gm) vs Joseph Woll (-0.01 goals/gm); expected total 5.99
+  New York Islanders at Carolina Hurricanes: Semyon Varlamov (+0.04 goals/gm) vs Brandon Bussi, Likely (-0.02 goals/gm); expected total 6.36
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
