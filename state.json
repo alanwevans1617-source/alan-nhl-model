@@ -1,10 +1,5 @@
 {
   "locked": {
-    "2026-12-02": [
-      "Tampa Bay Lightning @ Montreal Canadiens",
-      "Pittsburgh Penguins @ St. Louis Blues",
-      "Winnipeg Jets @ Utah Mammoth"
-    ],
     "2026-12-03": [
       "Florida Panthers @ Toronto Maple Leafs",
       "New Jersey Devils @ Ottawa Senators",
@@ -88,12 +83,15 @@
       "Calgary Flames @ Philadelphia Flyers",
       "New York Islanders @ Carolina Hurricanes",
       "Los Angeles Kings @ San Jose Sharks"
+    ],
+    "2026-12-12": [
+      "New Jersey Devils @ Boston Bruins",
+      "Montreal Canadiens @ Columbus Blue Jackets"
     ]
   },
   "morning_done": "2026-12-12",
-  "odds_credits_remaining": "430",
+  "odds_credits_remaining": "428",
   "odds_pulls": {
-    "2026-12-02": 2,
     "2026-12-03": 3,
     "2026-12-04": 4,
     "2026-12-05": 6,
@@ -102,6 +100,7 @@
     "2026-12-08": 3,
     "2026-12-09": 2,
     "2026-12-10": 2,
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 1
   }
 }
