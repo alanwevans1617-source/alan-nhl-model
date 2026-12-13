@@ -597,6 +597,8 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-11,v3,Calgary Flames @ Philadelphia Flyers,Calgary Flames ML,170,0.412,0.353,0.058,L,-1.0,Calgary Flames 0 - Philadelphia Flyers 4
 2026-12-11,v3,Calgary Flames @ Philadelphia Flyers,Under 6.0,-110,0.533,0.5,0.033,W,0.909,Calgary Flames 0 - Philadelphia Flyers 4
 2026-12-11,v3,New York Islanders @ Carolina Hurricanes,New York Islanders ML,325,0.293,0.225,0.068,L,-1.0,New York Islanders 2 - Carolina Hurricanes 3 OT
+2026-12-12,v3,New Jersey Devils @ Boston Bruins,Over 6.0,-118,0.578,0.517,0.061,W,0.847,New Jersey Devils 5 - Boston Bruins 3
+2026-12-12,v3,Montreal Canadiens @ Columbus Blue Jackets,Columbus Blue Jackets ML,100,0.547,0.478,0.069,L,-1.0,Montreal Canadiens 5 - Columbus Blue Jackets 2
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
