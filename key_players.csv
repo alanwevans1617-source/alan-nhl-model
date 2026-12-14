@@ -1,14 +1,14 @@
 team,name,key,group,rank,position,games,toi_per_game
-Anaheim Ducks,Jackson LaCombe,jacksonlacombe,D,1,D,34,25.6
-Anaheim Ducks,Tristan Luneau,tristanluneau,D,2,D,34,20.4
-Anaheim Ducks,Mikael Granlund,mikaelgranlund,F,1,C,33,20.8
-Anaheim Ducks,Beckett Sennecke,beckettsennecke,F,2,R,30,20.1
-Anaheim Ducks,Leo Carlsson,leocarlsson,F,3,C,29,19.5
-Boston Bruins,Charlie McAvoy,charliemcavoy,D,1,D,25,24.5
+Anaheim Ducks,Jackson LaCombe,jacksonlacombe,D,1,D,35,25.6
+Anaheim Ducks,Tristan Luneau,tristanluneau,D,2,D,35,20.3
+Anaheim Ducks,Mikael Granlund,mikaelgranlund,F,1,C,34,20.7
+Anaheim Ducks,Beckett Sennecke,beckettsennecke,F,2,R,31,20.1
+Anaheim Ducks,Leo Carlsson,leocarlsson,F,3,C,30,19.5
+Boston Bruins,Charlie McAvoy,charliemcavoy,D,1,D,26,24.4
 Boston Bruins,Hampus Lindholm,hampuslindholm,D,2,D,31,20.4
 Boston Bruins,David Pastrnak,davidpastrnak,F,1,R,27,19.6
-Boston Bruins,Pavel Zacha,pavelzacha,F,2,C,30,19.3
-Boston Bruins,JJ Peterka,jjpeterka,F,3,R,31,17.7
+Boston Bruins,Pavel Zacha,pavelzacha,F,2,C,31,19.2
+Boston Bruins,JJ Peterka,jjpeterka,F,3,R,32,17.5
 Buffalo Sabres,Rasmus Dahlin,rasmusdahlin,D,1,D,29,25.0
 Buffalo Sabres,Owen Power,owenpower,D,2,D,32,24.8
 Buffalo Sabres,Zach Benson,zachbenson,F,1,L,30,20.3
@@ -19,11 +19,11 @@ Calgary Flames,Zach Whitecloud,zachwhitecloud,D,2,D,34,21.3
 Calgary Flames,Joel Farabee,joelfarabee,F,1,L,34,18.9
 Calgary Flames,Mikael Backlund,mikaelbacklund,F,2,C,32,18.6
 Calgary Flames,Matt Coronato,mattcoronato,F,3,R,34,17.9
-Carolina Hurricanes,Jaccob Slavin,jaccobslavin,D,1,D,31,21.3
-Carolina Hurricanes,K'Andre Miller,kandremiller,D,2,D,30,21.2
-Carolina Hurricanes,Sebastian Aho,sebastianaho,F,1,C,31,19.8
-Carolina Hurricanes,Jackson Blake,jacksonblake,F,2,R,31,18.0
-Carolina Hurricanes,Seth Jarvis,sethjarvis,F,3,R,20,17.3
+Carolina Hurricanes,K'Andre Miller,kandremiller,D,1,D,31,21.3
+Carolina Hurricanes,Jaccob Slavin,jaccobslavin,D,2,D,32,21.2
+Carolina Hurricanes,Sebastian Aho,sebastianaho,F,1,C,32,19.7
+Carolina Hurricanes,Jackson Blake,jacksonblake,F,2,R,32,17.9
+Carolina Hurricanes,Seth Jarvis,sethjarvis,F,3,R,21,17.3
 Chicago Blackhawks,Bowen Byram,bowenbyram,D,1,D,6,24.7
 Chicago Blackhawks,Alex Vlasic,alexvlasic,D,2,D,34,22.3
 Chicago Blackhawks,Connor Bedard,connorbedard,F,1,C,15,20.1
@@ -34,11 +34,11 @@ Colorado Avalanche,Devon Toews,devontoews,D,2,D,32,22.7
 Colorado Avalanche,Nathan MacKinnon,nathanmackinnon,F,1,C,20,20.2
 Colorado Avalanche,Martin Necas,martinnecas,F,2,C,28,19.7
 Colorado Avalanche,Artturi Lehkonen,artturilehkonen,F,3,L,32,18.9
-Columbus Blue Jackets,Zach Werenski,zachwerenski,D,1,D,30,27.8
-Columbus Blue Jackets,Damon Severson,damonseverson,D,2,D,28,22.2
-Columbus Blue Jackets,Charlie Coyle,charliecoyle,F,1,C,30,20.2
-Columbus Blue Jackets,Adam Fantilli,adamfantilli,F,2,C,30,19.8
-Columbus Blue Jackets,Matthew Knies,matthewknies,F,3,L,30,18.7
+Columbus Blue Jackets,Zach Werenski,zachwerenski,D,1,D,31,27.8
+Columbus Blue Jackets,Damon Severson,damonseverson,D,2,D,29,22.3
+Columbus Blue Jackets,Charlie Coyle,charliecoyle,F,1,C,31,20.3
+Columbus Blue Jackets,Adam Fantilli,adamfantilli,F,2,C,31,19.7
+Columbus Blue Jackets,Matthew Knies,matthewknies,F,3,L,31,18.7
 Dallas Stars,Miro Heiskanen,miroheiskanen,D,1,D,26,25.5
 Dallas Stars,Thomas Harley,thomasharley,D,2,D,31,25.0
 Dallas Stars,Mikko Rantanen,mikkorantanen,F,1,R,31,20.1
@@ -89,11 +89,11 @@ New York Islanders,Logan Stanley,loganstanley,D,2,D,29,20.7
 New York Islanders,Bo Horvat,bohorvat,F,1,C,32,20.8
 New York Islanders,Simon Holmstrom,simonholmstrom,F,2,R,32,18.2
 New York Islanders,Mathew Barzal,mathewbarzal,F,3,C,14,17.8
-New York Rangers,Adam Fox,adamfox,D,1,D,31,22.7
-New York Rangers,Vladislav Gavrikov,vladislavgavrikov,D,2,D,32,21.4
-New York Rangers,Mika Zibanejad,mikazibanejad,F,1,C,31,20.3
-New York Rangers,J.T. Miller,jtmiller,F,2,C,32,19.5
-New York Rangers,Alexis Lafrenire,alexislafrenire,F,3,L,32,18.5
+New York Rangers,Adam Fox,adamfox,D,1,D,32,22.7
+New York Rangers,Marcus Pettersson,marcuspettersson,D,2,D,33,21.4
+New York Rangers,Mika Zibanejad,mikazibanejad,F,1,C,32,20.3
+New York Rangers,J.T. Miller,jtmiller,F,2,C,33,19.5
+New York Rangers,Alexis Lafrenire,alexislafrenire,F,3,L,33,18.5
 Ottawa Senators,Jake Sanderson,jakesanderson,D,1,D,27,23.4
 Ottawa Senators,Thomas Chabot,thomaschabot,D,2,D,31,23.0
 Ottawa Senators,Tim Sttzle,timsttzle,F,1,C,35,21.1
@@ -119,21 +119,21 @@ Seattle Kraken,Ryker Evans,rykerevans,D,2,D,31,22.4
 Seattle Kraken,Matty Beniers,mattybeniers,F,1,C,31,18.6
 Seattle Kraken,Chandler Stephenson,chandlerstephenson,F,2,C,31,18.1
 Seattle Kraken,Jordan Eberle,jordaneberle,F,3,R,31,16.7
-St. Louis Blues,Philip Broberg,philipbroberg,D,1,D,33,25.2
-St. Louis Blues,Colton Parayko,coltonparayko,D,2,D,31,20.7
-St. Louis Blues,Robert Thomas,robertthomas,F,1,C,32,19.8
-St. Louis Blues,Jimmy Snuggerud,jimmysnuggerud,F,2,R,30,17.9
-St. Louis Blues,Dylan Holloway,dylanholloway,F,3,L,33,17.4
-Tampa Bay Lightning,John Carlson,johncarlson,D,1,D,31,19.8
-Tampa Bay Lightning,J.J. Moser,jjmoser,D,2,D,31,19.0
-Tampa Bay Lightning,Jake Guentzel,jakeguentzel,F,1,C,31,21.2
+St. Louis Blues,Philip Broberg,philipbroberg,D,1,D,34,25.1
+St. Louis Blues,Colton Parayko,coltonparayko,D,2,D,32,20.7
+St. Louis Blues,Robert Thomas,robertthomas,F,1,C,33,19.8
+St. Louis Blues,Jimmy Snuggerud,jimmysnuggerud,F,2,R,31,17.9
+St. Louis Blues,Dylan Holloway,dylanholloway,F,3,L,34,17.3
+Tampa Bay Lightning,John Carlson,johncarlson,D,1,D,32,19.7
+Tampa Bay Lightning,J.J. Moser,jjmoser,D,2,D,32,19.0
+Tampa Bay Lightning,Jake Guentzel,jakeguentzel,F,1,C,32,21.2
 Tampa Bay Lightning,Nikita Kucherov,nikitakucherov,F,2,R,26,20.6
 Tampa Bay Lightning,Brandon Hagel,brandonhagel,F,3,L,22,20.5
-Toronto Maple Leafs,Darren Raddysh,darrenraddysh,D,1,D,33,23.9
-Toronto Maple Leafs,Jake McCabe,jakemccabe,D,2,D,33,20.5
-Toronto Maple Leafs,Auston Matthews,austonmatthews,F,1,C,33,20.8
-Toronto Maple Leafs,William Nylander,williamnylander,F,2,R,33,19.3
-Toronto Maple Leafs,Kirill Marchenko,kirillmarchenko,F,3,R,21,17.5
+Toronto Maple Leafs,Darren Raddysh,darrenraddysh,D,1,D,34,23.9
+Toronto Maple Leafs,Jake McCabe,jakemccabe,D,2,D,34,20.5
+Toronto Maple Leafs,Auston Matthews,austonmatthews,F,1,C,34,20.7
+Toronto Maple Leafs,William Nylander,williamnylander,F,2,R,34,19.2
+Toronto Maple Leafs,Kirill Marchenko,kirillmarchenko,F,3,R,22,17.5
 Utah Mammoth,Mikhail Sergachev,mikhailsergachev,D,1,D,28,24.2
 Utah Mammoth,MacKenzie Weegar,mackenzieweegar,D,2,D,34,22.2
 Utah Mammoth,Clayton Keller,claytonkeller,F,1,R,33,19.2
