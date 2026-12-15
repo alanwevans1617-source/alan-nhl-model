@@ -1,3 +1,7 @@
 home,away,home_ml,away_ml,total_line,over,under
-Boston Bruins,New Jersey Devils,135,-160,6.0,-118,-102
-Columbus Blue Jackets,Montreal Canadiens,100,-120,6.0,-110,-110
+Boston Bruins,Florida Panthers,100,-120,6.0,-120,100
+Buffalo Sabres,Calgary Flames,-155,130,6.5,-102,-118
+New Jersey Devils,New York Rangers,-250,200,6.5,-105,-115
+Pittsburgh Penguins,Tampa Bay Lightning,120,-145,5.5,-120,100
+Columbus Blue Jackets,Carolina Hurricanes,225,-275,6.0,-118,-102
+Detroit Red Wings,Los Angeles Kings,-110,-110,6.0,-110,-110

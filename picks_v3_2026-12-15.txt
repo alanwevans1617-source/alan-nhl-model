@@ -1,0 +1,43 @@
+
+Locked 04:30 PM ET: Florida Panthers at Boston Bruins (07:00 PM); Calgary Flames at Buffalo Sabres (07:00 PM); New York Rangers at New Jersey Devils (07:00 PM); Tampa Bay Lightning at Pittsburgh Penguins (07:00 PM); Carolina Hurricanes at Columbus Blue Jackets (07:00 PM); Los Angeles Kings at Detroit Red Wings (07:30 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+           Florida Panthers @ Boston Bruins         Boston Bruins ML   100    0.506   0.478  0.028        0.012       0.00
+           Florida Panthers @ Boston Bruins      Florida Panthers ML  -120    0.494   0.522 -0.028       -0.094       0.00
+           Florida Panthers @ Boston Bruins                 Over 6.0  -120    0.565   0.522  0.043        0.035       1.06
+           Florida Panthers @ Boston Bruins                Under 6.0   100    0.435   0.478 -0.043       -0.130       0.00
+            Calgary Flames @ Buffalo Sabres        Buffalo Sabres ML  -155    0.622   0.583  0.039        0.024       0.93
+            Calgary Flames @ Buffalo Sabres        Calgary Flames ML   130    0.378   0.417 -0.039       -0.132       0.00
+            Calgary Flames @ Buffalo Sabres                 Over 6.5  -102    0.479   0.483 -0.004       -0.052       0.00
+            Calgary Flames @ Buffalo Sabres                Under 6.5  -118    0.521   0.517  0.004       -0.037       0.00
+       New York Rangers @ New Jersey Devils     New Jersey Devils ML  -250    0.644   0.682 -0.038       -0.098       0.00
+       New York Rangers @ New Jersey Devils      New York Rangers ML   200    0.356   0.318  0.038        0.067       0.84
+       New York Rangers @ New Jersey Devils                 Over 6.5  -105    0.514   0.489  0.025        0.004       0.00
+       New York Rangers @ New Jersey Devils                Under 6.5  -115    0.486   0.511 -0.025       -0.091       0.00
+  Tampa Bay Lightning @ Pittsburgh Penguins   Pittsburgh Penguins ML   120    0.450   0.434  0.016       -0.009       0.00
+  Tampa Bay Lightning @ Pittsburgh Penguins   Tampa Bay Lightning ML  -145    0.550   0.566 -0.016       -0.072       0.00
+  Tampa Bay Lightning @ Pittsburgh Penguins                 Over 5.5  -120    0.593   0.522  0.072        0.088       2.00
+  Tampa Bay Lightning @ Pittsburgh Penguins                Under 5.5   100    0.407   0.478 -0.072       -0.187       0.00
+Carolina Hurricanes @ Columbus Blue Jackets Columbus Blue Jackets ML   225    0.332   0.296  0.037        0.080       0.89
+Carolina Hurricanes @ Columbus Blue Jackets   Carolina Hurricanes ML  -275    0.668   0.704 -0.037       -0.089       0.00
+Carolina Hurricanes @ Columbus Blue Jackets                 Over 6.0  -118    0.509   0.517 -0.008       -0.059       0.00
+Carolina Hurricanes @ Columbus Blue Jackets                Under 6.0  -102    0.491   0.483  0.008       -0.028       0.00
+      Los Angeles Kings @ Detroit Red Wings     Detroit Red Wings ML  -110    0.497   0.500 -0.003       -0.051       0.00
+      Los Angeles Kings @ Detroit Red Wings     Los Angeles Kings ML  -110    0.503   0.500  0.003       -0.040       0.00
+      Los Angeles Kings @ Detroit Red Wings                 Over 6.0  -110    0.457   0.500 -0.043       -0.128       0.00
+      Los Angeles Kings @ Detroit Red Wings                Under 6.0  -110    0.543   0.500  0.043        0.038       1.03
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Florida Panthers at Boston Bruins: no starters found in goalies.csv, no adjustment
+  Calgary Flames at Buffalo Sabres: no starters found in goalies.csv, no adjustment
+  New York Rangers at New Jersey Devils: no starters found in goalies.csv, no adjustment
+  Tampa Bay Lightning at Pittsburgh Penguins: no starters found in goalies.csv, no adjustment
+  Carolina Hurricanes at Columbus Blue Jackets: no starters found in goalies.csv, no adjustment
+  Los Angeles Kings at Detroit Red Wings: no starters found in goalies.csv, no adjustment
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Boston Bruins: Hampus Lindholm (Out, No. 2 D), David Pastrnak (Injured Reserve, No. 1 F), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
