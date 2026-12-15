@@ -41,3 +41,29 @@ Key players out, Boston Bruins: Hampus Lindholm (Out, No. 2 D), David Pastrnak (
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
 Key players out, Tampa Bay Lightning: Nikita Kucherov (Out, No. 2 F), Brandon Hagel (Injured Reserve, No. 3 F)
+
+Locked 05:30 PM ET: Winnipeg Jets at St. Louis Blues (08:00 PM); Seattle Kraken at Nashville Predators (08:00 PM); Toronto Maple Leafs at Minnesota Wild (08:00 PM)
+                                game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     Winnipeg Jets @ St. Louis Blues     St. Louis Blues ML  -115    0.525   0.511  0.014       -0.019       0.00
+     Winnipeg Jets @ St. Louis Blues       Winnipeg Jets ML  -105    0.475   0.489 -0.014       -0.072       0.00
+     Winnipeg Jets @ St. Louis Blues               Over 6.5   100    0.500   0.478  0.021       -0.001       0.00
+     Winnipeg Jets @ St. Louis Blues              Under 6.5  -120    0.500   0.522 -0.021       -0.082       0.00
+Seattle Kraken @ Nashville Predators Nashville Predators ML  -220    0.618   0.658 -0.040       -0.101       0.00
+Seattle Kraken @ Nashville Predators      Seattle Kraken ML   180    0.382   0.342  0.040        0.070       0.97
+Seattle Kraken @ Nashville Predators               Over 6.5  -110    0.473   0.500 -0.027       -0.096       0.00
+Seattle Kraken @ Nashville Predators              Under 6.5  -110    0.527   0.500  0.027        0.006       0.00
+Toronto Maple Leafs @ Minnesota Wild      Minnesota Wild ML  -185    0.656   0.622  0.033        0.010       0.46
+Toronto Maple Leafs @ Minnesota Wild Toronto Maple Leafs ML   154    0.344   0.378 -0.033       -0.125       0.00
+Toronto Maple Leafs @ Minnesota Wild               Over 6.0  -105    0.518   0.489  0.029        0.012       0.00
+Toronto Maple Leafs @ Minnesota Wild              Under 6.0  -115    0.482   0.511 -0.029       -0.099       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Winnipeg Jets at St. Louis Blues: no starters found in goalies.csv, no adjustment
+  Seattle Kraken at Nashville Predators: no starters found in goalies.csv, no adjustment
+  Toronto Maple Leafs at Minnesota Wild: no starters found in goalies.csv, no adjustment
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, St. Louis Blues: Robert Thomas (Out, No. 1 F)
+Key players out, Minnesota Wild: Kirill Kaprizov (Injured Reserve, No. 1 F)

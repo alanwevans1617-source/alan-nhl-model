@@ -80,11 +80,14 @@
       "New York Rangers @ New Jersey Devils",
       "Tampa Bay Lightning @ Pittsburgh Penguins",
       "Carolina Hurricanes @ Columbus Blue Jackets",
-      "Los Angeles Kings @ Detroit Red Wings"
+      "Los Angeles Kings @ Detroit Red Wings",
+      "Winnipeg Jets @ St. Louis Blues",
+      "Seattle Kraken @ Nashville Predators",
+      "Toronto Maple Leafs @ Minnesota Wild"
     ]
   },
   "morning_done": "2026-12-15",
-  "odds_credits_remaining": "426",
+  "odds_credits_remaining": "424",
   "odds_pulls": {
     "2026-12-04": 4,
     "2026-12-05": 6,
@@ -95,6 +98,6 @@
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 1,
-    "2026-12-15": 1
+    "2026-12-15": 2
   }
 }
