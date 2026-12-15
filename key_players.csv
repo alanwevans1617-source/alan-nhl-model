@@ -9,11 +9,11 @@ Boston Bruins,Hampus Lindholm,hampuslindholm,D,2,D,31,20.4
 Boston Bruins,David Pastrnak,davidpastrnak,F,1,R,27,19.6
 Boston Bruins,Pavel Zacha,pavelzacha,F,2,C,31,19.2
 Boston Bruins,JJ Peterka,jjpeterka,F,3,R,32,17.5
-Buffalo Sabres,Rasmus Dahlin,rasmusdahlin,D,1,D,29,25.0
-Buffalo Sabres,Owen Power,owenpower,D,2,D,32,24.8
-Buffalo Sabres,Zach Benson,zachbenson,F,1,L,30,20.3
-Buffalo Sabres,Tage Thompson,tagethompson,F,2,C,32,20.0
-Buffalo Sabres,Jack Quinn,jackquinn,F,3,R,32,18.9
+Buffalo Sabres,Rasmus Dahlin,rasmusdahlin,D,1,D,30,25.1
+Buffalo Sabres,Owen Power,owenpower,D,2,D,33,24.8
+Buffalo Sabres,Zach Benson,zachbenson,F,1,L,31,20.4
+Buffalo Sabres,Tage Thompson,tagethompson,F,2,C,33,20.0
+Buffalo Sabres,Jack Quinn,jackquinn,F,3,R,33,19.0
 Calgary Flames,Kevin Bahl,kevinbahl,D,1,D,16,21.9
 Calgary Flames,Zach Whitecloud,zachwhitecloud,D,2,D,34,21.3
 Calgary Flames,Joel Farabee,joelfarabee,F,1,L,34,18.9
@@ -29,11 +29,11 @@ Chicago Blackhawks,Alex Vlasic,alexvlasic,D,2,D,34,22.3
 Chicago Blackhawks,Connor Bedard,connorbedard,F,1,C,15,20.1
 Chicago Blackhawks,Frank Nazar,franknazar,F,2,C,32,18.5
 Chicago Blackhawks,Roman Kantserov,romankantserov,F,3,R,34,18.3
-Colorado Avalanche,Cale Makar,calemakar,D,1,D,28,23.6
-Colorado Avalanche,Devon Toews,devontoews,D,2,D,32,22.7
+Colorado Avalanche,Cale Makar,calemakar,D,1,D,29,23.7
+Colorado Avalanche,Devon Toews,devontoews,D,2,D,33,22.7
 Colorado Avalanche,Nathan MacKinnon,nathanmackinnon,F,1,C,20,20.2
-Colorado Avalanche,Martin Necas,martinnecas,F,2,C,28,19.7
-Colorado Avalanche,Artturi Lehkonen,artturilehkonen,F,3,L,32,18.9
+Colorado Avalanche,Martin Necas,martinnecas,F,2,C,29,19.7
+Colorado Avalanche,Artturi Lehkonen,artturilehkonen,F,3,L,33,19.0
 Columbus Blue Jackets,Zach Werenski,zachwerenski,D,1,D,31,27.8
 Columbus Blue Jackets,Damon Severson,damonseverson,D,2,D,29,22.3
 Columbus Blue Jackets,Charlie Coyle,charliecoyle,F,1,C,31,20.3
@@ -49,16 +49,16 @@ Detroit Red Wings,Justin Faulk,justinfaulk,D,2,D,32,21.1
 Detroit Red Wings,Lucas Raymond,lucasraymond,F,1,L,32,19.9
 Detroit Red Wings,Alex DeBrincat,alexdebrincat,F,2,R,32,19.7
 Detroit Red Wings,Andrew Copp,andrewcopp,F,3,C,32,19.0
-Edmonton Oilers,Evan Bouchard,evanbouchard,D,1,D,35,25.5
-Edmonton Oilers,Ryan Shea,ryanshea,D,2,D,35,22.9
-Edmonton Oilers,Connor McDavid,connormcdavid,F,1,C,35,23.8
-Edmonton Oilers,Leon Draisaitl,leondraisaitl,F,2,C,35,22.3
-Edmonton Oilers,Ryan Nugent-Hopkins,ryannugenthopkins,F,3,C,21,18.6
-Florida Panthers,Seth Jones,sethjones,D,1,D,33,24.3
-Florida Panthers,Gustav Forsling,gustavforsling,D,2,D,32,21.5
-Florida Panthers,Sam Reinhart,samreinhart,F,1,C,33,20.2
-Florida Panthers,Aleksander Barkov,aleksanderbarkov,F,2,C,11,19.0
-Florida Panthers,Carter Verhaeghe,carterverhaeghe,F,3,C,33,18.0
+Edmonton Oilers,Evan Bouchard,evanbouchard,D,1,D,36,25.5
+Edmonton Oilers,Ryan Shea,ryanshea,D,2,D,36,22.9
+Edmonton Oilers,Connor McDavid,connormcdavid,F,1,C,36,23.8
+Edmonton Oilers,Leon Draisaitl,leondraisaitl,F,2,C,36,22.3
+Edmonton Oilers,Ryan Nugent-Hopkins,ryannugenthopkins,F,3,C,22,18.6
+Florida Panthers,Seth Jones,sethjones,D,1,D,34,24.4
+Florida Panthers,Gustav Forsling,gustavforsling,D,2,D,33,21.6
+Florida Panthers,Sam Reinhart,samreinhart,F,1,C,34,20.2
+Florida Panthers,Aleksander Barkov,aleksanderbarkov,F,2,C,12,19.0
+Florida Panthers,Carter Verhaeghe,carterverhaeghe,F,3,C,34,18.0
 Los Angeles Kings,Drew Doughty,drewdoughty,D,1,D,29,22.1
 Los Angeles Kings,Brandt Clarke,brandtclarke,D,2,D,30,20.3
 Los Angeles Kings,Artemi Panarin,artemipanarin,F,1,L,26,20.7
@@ -69,11 +69,11 @@ Minnesota Wild,Brock Faber,brockfaber,D,2,D,14,26.4
 Minnesota Wild,Kirill Kaprizov,kirillkaprizov,F,1,L,34,21.5
 Minnesota Wild,Matt Boldy,mattboldy,F,2,L,35,21.3
 Minnesota Wild,Joel Eriksson Ek,joelerikssonek,F,3,C,35,19.3
-Montreal Canadiens,Lane Hutson,lanehutson,D,1,D,34,25.4
-Montreal Canadiens,Mike Matheson,mikematheson,D,2,D,11,23.5
-Montreal Canadiens,Nick Suzuki,nicksuzuki,F,1,C,28,20.4
-Montreal Canadiens,Dylan Larkin,dylanlarkin,F,2,C,20,19.7
-Montreal Canadiens,Cole Caufield,colecaufield,F,3,R,34,18.5
+Montreal Canadiens,Lane Hutson,lanehutson,D,1,D,35,25.4
+Montreal Canadiens,Mike Matheson,mikematheson,D,2,D,12,23.5
+Montreal Canadiens,Nick Suzuki,nicksuzuki,F,1,C,29,20.4
+Montreal Canadiens,Dylan Larkin,dylanlarkin,F,2,C,21,19.4
+Montreal Canadiens,Cole Caufield,colecaufield,F,3,R,35,18.5
 Nashville Predators,Roman Josi,romanjosi,D,1,D,33,25.1
 Nashville Predators,Adam Wilsby,adamwilsby,D,2,D,33,20.3
 Nashville Predators,Ryan O'Reilly,ryanoreilly,F,1,C,33,20.2
@@ -94,26 +94,26 @@ New York Rangers,Marcus Pettersson,marcuspettersson,D,2,D,33,21.4
 New York Rangers,Mika Zibanejad,mikazibanejad,F,1,C,32,20.3
 New York Rangers,J.T. Miller,jtmiller,F,2,C,33,19.5
 New York Rangers,Alexis Lafrenire,alexislafrenire,F,3,L,33,18.5
-Ottawa Senators,Jake Sanderson,jakesanderson,D,1,D,27,23.4
-Ottawa Senators,Thomas Chabot,thomaschabot,D,2,D,31,23.0
-Ottawa Senators,Tim Sttzle,timsttzle,F,1,C,35,21.1
-Ottawa Senators,Shane Pinto,shanepinto,F,2,C,35,19.9
-Ottawa Senators,Ridly Greig,ridlygreig,F,3,C,31,17.9
-Philadelphia Flyers,Travis Sanheim,travissanheim,D,1,D,34,24.2
-Philadelphia Flyers,Jamie Drysdale,jamiedrysdale,D,2,D,34,22.6
-Philadelphia Flyers,Christian Dvorak,christiandvorak,F,1,C,34,17.8
-Philadelphia Flyers,Trevor Zegras,trevorzegras,F,2,C,34,17.8
-Philadelphia Flyers,Travis Konecny,traviskonecny,F,3,R,24,17.4
+Ottawa Senators,Jake Sanderson,jakesanderson,D,1,D,28,23.5
+Ottawa Senators,Thomas Chabot,thomaschabot,D,2,D,32,23.1
+Ottawa Senators,Tim Sttzle,timsttzle,F,1,C,36,21.2
+Ottawa Senators,Shane Pinto,shanepinto,F,2,C,36,20.0
+Ottawa Senators,Ridly Greig,ridlygreig,F,3,C,32,17.9
+Philadelphia Flyers,Travis Sanheim,travissanheim,D,1,D,35,24.3
+Philadelphia Flyers,Jamie Drysdale,jamiedrysdale,D,2,D,35,22.6
+Philadelphia Flyers,Christian Dvorak,christiandvorak,F,1,C,35,17.8
+Philadelphia Flyers,Trevor Zegras,trevorzegras,F,2,C,35,17.8
+Philadelphia Flyers,Travis Konecny,traviskonecny,F,3,R,25,17.3
 Pittsburgh Penguins,Erik Karlsson,erikkarlsson,D,1,D,33,23.0
 Pittsburgh Penguins,Kris Letang,krisletang,D,2,D,33,19.9
 Pittsburgh Penguins,Rickard Rakell,rickardrakell,F,1,R,32,19.6
 Pittsburgh Penguins,Sidney Crosby,sidneycrosby,F,2,C,33,19.4
 Pittsburgh Penguins,Evgeni Malkin,evgenimalkin,F,3,C,29,17.9
-San Jose Sharks,Jacob Trouba,jacobtrouba,D,1,D,32,21.8
-San Jose Sharks,Darnell Nurse,darnellnurse,D,2,D,35,21.3
-San Jose Sharks,Macklin Celebrini,macklincelebrini,F,1,C,34,22.3
-San Jose Sharks,Alexander Wennberg,alexanderwennberg,F,2,C,24,19.5
-San Jose Sharks,Will Smith,willsmith,F,3,C,36,18.6
+San Jose Sharks,Jacob Trouba,jacobtrouba,D,1,D,33,21.9
+San Jose Sharks,Darnell Nurse,darnellnurse,D,2,D,36,21.3
+San Jose Sharks,Macklin Celebrini,macklincelebrini,F,1,C,35,22.2
+San Jose Sharks,Alexander Wennberg,alexanderwennberg,F,2,C,25,19.4
+San Jose Sharks,Will Smith,willsmith,F,3,C,37,18.5
 Seattle Kraken,Brandon Montour,brandonmontour,D,1,D,30,24.5
 Seattle Kraken,Ryker Evans,rykerevans,D,2,D,31,22.4
 Seattle Kraken,Matty Beniers,mattybeniers,F,1,C,31,18.6
@@ -135,14 +135,14 @@ Toronto Maple Leafs,Auston Matthews,austonmatthews,F,1,C,34,20.7
 Toronto Maple Leafs,William Nylander,williamnylander,F,2,R,34,19.2
 Toronto Maple Leafs,Kirill Marchenko,kirillmarchenko,F,3,R,22,17.5
 Utah Mammoth,Mikhail Sergachev,mikhailsergachev,D,1,D,28,24.2
-Utah Mammoth,MacKenzie Weegar,mackenzieweegar,D,2,D,34,22.2
-Utah Mammoth,Clayton Keller,claytonkeller,F,1,R,33,19.2
-Utah Mammoth,Vincent Trocheck,vincenttrocheck,F,2,C,34,18.9
-Utah Mammoth,Logan Cooley,logancooley,F,3,C,30,18.8
-Vancouver Canucks,Filip Hronek,filiphronek,D,1,D,35,27.1
+Utah Mammoth,MacKenzie Weegar,mackenzieweegar,D,2,D,35,22.1
+Utah Mammoth,Clayton Keller,claytonkeller,F,1,R,34,19.1
+Utah Mammoth,Vincent Trocheck,vincenttrocheck,F,2,C,35,18.9
+Utah Mammoth,Logan Cooley,logancooley,F,3,C,31,18.8
+Vancouver Canucks,Filip Hronek,filiphronek,D,1,D,36,27.1
 Vancouver Canucks,Zeev Buium,zeevbuium,D,2,D,29,22.1
-Vancouver Canucks,Elias Pettersson,eliaspettersson,F,1,C,25,20.7
-Vancouver Canucks,Brock Boeser,brockboeser,F,2,R,35,19.8
+Vancouver Canucks,Elias Pettersson,eliaspettersson,F,1,C,26,20.7
+Vancouver Canucks,Brock Boeser,brockboeser,F,2,R,36,19.7
 Vancouver Canucks,Filip Chytil,filipchytil,F,3,C,15,18.4
 Vegas Golden Knights,Shea Theodore,sheatheodore,D,1,D,34,22.2
 Vegas Golden Knights,Brayden McNabb,braydenmcnabb,D,2,D,34,20.3
