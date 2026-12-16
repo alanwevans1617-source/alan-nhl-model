@@ -82,11 +82,13 @@
       "Washington Capitals @ Dallas Stars"
     ],
     "2026-12-16": [
-      "New York Rangers @ Philadelphia Flyers"
+      "New York Rangers @ Philadelphia Flyers",
+      "New York Islanders @ Colorado Avalanche",
+      "Vancouver Canucks @ Anaheim Ducks"
     ]
   },
   "morning_done": "2026-12-16",
-  "odds_credits_remaining": "420",
+  "odds_credits_remaining": "418",
   "odds_pulls": {
     "2026-12-05": 6,
     "2026-12-06": 4,
@@ -97,6 +99,6 @@
     "2026-12-11": 2,
     "2026-12-12": 1,
     "2026-12-15": 3,
-    "2026-12-16": 1
+    "2026-12-16": 2
   }
 }

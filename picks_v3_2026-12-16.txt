@@ -12,3 +12,24 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   New York Rangers at Philadelphia Flyers: Dylan Garand, Likely (+0.04 goals/gm) vs Joseph Woll (+0.02 goals/gm); expected total 5.97
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 06:30 PM ET: New York Islanders at Colorado Avalanche (09:00 PM); Vancouver Canucks at Anaheim Ducks (09:00 PM)
+                                   game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+New York Islanders @ Colorado Avalanche Colorado Avalanche ML  -275    0.644   0.701 -0.057       -0.121       0.00
+New York Islanders @ Colorado Avalanche New York Islanders ML   220    0.356   0.299  0.057        0.138       1.57
+New York Islanders @ Colorado Avalanche              Over 6.0  -120    0.482   0.522 -0.040       -0.117       0.00
+New York Islanders @ Colorado Avalanche             Under 6.0   100    0.518   0.478  0.040        0.037       0.91
+      Vancouver Canucks @ Anaheim Ducks      Anaheim Ducks ML  -275    0.647   0.701 -0.055       -0.118       0.00
+      Vancouver Canucks @ Anaheim Ducks  Vancouver Canucks ML   220    0.353   0.299  0.055        0.131       1.49
+      Vancouver Canucks @ Anaheim Ducks              Over 7.0   105    0.464   0.468 -0.004       -0.049       0.00
+      Vancouver Canucks @ Anaheim Ducks             Under 7.0  -125    0.536   0.532  0.004       -0.035       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New York Islanders at Colorado Avalanche: Semyon Varlamov, Likely (+0.06 goals/gm) vs Ilya Nabokov (+0.02 goals/gm); expected total 6.07
+  Vancouver Canucks at Anaheim Ducks: Leevi Merilainen, no stats (+0.10 goals/gm) vs Ville Husso (-0.01 goals/gm); expected total 6.96
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
+Key players out, Vancouver Canucks: Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
