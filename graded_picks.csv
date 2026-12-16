@@ -599,6 +599,15 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-11,v3,New York Islanders @ Carolina Hurricanes,New York Islanders ML,325,0.293,0.225,0.068,L,-1.0,New York Islanders 2 - Carolina Hurricanes 3 OT
 2026-12-12,v3,New Jersey Devils @ Boston Bruins,Over 6.0,-118,0.578,0.517,0.061,W,0.847,New Jersey Devils 5 - Boston Bruins 3
 2026-12-12,v3,Montreal Canadiens @ Columbus Blue Jackets,Columbus Blue Jackets ML,100,0.547,0.478,0.069,L,-1.0,Montreal Canadiens 5 - Columbus Blue Jackets 2
+2026-12-15,v3,Florida Panthers @ Boston Bruins,Over 6.0,-120,0.565,0.522,0.043,W,0.833,Florida Panthers 3 - Boston Bruins 4 OT
+2026-12-15,v3,Calgary Flames @ Buffalo Sabres,Buffalo Sabres ML,-155,0.622,0.583,0.039,W,0.645,Calgary Flames 3 - Buffalo Sabres 4 OT
+2026-12-15,v3,New York Rangers @ New Jersey Devils,New York Rangers ML,200,0.356,0.318,0.038,W,2.0,New York Rangers 3 - New Jersey Devils 2
+2026-12-15,v3,Tampa Bay Lightning @ Pittsburgh Penguins,Over 5.5,-120,0.593,0.522,0.072,W,0.833,Tampa Bay Lightning 2 - Pittsburgh Penguins 6
+2026-12-15,v3,Carolina Hurricanes @ Columbus Blue Jackets,Columbus Blue Jackets ML,225,0.332,0.296,0.037,L,-1.0,Carolina Hurricanes 8 - Columbus Blue Jackets 2
+2026-12-15,v3,Los Angeles Kings @ Detroit Red Wings,Under 6.0,-110,0.543,0.5,0.043,W,0.909,Los Angeles Kings 0 - Detroit Red Wings 3
+2026-12-15,v3,Seattle Kraken @ Nashville Predators,Seattle Kraken ML,180,0.382,0.342,0.04,W,1.8,Seattle Kraken 8 - Nashville Predators 2
+2026-12-15,v3,Toronto Maple Leafs @ Minnesota Wild,Minnesota Wild ML,-185,0.656,0.622,0.033,W,0.541,Toronto Maple Leafs 2 - Minnesota Wild 3 OT
+2026-12-15,v3,Washington Capitals @ Dallas Stars,Over 5.5,-115,0.571,0.511,0.06,L,-1.0,Washington Capitals 3 - Dallas Stars 1
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
