@@ -33,3 +33,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
 Key players out, Vancouver Canucks: Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
+
+Locked 07:30 PM ET: San Jose Sharks at Vegas Golden Knights (10:00 PM)
+                                  game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+San Jose Sharks @ Vegas Golden Knights Vegas Golden Knights ML  -250    0.671   0.682 -0.011       -0.061       0.00
+San Jose Sharks @ Vegas Golden Knights      San Jose Sharks ML   200    0.329   0.318  0.011       -0.012       0.00
+San Jose Sharks @ Vegas Golden Knights                Over 7.0   110    0.406   0.453 -0.047       -0.148       0.00
+San Jose Sharks @ Vegas Golden Knights               Under 7.0  -135    0.594   0.547  0.047        0.034       1.16
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  San Jose Sharks at Vegas Golden Knights: Yaroslav Askarov (-0.02 goals/gm) vs Adin Hill, Unconfirmed (+0.09 goals/gm); expected total 6.65
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
