@@ -608,6 +608,12 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-15,v3,Seattle Kraken @ Nashville Predators,Seattle Kraken ML,180,0.382,0.342,0.04,W,1.8,Seattle Kraken 8 - Nashville Predators 2
 2026-12-15,v3,Toronto Maple Leafs @ Minnesota Wild,Minnesota Wild ML,-185,0.656,0.622,0.033,W,0.541,Toronto Maple Leafs 2 - Minnesota Wild 3 OT
 2026-12-15,v3,Washington Capitals @ Dallas Stars,Over 5.5,-115,0.571,0.511,0.06,L,-1.0,Washington Capitals 3 - Dallas Stars 1
+2026-12-16,v3,New York Rangers @ Philadelphia Flyers,New York Rangers ML,135,0.481,0.409,0.072,L,-1.0,New York Rangers 2 - Philadelphia Flyers 4
+2026-12-16,v3,New York Rangers @ Philadelphia Flyers,Under 6.0,-110,0.537,0.5,0.037,P,0.0,New York Rangers 2 - Philadelphia Flyers 4
+2026-12-16,v3,New York Islanders @ Colorado Avalanche,New York Islanders ML,220,0.356,0.299,0.057,L,-1.0,New York Islanders 3 - Colorado Avalanche 5
+2026-12-16,v3,New York Islanders @ Colorado Avalanche,Under 6.0,100,0.518,0.478,0.04,L,-1.0,New York Islanders 3 - Colorado Avalanche 5
+2026-12-16,v3,Vancouver Canucks @ Anaheim Ducks,Vancouver Canucks ML,220,0.353,0.299,0.055,L,-1.0,Vancouver Canucks 2 - Anaheim Ducks 4
+2026-12-16,v3,San Jose Sharks @ Vegas Golden Knights,Under 7.0,-135,0.594,0.547,0.047,P,0.0,San Jose Sharks 4 - Vegas Golden Knights 3 SO
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
