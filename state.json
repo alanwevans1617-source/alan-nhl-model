@@ -79,11 +79,12 @@
       "Los Angeles Kings @ Pittsburgh Penguins",
       "Detroit Red Wings @ Washington Capitals",
       "Seattle Kraken @ Columbus Blue Jackets",
-      "Toronto Maple Leafs @ New Jersey Devils"
+      "Toronto Maple Leafs @ New Jersey Devils",
+      "Dallas Stars @ Edmonton Oilers"
     ]
   },
   "morning_done": "2026-12-17",
-  "odds_credits_remaining": "414",
+  "odds_credits_remaining": "412",
   "odds_pulls": {
     "2026-12-06": 4,
     "2026-12-07": 3,
@@ -94,6 +95,6 @@
     "2026-12-12": 1,
     "2026-12-15": 3,
     "2026-12-16": 3,
-    "2026-12-17": 1
+    "2026-12-17": 2
   }
 }
