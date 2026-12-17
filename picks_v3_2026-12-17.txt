@@ -1,0 +1,44 @@
+
+Locked 04:30 PM ET: St. Louis Blues at Boston Bruins (07:00 PM); Calgary Flames at Tampa Bay Lightning (07:00 PM); Los Angeles Kings at Pittsburgh Penguins (07:00 PM); Detroit Red Wings at Washington Capitals (07:00 PM); Seattle Kraken at Columbus Blue Jackets (07:00 PM); Toronto Maple Leafs at New Jersey Devils (07:30 PM)
+                                   game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+        St. Louis Blues @ Boston Bruins         Boston Bruins ML  -155    0.505   0.583 -0.078       -0.169        0.0
+        St. Louis Blues @ Boston Bruins       St. Louis Blues ML   130    0.495   0.417  0.078        0.139        2.0
+        St. Louis Blues @ Boston Bruins                 Over 6.5  -110    0.477   0.500 -0.023       -0.089        0.0
+        St. Louis Blues @ Boston Bruins                Under 6.5  -110    0.523   0.500  0.023       -0.002        0.0
+   Calgary Flames @ Tampa Bay Lightning   Tampa Bay Lightning ML  -235    0.647   0.674 -0.027       -0.078        0.0
+   Calgary Flames @ Tampa Bay Lightning        Calgary Flames ML   195    0.353   0.326  0.027        0.042        0.0
+   Calgary Flames @ Tampa Bay Lightning                 Over 6.5  -110    0.488   0.500 -0.012       -0.069        0.0
+   Calgary Flames @ Tampa Bay Lightning                Under 6.5  -110    0.512   0.500  0.012       -0.022        0.0
+Los Angeles Kings @ Pittsburgh Penguins   Pittsburgh Penguins ML  -120    0.547   0.522  0.026        0.004        0.0
+Los Angeles Kings @ Pittsburgh Penguins     Los Angeles Kings ML   100    0.453   0.478 -0.026       -0.095        0.0
+Los Angeles Kings @ Pittsburgh Penguins                 Over 6.5   100    0.474   0.478 -0.005       -0.053        0.0
+Los Angeles Kings @ Pittsburgh Penguins                Under 6.5  -120    0.526   0.522  0.005       -0.035        0.0
+Detroit Red Wings @ Washington Capitals   Washington Capitals ML  -175    0.594   0.609 -0.015       -0.066        0.0
+Detroit Red Wings @ Washington Capitals     Detroit Red Wings ML   145    0.406   0.391  0.015       -0.006        0.0
+Detroit Red Wings @ Washington Capitals                 Over 6.0  -118    0.538   0.517  0.021       -0.006        0.0
+Detroit Red Wings @ Washington Capitals                Under 6.0  -102    0.462   0.483 -0.021       -0.086        0.0
+ Seattle Kraken @ Columbus Blue Jackets Columbus Blue Jackets ML  -190    0.554   0.626 -0.072       -0.155        0.0
+ Seattle Kraken @ Columbus Blue Jackets        Seattle Kraken ML   155    0.446   0.374  0.072        0.138        2.0
+ Seattle Kraken @ Columbus Blue Jackets                 Over 6.5  -105    0.430   0.489 -0.059       -0.161        0.0
+ Seattle Kraken @ Columbus Blue Jackets                Under 6.5  -115    0.570   0.511  0.059        0.066        1.9
+Toronto Maple Leafs @ New Jersey Devils     New Jersey Devils ML  -210    0.674   0.647  0.028       -0.005        0.0
+Toronto Maple Leafs @ New Jersey Devils   Toronto Maple Leafs ML   170    0.326   0.353 -0.028       -0.120        0.0
+Toronto Maple Leafs @ New Jersey Devils                 Over 6.5   100    0.472   0.478 -0.006       -0.055        0.0
+Toronto Maple Leafs @ New Jersey Devils                Under 6.5  -120    0.528   0.522  0.006       -0.033        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  St. Louis Blues at Boston Bruins: Joel Hofer, Unconfirmed (+0.20 goals/gm) vs Jeremy Swayman (+0.00 goals/gm); expected total 6.37
+  Calgary Flames at Tampa Bay Lightning: Dustin Wolf (-0.05 goals/gm) vs Dennis Hildeby (-0.11 goals/gm); expected total 6.45
+  Los Angeles Kings at Pittsburgh Penguins: Darcy Kuemper, Likely (-0.08 goals/gm) vs Sergei Murashov (+0.00 goals/gm); expected total 6.35
+  Detroit Red Wings at Washington Capitals: Michal Postava (+0.12 goals/gm) vs Logan Thompson, Likely (+0.02 goals/gm); expected total 6.38
+  Seattle Kraken at Columbus Blue Jackets: Philipp Grubauer, Unconfirmed (+0.04 goals/gm) vs Cam Talbot (+0.08 goals/gm); expected total 6.08
+  Toronto Maple Leafs at New Jersey Devils: Anthony Stolarz, Unconfirmed (+0.08 goals/gm) vs Connor Hellebuyck, Likely (+0.13 goals/gm); expected total 6.36
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
