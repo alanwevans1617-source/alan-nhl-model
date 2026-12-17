@@ -56,3 +56,18 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Dallas Stars at Edmonton Oilers: Casey DeSmith (-0.19 goals/gm) vs Devon Levi (+0.03 goals/gm); expected total 6.02
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 06:30 PM ET: Carolina Hurricanes at Utah Mammoth (09:00 PM)
+                              game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Carolina Hurricanes @ Utah Mammoth        Utah Mammoth ML   154    0.364   0.375 -0.011       -0.076        0.0
+Carolina Hurricanes @ Utah Mammoth Carolina Hurricanes ML  -190    0.636   0.625  0.011       -0.029        0.0
+Carolina Hurricanes @ Utah Mammoth               Over 6.5  -110    0.511   0.500  0.011       -0.025        0.0
+Carolina Hurricanes @ Utah Mammoth              Under 6.5  -110    0.489   0.500 -0.011       -0.066        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Carolina Hurricanes at Utah Mammoth: Brandon Bussi, Likely (-0.01 goals/gm) vs Karel Vejmelka, Likely (-0.02 goals/gm); expected total 6.59
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Utah Mammoth: Mikhail Sergachev (Injured Reserve, No. 1 D)
