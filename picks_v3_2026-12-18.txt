@@ -58,3 +58,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Anaheim Ducks at Minnesota Wild: Ville Husso, Likely (-0.02 goals/gm) vs Filip Gustavsson, Likely (-0.16 goals/gm); expected total 6.88
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Minnesota Wild: Kirill Kaprizov (Injured Reserve, No. 1 F)
+
+Locked 06:30 PM ET: Carolina Hurricanes at Colorado Avalanche (09:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Carolina Hurricanes @ Colorado Avalanche  Colorado Avalanche ML   100    0.427   0.478 -0.052       -0.147       0.00
+Carolina Hurricanes @ Colorado Avalanche Carolina Hurricanes ML  -120    0.573   0.522  0.052        0.051       1.54
+Carolina Hurricanes @ Colorado Avalanche               Over 6.5  -105    0.461   0.489 -0.028       -0.099       0.00
+Carolina Hurricanes @ Colorado Avalanche              Under 6.5  -115    0.539   0.511  0.028        0.007       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Carolina Hurricanes at Colorado Avalanche: Pyotr Kochetkov, Unconfirmed (+0.14 goals/gm) vs Scott Wedgewood (-0.08 goals/gm); expected total 6.28
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Colorado Avalanche: Nathan MacKinnon (Injured Reserve, No. 1 F)
