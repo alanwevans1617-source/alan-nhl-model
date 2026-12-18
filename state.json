@@ -76,11 +76,15 @@
       "Carolina Hurricanes @ Utah Mammoth"
     ],
     "2026-12-18": [
-      "Chicago Blackhawks @ Ottawa Senators"
+      "Chicago Blackhawks @ Ottawa Senators",
+      "Nashville Predators @ New York Rangers",
+      "Detroit Red Wings @ Philadelphia Flyers",
+      "Seattle Kraken @ Pittsburgh Penguins",
+      "Montreal Canadiens @ Buffalo Sabres"
     ]
   },
   "morning_done": "2026-12-18",
-  "odds_credits_remaining": "408",
+  "odds_credits_remaining": "406",
   "odds_pulls": {
     "2026-12-07": 3,
     "2026-12-08": 3,
@@ -91,6 +95,6 @@
     "2026-12-15": 3,
     "2026-12-16": 3,
     "2026-12-17": 3,
-    "2026-12-18": 1
+    "2026-12-18": 2
   }
 }
