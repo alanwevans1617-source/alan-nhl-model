@@ -29,3 +29,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Calgary Flames at Florida Panthers: Devin Cooley, Unconfirmed (+0.04 goals/gm) vs Jacob Markstrom, Unconfirmed (+0.09 goals/gm); expected total 6.23
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+
+Locked 01:00 PM ET: Utah Mammoth at Edmonton Oilers (03:30 PM)
+                          game                bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Utah Mammoth @ Edmonton Oilers Edmonton Oilers ML  -118    0.555   0.517  0.038        0.025       0.75
+Utah Mammoth @ Edmonton Oilers    Utah Mammoth ML  -102    0.445   0.483 -0.038       -0.119       0.00
+Utah Mammoth @ Edmonton Oilers           Over 6.0  -120    0.505   0.522 -0.017       -0.075       0.00
+Utah Mammoth @ Edmonton Oilers          Under 6.0   100    0.495   0.478  0.017       -0.009       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Utah Mammoth at Edmonton Oilers: Karel Vejmelka, Unconfirmed (+0.01 goals/gm) vs Tristan Jarry (+0.03 goals/gm); expected total 6.20
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).

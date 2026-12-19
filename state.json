@@ -81,11 +81,12 @@
     ],
     "2026-12-19": [
       "Boston Bruins @ New Jersey Devils",
-      "Calgary Flames @ Florida Panthers"
+      "Calgary Flames @ Florida Panthers",
+      "Utah Mammoth @ Edmonton Oilers"
     ]
   },
   "morning_done": "2026-12-19",
-  "odds_credits_remaining": "396",
+  "odds_credits_remaining": "394",
   "odds_pulls": {
     "2026-12-08": 3,
     "2026-12-09": 2,
@@ -96,6 +97,6 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 5,
-    "2026-12-19": 2
+    "2026-12-19": 3
   }
 }
