@@ -80,11 +80,12 @@
       "New York Islanders @ Vegas Golden Knights"
     ],
     "2026-12-19": [
-      "Boston Bruins @ New Jersey Devils"
+      "Boston Bruins @ New Jersey Devils",
+      "Calgary Flames @ Florida Panthers"
     ]
   },
   "morning_done": "2026-12-19",
-  "odds_credits_remaining": "398",
+  "odds_credits_remaining": "396",
   "odds_pulls": {
     "2026-12-08": 3,
     "2026-12-09": 2,
@@ -95,6 +96,6 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 5,
-    "2026-12-19": 1
+    "2026-12-19": 2
   }
 }

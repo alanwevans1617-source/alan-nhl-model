@@ -14,3 +14,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+
+Locked 10:30 AM ET: Calgary Flames at Florida Panthers (01:00 PM)
+                             game                 bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Calgary Flames @ Florida Panthers Florida Panthers ML  -275    0.645   0.701 -0.056       -0.120       0.00
+Calgary Flames @ Florida Panthers   Calgary Flames ML   220    0.355   0.299  0.056        0.135       1.53
+Calgary Flames @ Florida Panthers            Over 6.0  -115    0.511   0.511  0.000       -0.045       0.00
+Calgary Flames @ Florida Panthers           Under 6.0  -105    0.489   0.489 -0.000       -0.045       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Calgary Flames at Florida Panthers: Devin Cooley, Unconfirmed (+0.04 goals/gm) vs Jacob Markstrom, Unconfirmed (+0.09 goals/gm); expected total 6.23
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
