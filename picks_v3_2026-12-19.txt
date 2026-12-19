@@ -43,3 +43,39 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Utah Mammoth at Edmonton Oilers: Karel Vejmelka, Unconfirmed (+0.01 goals/gm) vs Tristan Jarry (+0.03 goals/gm); expected total 6.20
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 04:30 PM ET: Tampa Bay Lightning at Toronto Maple Leafs (07:00 PM); St. Louis Blues at Washington Capitals (07:00 PM); Los Angeles Kings at Columbus Blue Jackets (07:00 PM); Montreal Canadiens at Minnesota Wild (07:00 PM); Dallas Stars at Winnipeg Jets (07:00 PM)
+                                     game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Tampa Bay Lightning @ Toronto Maple Leafs   Toronto Maple Leafs ML   115    0.472   0.447  0.025        0.015       0.00
+Tampa Bay Lightning @ Toronto Maple Leafs   Tampa Bay Lightning ML  -135    0.528   0.553 -0.025       -0.081       0.00
+Tampa Bay Lightning @ Toronto Maple Leafs                 Over 6.0  -115    0.510   0.511 -0.001       -0.046       0.00
+Tampa Bay Lightning @ Toronto Maple Leafs                Under 6.0  -105    0.490   0.489  0.001       -0.044       0.00
+    St. Louis Blues @ Washington Capitals   Washington Capitals ML  -180    0.539   0.616 -0.077       -0.161       0.00
+    St. Louis Blues @ Washington Capitals       St. Louis Blues ML   150    0.461   0.384  0.077        0.151       2.00
+    St. Louis Blues @ Washington Capitals                 Over 6.5   100    0.508   0.478  0.029        0.015       0.00
+    St. Louis Blues @ Washington Capitals                Under 6.5  -120    0.492   0.522 -0.029       -0.097       0.00
+Los Angeles Kings @ Columbus Blue Jackets Columbus Blue Jackets ML  -105    0.496   0.489  0.006       -0.032       0.00
+Los Angeles Kings @ Columbus Blue Jackets     Los Angeles Kings ML  -115    0.504   0.511 -0.006       -0.057       0.00
+Los Angeles Kings @ Columbus Blue Jackets                 Over 6.0  -102    0.454   0.483 -0.029       -0.102       0.00
+Los Angeles Kings @ Columbus Blue Jackets                Under 6.0  -118    0.546   0.517  0.029        0.009       0.00
+      Montreal Canadiens @ Minnesota Wild        Minnesota Wild ML  -170    0.592   0.602 -0.010       -0.059       0.00
+      Montreal Canadiens @ Minnesota Wild    Montreal Canadiens ML   140    0.408   0.398  0.010       -0.021       0.00
+      Montreal Canadiens @ Minnesota Wild                 Over 6.0  -110    0.441   0.500 -0.059       -0.157       0.00
+      Montreal Canadiens @ Minnesota Wild                Under 6.0  -110    0.559   0.500  0.059        0.066       1.82
+             Dallas Stars @ Winnipeg Jets         Winnipeg Jets ML   125    0.462   0.426  0.036        0.039       0.78
+             Dallas Stars @ Winnipeg Jets          Dallas Stars ML  -150    0.538   0.574 -0.036       -0.103       0.00
+             Dallas Stars @ Winnipeg Jets                 Over 6.0   100    0.446   0.478 -0.032       -0.108       0.00
+             Dallas Stars @ Winnipeg Jets                Under 6.0  -120    0.554   0.522  0.032        0.015       0.46
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Tampa Bay Lightning at Toronto Maple Leafs: Dennis Hildeby (-0.12 goals/gm) vs Anthony Stolarz, Likely (+0.08 goals/gm); expected total 6.23
+  St. Louis Blues at Washington Capitals: Joel Hofer, Unconfirmed (+0.19 goals/gm) vs Logan Thompson (+0.01 goals/gm); expected total 6.56
+  Los Angeles Kings at Columbus Blue Jackets: Anton Forsberg (+0.04 goals/gm) vs Jet Greaves (-0.05 goals/gm); expected total 5.92
+  Montreal Canadiens at Minnesota Wild: Jacob Fowler (+0.15 goals/gm) vs Jesper Wallstedt (+0.13 goals/gm); expected total 5.86
+  Dallas Stars at Winnipeg Jets: Jake Oettinger (+0.17 goals/gm) vs Stuart Skinner (+0.00 goals/gm); expected total 5.88
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
