@@ -1,11 +1,5 @@
 {
   "locked": {
-    "2026-12-07": [
-      "Colorado Avalanche @ New York Islanders",
-      "Columbus Blue Jackets @ Tampa Bay Lightning",
-      "New Jersey Devils @ New York Rangers",
-      "Washington Capitals @ Vancouver Canucks"
-    ],
     "2026-12-08": [
       "Vegas Golden Knights @ Montreal Canadiens",
       "Anaheim Ducks @ Ottawa Senators",
@@ -84,12 +78,14 @@
       "Anaheim Ducks @ Minnesota Wild",
       "Carolina Hurricanes @ Colorado Avalanche",
       "New York Islanders @ Vegas Golden Knights"
+    ],
+    "2026-12-19": [
+      "Boston Bruins @ New Jersey Devils"
     ]
   },
   "morning_done": "2026-12-19",
-  "odds_credits_remaining": "400",
+  "odds_credits_remaining": "398",
   "odds_pulls": {
-    "2026-12-07": 3,
     "2026-12-08": 3,
     "2026-12-09": 2,
     "2026-12-10": 2,
@@ -98,6 +94,7 @@
     "2026-12-15": 3,
     "2026-12-16": 3,
     "2026-12-17": 3,
-    "2026-12-18": 5
+    "2026-12-18": 5,
+    "2026-12-19": 1
   }
 }

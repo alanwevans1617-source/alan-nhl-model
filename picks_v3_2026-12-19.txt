@@ -1,0 +1,16 @@
+
+Locked 09:30 AM ET: Boston Bruins at New Jersey Devils (12:00 PM)
+                             game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Boston Bruins @ New Jersey Devils New Jersey Devils ML  -210    0.618   0.647 -0.028       -0.088        0.0
+Boston Bruins @ New Jersey Devils     Boston Bruins ML   170    0.382   0.353  0.028        0.031        0.0
+Boston Bruins @ New Jersey Devils             Over 6.5  -110    0.487   0.500 -0.013       -0.071        0.0
+Boston Bruins @ New Jersey Devils            Under 6.5  -110    0.513   0.500  0.013       -0.020        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Boston Bruins at New Jersey Devils: Michael DiPietro (+0.17 goals/gm) vs Connor Hellebuyck, Unconfirmed (+0.15 goals/gm); expected total 6.44
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
