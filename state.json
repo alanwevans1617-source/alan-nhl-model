@@ -82,11 +82,12 @@
       "Seattle Kraken @ Pittsburgh Penguins",
       "Montreal Canadiens @ Buffalo Sabres",
       "Anaheim Ducks @ Minnesota Wild",
-      "Carolina Hurricanes @ Colorado Avalanche"
+      "Carolina Hurricanes @ Colorado Avalanche",
+      "New York Islanders @ Vegas Golden Knights"
     ]
   },
   "morning_done": "2026-12-18",
-  "odds_credits_remaining": "402",
+  "odds_credits_remaining": "400",
   "odds_pulls": {
     "2026-12-07": 3,
     "2026-12-08": 3,
@@ -97,6 +98,6 @@
     "2026-12-15": 3,
     "2026-12-16": 3,
     "2026-12-17": 3,
-    "2026-12-18": 4
+    "2026-12-18": 5
   }
 }
