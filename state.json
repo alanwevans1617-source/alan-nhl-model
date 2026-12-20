@@ -83,11 +83,14 @@
       "Philadelphia Flyers @ Boston Bruins",
       "Tampa Bay Lightning @ Detroit Red Wings",
       "Dallas Stars @ Winnipeg Jets",
-      "Los Angeles Kings @ Buffalo Sabres"
+      "Los Angeles Kings @ Buffalo Sabres",
+      "Nashville Predators @ New Jersey Devils",
+      "New York Rangers @ New York Islanders",
+      "Anaheim Ducks @ Edmonton Oilers"
     ]
   },
   "morning_done": "2026-12-20",
-  "odds_credits_remaining": "382",
+  "odds_credits_remaining": "378",
   "odds_pulls": {
     "2026-12-09": 2,
     "2026-12-10": 2,
@@ -98,6 +101,6 @@
     "2026-12-17": 3,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 4
+    "2026-12-20": 5
   }
 }
