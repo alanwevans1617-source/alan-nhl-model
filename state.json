@@ -87,11 +87,12 @@
       "St. Louis Blues @ Washington Capitals",
       "Los Angeles Kings @ Columbus Blue Jackets",
       "Montreal Canadiens @ Minnesota Wild",
-      "Dallas Stars @ Winnipeg Jets"
+      "Dallas Stars @ Winnipeg Jets",
+      "San Jose Sharks @ Vancouver Canucks"
     ]
   },
   "morning_done": "2026-12-19",
-  "odds_credits_remaining": "392",
+  "odds_credits_remaining": "390",
   "odds_pulls": {
     "2026-12-08": 3,
     "2026-12-09": 2,
@@ -102,6 +103,6 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 5,
-    "2026-12-19": 4
+    "2026-12-19": 5
   }
 }

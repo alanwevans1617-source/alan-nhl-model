@@ -79,3 +79,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+
+Locked 07:30 PM ET: San Jose Sharks at Vancouver Canucks (10:00 PM)
+                               game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+San Jose Sharks @ Vancouver Canucks Vancouver Canucks ML   140    0.465   0.401  0.064        0.116       2.00
+San Jose Sharks @ Vancouver Canucks   San Jose Sharks ML  -165    0.535   0.599 -0.064       -0.141       0.00
+San Jose Sharks @ Vancouver Canucks             Over 7.0   110    0.391   0.446 -0.055       -0.179       0.00
+San Jose Sharks @ Vancouver Canucks            Under 7.0  -145    0.609   0.554  0.055        0.029       1.06
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  San Jose Sharks at Vancouver Canucks: Yaroslav Askarov (-0.02 goals/gm) vs Leevi Merilainen, Likely, no stats (+0.10 goals/gm); expected total 6.57
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Vancouver Canucks: Elias Pettersson (Out, No. 1 F), Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
