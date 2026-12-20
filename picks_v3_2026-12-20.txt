@@ -28,3 +28,24 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Philadelphia Flyers at Boston Bruins: Joseph Woll, Unconfirmed (+0.02 goals/gm) vs Jeremy Swayman, Unconfirmed (-0.04 goals/gm); expected total 6.33
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+
+Locked 02:30 PM ET: Tampa Bay Lightning at Detroit Red Wings (05:00 PM); Dallas Stars at Winnipeg Jets (05:00 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Tampa Bay Lightning @ Detroit Red Wings   Detroit Red Wings ML  -105    0.469   0.489 -0.020       -0.084       0.00
+Tampa Bay Lightning @ Detroit Red Wings Tampa Bay Lightning ML  -115    0.531   0.511  0.020       -0.008       0.00
+Tampa Bay Lightning @ Detroit Red Wings               Over 6.0  -118    0.453   0.517 -0.064       -0.163       0.00
+Tampa Bay Lightning @ Detroit Red Wings              Under 6.0  -102    0.547   0.483  0.064        0.083       2.00
+           Dallas Stars @ Winnipeg Jets       Winnipeg Jets ML   100    0.548   0.478  0.070        0.096       2.00
+           Dallas Stars @ Winnipeg Jets        Dallas Stars ML  -120    0.452   0.522 -0.070       -0.172       0.00
+           Dallas Stars @ Winnipeg Jets               Over 5.5  -120    0.558   0.522  0.036        0.022       0.67
+           Dallas Stars @ Winnipeg Jets              Under 5.5   100    0.442   0.478 -0.036       -0.115       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Tampa Bay Lightning at Detroit Red Wings: Mads Sogaard, Unconfirmed, no stats (-0.02 goals/gm) vs Michal Postava, Unconfirmed (+0.17 goals/gm); expected total 5.92
+  Dallas Stars at Winnipeg Jets: Casey DeSmith (-0.20 goals/gm) vs Nico Daws, Unconfirmed (+0.08 goals/gm); expected total 6.19
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Dallas Stars: Mikko Rantanen (Injured Reserve, No. 2 F)
