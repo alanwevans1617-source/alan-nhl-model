@@ -1,17 +1,5 @@
 {
   "locked": {
-    "2026-12-08": [
-      "Vegas Golden Knights @ Montreal Canadiens",
-      "Anaheim Ducks @ Ottawa Senators",
-      "Boston Bruins @ Florida Panthers",
-      "New York Rangers @ Carolina Hurricanes",
-      "Philadelphia Flyers @ Winnipeg Jets",
-      "Chicago Blackhawks @ Pittsburgh Penguins",
-      "Colorado Avalanche @ St. Louis Blues",
-      "Nashville Predators @ Calgary Flames",
-      "Edmonton Oilers @ Minnesota Wild",
-      "Seattle Kraken @ San Jose Sharks"
-    ],
     "2026-12-09": [
       "Detroit Red Wings @ New Jersey Devils",
       "Toronto Maple Leafs @ Dallas Stars",
@@ -89,12 +77,14 @@
       "Montreal Canadiens @ Minnesota Wild",
       "Dallas Stars @ Winnipeg Jets",
       "San Jose Sharks @ Vancouver Canucks"
+    ],
+    "2026-12-20": [
+      "Ottawa Senators @ Chicago Blackhawks"
     ]
   },
-  "morning_done": "2026-12-19",
-  "odds_credits_remaining": "390",
+  "morning_done": "2026-12-20",
+  "odds_credits_remaining": "388",
   "odds_pulls": {
-    "2026-12-08": 3,
     "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
@@ -103,6 +93,7 @@
     "2026-12-16": 3,
     "2026-12-17": 3,
     "2026-12-18": 5,
-    "2026-12-19": 5
+    "2026-12-19": 5,
+    "2026-12-20": 1
   }
 }
