@@ -49,3 +49,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
 Key players out, Dallas Stars: Mikko Rantanen (Injured Reserve, No. 2 F)
+
+Locked 03:30 PM ET: Los Angeles Kings at Buffalo Sabres (06:00 PM)
+                              game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Los Angeles Kings @ Buffalo Sabres    Buffalo Sabres ML  -160    0.534   0.591 -0.058       -0.133       0.00
+Los Angeles Kings @ Buffalo Sabres Los Angeles Kings ML   135    0.466   0.409  0.058        0.096       1.78
+Los Angeles Kings @ Buffalo Sabres             Over 6.5   100    0.466   0.478 -0.012       -0.068       0.00
+Los Angeles Kings @ Buffalo Sabres            Under 6.5  -120    0.534   0.522  0.012       -0.021       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Los Angeles Kings at Buffalo Sabres: Carter George, Unconfirmed, no stats (+0.05 goals/gm) vs Ukko-Pekka Luukkonen, Likely (+0.01 goals/gm); expected total 6.30
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
