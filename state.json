@@ -79,11 +79,12 @@
       "San Jose Sharks @ Vancouver Canucks"
     ],
     "2026-12-20": [
-      "Ottawa Senators @ Chicago Blackhawks"
+      "Ottawa Senators @ Chicago Blackhawks",
+      "Philadelphia Flyers @ Boston Bruins"
     ]
   },
   "morning_done": "2026-12-20",
-  "odds_credits_remaining": "388",
+  "odds_credits_remaining": "386",
   "odds_pulls": {
     "2026-12-09": 2,
     "2026-12-10": 2,
@@ -94,6 +95,6 @@
     "2026-12-17": 3,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 1
+    "2026-12-20": 2
   }
 }
