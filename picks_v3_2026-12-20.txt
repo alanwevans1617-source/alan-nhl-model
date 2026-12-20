@@ -88,3 +88,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Anaheim Ducks at Edmonton Oilers: Ville Husso, Unconfirmed (-0.03 goals/gm) vs Devon Levi (+0.04 goals/gm); expected total 6.54
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+
+Locked 05:30 PM ET: Seattle Kraken at Colorado Avalanche (08:00 PM)
+                               game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Seattle Kraken @ Colorado Avalanche Colorado Avalanche ML  -400    0.687   0.766 -0.079       -0.141        0.0
+Seattle Kraken @ Colorado Avalanche     Seattle Kraken ML   310    0.313   0.234  0.079        0.282        2.0
+Seattle Kraken @ Colorado Avalanche              Over 7.0   105    0.405   0.468 -0.062       -0.169        0.0
+Seattle Kraken @ Colorado Avalanche             Under 7.0  -125    0.595   0.532  0.062        0.070        2.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Seattle Kraken at Colorado Avalanche: no starters found in goalies.csv, no adjustment
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
