@@ -1,0 +1,15 @@
+
+Locked 11:30 AM ET: Washington Capitals at Toronto Maple Leafs (02:00 PM)
+                                     game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Washington Capitals @ Toronto Maple Leafs Toronto Maple Leafs ML   125    0.448   0.426  0.022        0.007        0.0
+Washington Capitals @ Toronto Maple Leafs Washington Capitals ML  -150    0.552   0.574 -0.022       -0.079        0.0
+Washington Capitals @ Toronto Maple Leafs               Over 6.5   100    0.502   0.478  0.023        0.003        0.0
+Washington Capitals @ Toronto Maple Leafs              Under 6.5  -120    0.498   0.522 -0.023       -0.086        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Washington Capitals at Toronto Maple Leafs: Logan Thompson, Unconfirmed (+0.01 goals/gm) vs Anthony Stolarz, Unconfirmed (+0.07 goals/gm); expected total 6.53
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)

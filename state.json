@@ -1,10 +1,5 @@
 {
   "locked": {
-    "2026-12-09": [
-      "Detroit Red Wings @ New Jersey Devils",
-      "Toronto Maple Leafs @ Dallas Stars",
-      "San Jose Sharks @ Los Angeles Kings"
-    ],
     "2026-12-10": [
       "Edmonton Oilers @ Buffalo Sabres",
       "Anaheim Ducks @ Montreal Canadiens",
@@ -88,12 +83,14 @@
       "New York Rangers @ New York Islanders",
       "Anaheim Ducks @ Edmonton Oilers",
       "Seattle Kraken @ Colorado Avalanche"
+    ],
+    "2026-12-21": [
+      "Washington Capitals @ Toronto Maple Leafs"
     ]
   },
   "morning_done": "2026-12-21",
-  "odds_credits_remaining": "374",
+  "odds_credits_remaining": "372",
   "odds_pulls": {
-    "2026-12-09": 2,
     "2026-12-10": 2,
     "2026-12-11": 2,
     "2026-12-12": 1,
@@ -102,6 +99,7 @@
     "2026-12-17": 3,
     "2026-12-18": 5,
     "2026-12-19": 5,
-    "2026-12-20": 6
+    "2026-12-20": 6,
+    "2026-12-21": 1
   }
 }
