@@ -13,3 +13,22 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Washington Capitals at Toronto Maple Leafs: Logan Thompson, Unconfirmed (+0.01 goals/gm) vs Anthony Stolarz, Unconfirmed (+0.07 goals/gm); expected total 6.53
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+
+Locked 04:30 PM ET: St. Louis Blues at Florida Panthers (07:00 PM); Columbus Blue Jackets at Philadelphia Flyers (07:00 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+         St. Louis Blues @ Florida Panthers      Florida Panthers ML  -225    0.614   0.664 -0.050       -0.114       0.00
+         St. Louis Blues @ Florida Panthers       St. Louis Blues ML   185    0.386   0.336  0.050        0.101       1.37
+         St. Louis Blues @ Florida Panthers                 Over 6.5  -120    0.528   0.522  0.006       -0.032       0.00
+         St. Louis Blues @ Florida Panthers                Under 6.5   100    0.472   0.478 -0.006       -0.056       0.00
+Columbus Blue Jackets @ Philadelphia Flyers   Philadelphia Flyers ML  -105    0.558   0.489  0.069        0.090       2.00
+Columbus Blue Jackets @ Philadelphia Flyers Columbus Blue Jackets ML  -115    0.442   0.511 -0.069       -0.174       0.00
+Columbus Blue Jackets @ Philadelphia Flyers                 Over 6.0  -110    0.445   0.500 -0.055       -0.151       0.00
+Columbus Blue Jackets @ Philadelphia Flyers                Under 6.0  -110    0.555   0.500  0.055        0.060       1.65
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  St. Louis Blues at Florida Panthers: Jordan Binnington (-0.36 goals/gm) vs Jacob Markstrom (+0.12 goals/gm); expected total 6.70
+  Columbus Blue Jackets at Philadelphia Flyers: Cam Talbot (+0.08 goals/gm) vs Joseph Woll, Unconfirmed (+0.02 goals/gm); expected total 5.87
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
