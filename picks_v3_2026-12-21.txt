@@ -32,3 +32,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   St. Louis Blues at Florida Panthers: Jordan Binnington (-0.36 goals/gm) vs Jacob Markstrom (+0.12 goals/gm); expected total 6.70
   Columbus Blue Jackets at Philadelphia Flyers: Cam Talbot (+0.08 goals/gm) vs Joseph Woll, Unconfirmed (+0.02 goals/gm); expected total 5.87
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 06:30 PM ET: Utah Mammoth at Vancouver Canucks (09:00 PM)
+                            game                  bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Utah Mammoth @ Vancouver Canucks Vancouver Canucks ML   240    0.350   0.282  0.069        0.191       1.99
+Utah Mammoth @ Vancouver Canucks      Utah Mammoth ML  -300    0.650   0.718 -0.069       -0.134       0.00
+Utah Mammoth @ Vancouver Canucks             Over 6.5  -105    0.479   0.489 -0.011       -0.066       0.00
+Utah Mammoth @ Vancouver Canucks            Under 6.5  -115    0.521   0.511  0.011       -0.025       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Utah Mammoth at Vancouver Canucks: Karel Vejmelka, Unconfirmed (+0.01 goals/gm) vs Leevi Merilainen, no stats (+0.10 goals/gm); expected total 6.39
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Vancouver Canucks: Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)

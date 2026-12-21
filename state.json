@@ -87,11 +87,12 @@
     "2026-12-21": [
       "Washington Capitals @ Toronto Maple Leafs",
       "St. Louis Blues @ Florida Panthers",
-      "Columbus Blue Jackets @ Philadelphia Flyers"
+      "Columbus Blue Jackets @ Philadelphia Flyers",
+      "Utah Mammoth @ Vancouver Canucks"
     ]
   },
   "morning_done": "2026-12-21",
-  "odds_credits_remaining": "370",
+  "odds_credits_remaining": "368",
   "odds_pulls": {
     "2026-12-10": 2,
     "2026-12-11": 2,
@@ -102,6 +103,6 @@
     "2026-12-18": 5,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 2
+    "2026-12-21": 3
   }
 }
