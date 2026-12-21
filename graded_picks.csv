@@ -634,6 +634,17 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-19,v3,Dallas Stars @ Winnipeg Jets,Under 6.0,-120,0.554,0.522,0.032,P,0.0,Dallas Stars 2 - Winnipeg Jets 4
 2026-12-19,v3,San Jose Sharks @ Vancouver Canucks,Vancouver Canucks ML,140,0.465,0.401,0.064,L,-1.0,San Jose Sharks 2 - Vancouver Canucks 1
 2026-12-19,v3,San Jose Sharks @ Vancouver Canucks,Under 7.0,-145,0.609,0.554,0.055,W,0.69,San Jose Sharks 2 - Vancouver Canucks 1
+2026-12-20,v3,Ottawa Senators @ Chicago Blackhawks,Chicago Blackhawks ML,230,0.35,0.289,0.061,L,-1.0,Ottawa Senators 5 - Chicago Blackhawks 2
+2026-12-20,v3,Ottawa Senators @ Chicago Blackhawks,Under 6.0,-115,0.577,0.511,0.066,L,-1.0,Ottawa Senators 5 - Chicago Blackhawks 2
+2026-12-20,v3,Tampa Bay Lightning @ Detroit Red Wings,Under 6.0,-102,0.547,0.483,0.064,W,0.98,Tampa Bay Lightning 1 - Detroit Red Wings 4
+2026-12-20,v3,Dallas Stars @ Winnipeg Jets,Winnipeg Jets ML,100,0.548,0.478,0.07,L,-1.0,Dallas Stars 5 - Winnipeg Jets 3
+2026-12-20,v3,Dallas Stars @ Winnipeg Jets,Over 5.5,-120,0.558,0.522,0.036,W,0.833,Dallas Stars 5 - Winnipeg Jets 3
+2026-12-20,v3,Los Angeles Kings @ Buffalo Sabres,Los Angeles Kings ML,135,0.466,0.409,0.058,L,-1.0,Los Angeles Kings 2 - Buffalo Sabres 5
+2026-12-20,v3,Nashville Predators @ New Jersey Devils,New Jersey Devils ML,-160,0.633,0.591,0.042,L,-1.0,Nashville Predators 3 - New Jersey Devils 2
+2026-12-20,v3,New York Rangers @ New York Islanders,Under 6.0,-110,0.552,0.5,0.052,L,-1.0,New York Rangers 3 - New York Islanders 4 OT
+2026-12-20,v3,Anaheim Ducks @ Edmonton Oilers,Edmonton Oilers ML,-145,0.607,0.566,0.041,W,0.69,Anaheim Ducks 2 - Edmonton Oilers 3
+2026-12-20,v3,Seattle Kraken @ Colorado Avalanche,Seattle Kraken ML,310,0.313,0.234,0.079,L,-1.0,Seattle Kraken 4 - Colorado Avalanche 5 OT
+2026-12-20,v3,Seattle Kraken @ Colorado Avalanche,Under 7.0,-125,0.595,0.532,0.062,L,-1.0,Seattle Kraken 4 - Colorado Avalanche 5 OT
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
