@@ -47,3 +47,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Utah Mammoth at Vancouver Canucks: Karel Vejmelka, Unconfirmed (+0.01 goals/gm) vs Leevi Merilainen, no stats (+0.10 goals/gm); expected total 6.39
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Vancouver Canucks: Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
+
+Locked 07:30 PM ET: Carolina Hurricanes at Vegas Golden Knights (10:00 PM)
+                                      game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Carolina Hurricanes @ Vegas Golden Knights Vegas Golden Knights ML   140    0.408   0.401  0.007       -0.021        0.0
+Carolina Hurricanes @ Vegas Golden Knights  Carolina Hurricanes ML  -165    0.592   0.599 -0.007       -0.049        0.0
+Carolina Hurricanes @ Vegas Golden Knights                Over 6.5   100    0.470   0.478 -0.008       -0.060        0.0
+Carolina Hurricanes @ Vegas Golden Knights               Under 6.5  -120    0.530   0.522  0.008       -0.028        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Carolina Hurricanes at Vegas Golden Knights: Brandon Bussi, Likely (+0.02 goals/gm) vs Adin Hill (+0.07 goals/gm); expected total 6.33
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).

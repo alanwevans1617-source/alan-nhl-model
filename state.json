@@ -88,11 +88,12 @@
       "Washington Capitals @ Toronto Maple Leafs",
       "St. Louis Blues @ Florida Panthers",
       "Columbus Blue Jackets @ Philadelphia Flyers",
-      "Utah Mammoth @ Vancouver Canucks"
+      "Utah Mammoth @ Vancouver Canucks",
+      "Carolina Hurricanes @ Vegas Golden Knights"
     ]
   },
   "morning_done": "2026-12-21",
-  "odds_credits_remaining": "368",
+  "odds_credits_remaining": "366",
   "odds_pulls": {
     "2026-12-10": 2,
     "2026-12-11": 2,
@@ -103,6 +104,6 @@
     "2026-12-18": 5,
     "2026-12-19": 5,
     "2026-12-20": 6,
-    "2026-12-21": 3
+    "2026-12-21": 4
   }
 }
