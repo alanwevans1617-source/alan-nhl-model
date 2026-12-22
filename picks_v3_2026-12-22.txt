@@ -1,0 +1,44 @@
+
+Locked 04:30 PM ET: St. Louis Blues at Tampa Bay Lightning (07:00 PM); Boston Bruins at New York Islanders (07:00 PM); New Jersey Devils at New York Rangers (07:00 PM); Buffalo Sabres at Pittsburgh Penguins (07:00 PM); Montreal Canadiens at Columbus Blue Jackets (07:00 PM); Toronto Maple Leafs at Detroit Red Wings (07:00 PM)
+                                      game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     St. Louis Blues @ Tampa Bay Lightning   Tampa Bay Lightning ML  -235    0.523   0.670 -0.147       -0.254       0.00
+     St. Louis Blues @ Tampa Bay Lightning       St. Louis Blues ML   190    0.477   0.330  0.147        0.383       2.00
+     St. Louis Blues @ Tampa Bay Lightning                 Over 6.0   100    0.517   0.478  0.039        0.034       0.85
+     St. Louis Blues @ Tampa Bay Lightning                Under 6.0  -120    0.483   0.522 -0.039       -0.114       0.00
+        Boston Bruins @ New York Islanders    New York Islanders ML  -105    0.487   0.489 -0.002       -0.050       0.00
+        Boston Bruins @ New York Islanders         Boston Bruins ML  -115    0.513   0.511  0.002       -0.040       0.00
+        Boston Bruins @ New York Islanders                 Over 6.0  -120    0.494   0.522 -0.028       -0.095       0.00
+        Boston Bruins @ New York Islanders                Under 6.0   100    0.506   0.478  0.028        0.012       0.00
+      New Jersey Devils @ New York Rangers      New York Rangers ML   140    0.374   0.401 -0.027       -0.103       0.00
+      New Jersey Devils @ New York Rangers     New Jersey Devils ML  -165    0.626   0.599  0.027        0.006       0.00
+      New Jersey Devils @ New York Rangers                 Over 6.5  -105    0.482   0.489 -0.007       -0.058       0.00
+      New Jersey Devils @ New York Rangers                Under 6.5  -115    0.518   0.511  0.007       -0.032       0.00
+      Buffalo Sabres @ Pittsburgh Penguins   Pittsburgh Penguins ML   100    0.498   0.478  0.020       -0.004       0.00
+      Buffalo Sabres @ Pittsburgh Penguins        Buffalo Sabres ML  -120    0.502   0.522 -0.020       -0.080       0.00
+      Buffalo Sabres @ Pittsburgh Penguins                 Over 6.5  -125    0.521   0.532 -0.011       -0.062       0.00
+      Buffalo Sabres @ Pittsburgh Penguins                Under 6.5   105    0.479   0.468  0.011       -0.019       0.00
+Montreal Canadiens @ Columbus Blue Jackets Columbus Blue Jackets ML   140    0.441   0.398  0.043        0.059       1.06
+Montreal Canadiens @ Columbus Blue Jackets    Montreal Canadiens ML  -170    0.559   0.602 -0.043       -0.113       0.00
+Montreal Canadiens @ Columbus Blue Jackets                 Over 6.0  -110    0.471   0.500 -0.029       -0.101       0.00
+Montreal Canadiens @ Columbus Blue Jackets                Under 6.0  -110    0.529   0.500  0.029        0.010       0.00
+   Toronto Maple Leafs @ Detroit Red Wings     Detroit Red Wings ML  -155    0.578   0.583 -0.005       -0.050       0.00
+   Toronto Maple Leafs @ Detroit Red Wings   Toronto Maple Leafs ML   130    0.422   0.417  0.005       -0.028       0.00
+   Toronto Maple Leafs @ Detroit Red Wings                 Over 5.5  -120    0.468   0.522 -0.053       -0.141       0.00
+   Toronto Maple Leafs @ Detroit Red Wings                Under 5.5   100    0.532   0.478  0.053        0.063       1.58
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  St. Louis Blues at Tampa Bay Lightning: Joel Hofer (+0.21 goals/gm) vs Andrei Vasilevskiy (+0.05 goals/gm); expected total 6.27
+  Boston Bruins at New York Islanders: Michael DiPietro, Unconfirmed (+0.18 goals/gm) vs Semyon Varlamov (+0.04 goals/gm); expected total 6.14
+  New Jersey Devils at New York Rangers: Connor Hellebuyck (+0.14 goals/gm) vs Joonas Korpisalo (-0.06 goals/gm); expected total 6.41
+  Buffalo Sabres at Pittsburgh Penguins: Colten Ellis, Likely (+0.01 goals/gm) vs Sergei Murashov (+0.03 goals/gm); expected total 6.65
+  Montreal Canadiens at Columbus Blue Jackets: Jacob Fowler (+0.15 goals/gm) vs Jet Greaves (-0.05 goals/gm); expected total 6.02
+  Toronto Maple Leafs at Detroit Red Wings: Anthony Stolarz, Likely (+0.07 goals/gm) vs Michal Postava (+0.20 goals/gm); expected total 5.66
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Brandon Hagel (Injured Reserve, No. 3 F)
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, New York Islanders: Bo Horvat (Injured Reserve, No. 1 F)
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
