@@ -42,3 +42,29 @@ Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hamp
 Key players out, New York Islanders: Bo Horvat (Injured Reserve, No. 1 F)
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
 Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
+
+Locked 05:30 PM ET: Winnipeg Jets at Nashville Predators (08:00 PM); Calgary Flames at Dallas Stars (08:00 PM); Los Angeles Kings at Minnesota Wild (08:00 PM)
+                               game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Winnipeg Jets @ Nashville Predators Nashville Predators ML  -165    0.571   0.599 -0.028       -0.083       0.00
+Winnipeg Jets @ Nashville Predators       Winnipeg Jets ML   140    0.429   0.401  0.028        0.029       0.00
+Winnipeg Jets @ Nashville Predators               Over 6.0  -110    0.519   0.500  0.019       -0.009       0.00
+Winnipeg Jets @ Nashville Predators              Under 6.0  -110    0.481   0.500 -0.019       -0.082       0.00
+      Calgary Flames @ Dallas Stars        Dallas Stars ML  -235    0.678   0.670  0.007       -0.034       0.00
+      Calgary Flames @ Dallas Stars      Calgary Flames ML   190    0.322   0.330 -0.007       -0.065       0.00
+      Calgary Flames @ Dallas Stars               Over 5.5  -115    0.518   0.511  0.007       -0.031       0.00
+      Calgary Flames @ Dallas Stars              Under 5.5  -105    0.482   0.489 -0.007       -0.059       0.00
+ Los Angeles Kings @ Minnesota Wild      Minnesota Wild ML  -200    0.647   0.639  0.008       -0.030       0.00
+ Los Angeles Kings @ Minnesota Wild   Los Angeles Kings ML   165    0.353   0.361 -0.008       -0.064       0.00
+ Los Angeles Kings @ Minnesota Wild               Over 6.0  -110    0.470   0.500 -0.030       -0.103       0.00
+ Los Angeles Kings @ Minnesota Wild              Under 6.0  -110    0.530   0.500  0.030        0.012       0.33
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Winnipeg Jets at Nashville Predators: Stuart Skinner, Likely (+0.01 goals/gm) vs Juuse Saros (+0.06 goals/gm); expected total 6.28
+  Calgary Flames at Dallas Stars: Dustin Wolf (-0.04 goals/gm) vs Jake Oettinger (+0.17 goals/gm); expected total 5.93
+  Los Angeles Kings at Minnesota Wild: Anton Forsberg (-0.00 goals/gm) vs Jesper Wallstedt (+0.10 goals/gm); expected total 6.01
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+Key players out, Dallas Stars: Mikko Rantanen (Injured Reserve, No. 1 F)
