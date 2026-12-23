@@ -87,11 +87,13 @@
       "Toronto Maple Leafs @ Detroit Red Wings",
       "Winnipeg Jets @ Nashville Predators",
       "Calgary Flames @ Dallas Stars",
-      "Los Angeles Kings @ Minnesota Wild"
+      "Los Angeles Kings @ Minnesota Wild",
+      "Vegas Golden Knights @ Anaheim Ducks",
+      "San Jose Sharks @ Seattle Kraken"
     ]
   },
   "morning_done": "2026-12-22",
-  "odds_credits_remaining": "362",
+  "odds_credits_remaining": "360",
   "odds_pulls": {
     "2026-12-11": 2,
     "2026-12-12": 1,
@@ -102,6 +104,6 @@
     "2026-12-19": 5,
     "2026-12-20": 6,
     "2026-12-21": 4,
-    "2026-12-22": 2
+    "2026-12-22": 3
   }
 }
