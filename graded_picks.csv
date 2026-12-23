@@ -649,6 +649,14 @@ date,model,game,bet,odds,model_p,fair_p,edge,result,units,final
 2026-12-21,v3,Columbus Blue Jackets @ Philadelphia Flyers,Philadelphia Flyers ML,-105,0.558,0.489,0.069,L,-1.0,Columbus Blue Jackets 4 - Philadelphia Flyers 3 OT
 2026-12-21,v3,Columbus Blue Jackets @ Philadelphia Flyers,Under 6.0,-110,0.555,0.5,0.055,L,-1.0,Columbus Blue Jackets 4 - Philadelphia Flyers 3 OT
 2026-12-21,v3,Utah Mammoth @ Vancouver Canucks,Vancouver Canucks ML,240,0.35,0.282,0.069,W,2.4,Utah Mammoth 1 - Vancouver Canucks 5
+2026-12-22,v3,St. Louis Blues @ Tampa Bay Lightning,St. Louis Blues ML,190,0.477,0.33,0.147,W,1.9,St. Louis Blues 2 - Tampa Bay Lightning 1 SO
+2026-12-22,v3,St. Louis Blues @ Tampa Bay Lightning,Over 6.0,100,0.517,0.478,0.039,L,-1.0,St. Louis Blues 2 - Tampa Bay Lightning 1 SO
+2026-12-22,v3,Montreal Canadiens @ Columbus Blue Jackets,Columbus Blue Jackets ML,140,0.441,0.398,0.043,W,1.4,Montreal Canadiens 3 - Columbus Blue Jackets 4 OT
+2026-12-22,v3,Toronto Maple Leafs @ Detroit Red Wings,Under 5.5,100,0.532,0.478,0.053,L,-1.0,Toronto Maple Leafs 3 - Detroit Red Wings 6
+2026-12-22,v3,Los Angeles Kings @ Minnesota Wild,Under 6.0,-110,0.53,0.5,0.03,L,-1.0,Los Angeles Kings 9 - Minnesota Wild 3
+2026-12-22,v3,Vegas Golden Knights @ Anaheim Ducks,Vegas Golden Knights ML,-118,0.549,0.514,0.035,L,-1.0,Vegas Golden Knights 1 - Anaheim Ducks 3
+2026-12-22,v3,San Jose Sharks @ Seattle Kraken,Seattle Kraken ML,105,0.56,0.468,0.093,L,-1.0,San Jose Sharks 5 - Seattle Kraken 2
+2026-12-22,v3,San Jose Sharks @ Seattle Kraken,Under 7.0,-130,0.6,0.543,0.057,P,0.0,San Jose Sharks 5 - Seattle Kraken 2
 2026-10-07,xg,Colorado Avalanche @ Winnipeg Jets,Under 6.5,-110,0.559,0.5,0.059,W,0.909,Colorado Avalanche 2 - Winnipeg Jets 3
 2026-10-07,xg,Pittsburgh Penguins @ Washington Capitals,Pittsburgh Penguins ML,135,0.496,0.409,0.087,L,-1.0,Pittsburgh Penguins 3 - Washington Capitals 5
 2026-10-07,xg,Edmonton Oilers @ Anaheim Ducks,Anaheim Ducks ML,115,0.486,0.447,0.038,L,-1.0,Edmonton Oilers 5 - Anaheim Ducks 2
