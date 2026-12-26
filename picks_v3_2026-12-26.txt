@@ -1,0 +1,14 @@
+
+Locked 03:30 PM ET: Tampa Bay Lightning at Florida Panthers (06:00 PM)
+                                  game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Tampa Bay Lightning @ Florida Panthers    Florida Panthers ML  -110    0.510     0.5  0.010       -0.026        0.0
+Tampa Bay Lightning @ Florida Panthers Tampa Bay Lightning ML  -110    0.490     0.5 -0.010       -0.065        0.0
+Tampa Bay Lightning @ Florida Panthers               Over 6.0  -110    0.509     0.5  0.009       -0.028        0.0
+Tampa Bay Lightning @ Florida Panthers              Under 6.0  -110    0.491     0.5 -0.009       -0.063        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Tampa Bay Lightning at Florida Panthers: Andrei Vasilevskiy, Likely (+0.07 goals/gm) vs Jacob Markstrom (+0.10 goals/gm); expected total 6.22
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
