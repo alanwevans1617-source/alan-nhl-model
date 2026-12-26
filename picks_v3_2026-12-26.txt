@@ -56,3 +56,19 @@ Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hamp
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
 Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
 Key players out, Winnipeg Jets: Gabriel Vilardi (Injured Reserve, No. 3 F)
+
+Locked 05:30 PM ET: Columbus Blue Jackets at Washington Capitals (08:00 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Columbus Blue Jackets @ Washington Capitals   Washington Capitals ML  -185    0.607   0.622 -0.015       -0.065       0.00
+Columbus Blue Jackets @ Washington Capitals Columbus Blue Jackets ML   154    0.393   0.378  0.015       -0.002       0.00
+Columbus Blue Jackets @ Washington Capitals                 Over 6.0  -115    0.561   0.511  0.050        0.049       1.41
+Columbus Blue Jackets @ Washington Capitals                Under 6.0  -105    0.439   0.489 -0.050       -0.143       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Columbus Blue Jackets at Washington Capitals: Jet Greaves, Likely (-0.06 goals/gm) vs Logan Thompson (+0.04 goals/gm); expected total 6.51
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Columbus Blue Jackets: Adam Fantilli (Out, No. 2 F)
+Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
