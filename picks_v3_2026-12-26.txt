@@ -12,3 +12,47 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Tampa Bay Lightning at Florida Panthers: Andrei Vasilevskiy, Likely (+0.07 goals/gm) vs Jacob Markstrom (+0.10 goals/gm); expected total 6.22
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 04:30 PM ET: New York Islanders at Boston Bruins (07:00 PM); New Jersey Devils at Buffalo Sabres (07:00 PM); Toronto Maple Leafs at Montreal Canadiens (07:00 PM); Pittsburgh Penguins at Carolina Hurricanes (07:00 PM); Detroit Red Wings at Nashville Predators (07:00 PM); Winnipeg Jets at Minnesota Wild (07:00 PM)
+                                     game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+       New York Islanders @ Boston Bruins       Boston Bruins ML  -130    0.557   0.543  0.014       -0.015       0.00
+       New York Islanders @ Boston Bruins  New York Islanders ML   110    0.443   0.457 -0.014       -0.069       0.00
+       New York Islanders @ Boston Bruins               Over 6.5   100    0.429   0.478 -0.049       -0.142       0.00
+       New York Islanders @ Boston Bruins              Under 6.5  -120    0.571   0.522  0.049        0.047       1.41
+       New Jersey Devils @ Buffalo Sabres      Buffalo Sabres ML   120    0.432   0.434 -0.003       -0.050       0.00
+       New Jersey Devils @ Buffalo Sabres   New Jersey Devils ML  -145    0.568   0.566  0.003       -0.040       0.00
+       New Jersey Devils @ Buffalo Sabres               Over 6.5  -115    0.506   0.511 -0.005       -0.053       0.00
+       New Jersey Devils @ Buffalo Sabres              Under 6.5  -105    0.494   0.489  0.005       -0.036       0.00
+ Toronto Maple Leafs @ Montreal Canadiens  Montreal Canadiens ML  -150    0.573   0.574 -0.001       -0.044       0.00
+ Toronto Maple Leafs @ Montreal Canadiens Toronto Maple Leafs ML   125    0.427   0.426  0.001       -0.040       0.00
+ Toronto Maple Leafs @ Montreal Canadiens               Over 6.0  -115    0.514   0.511  0.003       -0.039       0.00
+ Toronto Maple Leafs @ Montreal Canadiens              Under 6.0  -105    0.486   0.489 -0.003       -0.051       0.00
+Pittsburgh Penguins @ Carolina Hurricanes Carolina Hurricanes ML  -375    0.726   0.755 -0.028       -0.080       0.00
+Pittsburgh Penguins @ Carolina Hurricanes Pittsburgh Penguins ML   290    0.274   0.245  0.028        0.067       0.00
+Pittsburgh Penguins @ Carolina Hurricanes               Over 6.5   100    0.504   0.478  0.026        0.008       0.00
+Pittsburgh Penguins @ Carolina Hurricanes              Under 6.5  -120    0.496   0.522 -0.026       -0.091       0.00
+  Detroit Red Wings @ Nashville Predators Nashville Predators ML  -140    0.554   0.556 -0.003       -0.051       0.00
+  Detroit Red Wings @ Nashville Predators   Detroit Red Wings ML   115    0.446   0.444  0.003       -0.040       0.00
+  Detroit Red Wings @ Nashville Predators               Over 6.0  -118    0.442   0.517 -0.075       -0.183       0.00
+  Detroit Red Wings @ Nashville Predators              Under 6.0  -102    0.558   0.483  0.075        0.104       2.00
+           Winnipeg Jets @ Minnesota Wild      Minnesota Wild ML  -220    0.616   0.658 -0.043       -0.105       0.00
+           Winnipeg Jets @ Minnesota Wild       Winnipeg Jets ML   180    0.384   0.342  0.043        0.077       1.06
+           Winnipeg Jets @ Minnesota Wild               Over 6.0  -120    0.515   0.522 -0.007       -0.056       0.00
+           Winnipeg Jets @ Minnesota Wild              Under 6.0   100    0.485   0.478  0.007       -0.030       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New York Islanders at Boston Bruins: Semyon Varlamov (+0.04 goals/gm) vs Michael DiPietro (+0.20 goals/gm); expected total 6.08
+  New Jersey Devils at Buffalo Sabres: Connor Hellebuyck (+0.13 goals/gm) vs Colten Ellis, Likely (+0.03 goals/gm); expected total 6.56
+  Toronto Maple Leafs at Montreal Canadiens: Anthony Stolarz, Likely (+0.07 goals/gm) vs Jakub Dobes (-0.13 goals/gm); expected total 6.25
+  Pittsburgh Penguins at Carolina Hurricanes: Arturs Silovs (-0.06 goals/gm) vs Pyotr Kochetkov, Likely (+0.14 goals/gm); expected total 6.57
+  Detroit Red Wings at Nashville Predators: Michal Postava, Unconfirmed (+0.18 goals/gm) vs Juuse Saros, Likely (+0.09 goals/gm); expected total 5.86
+  Winnipeg Jets at Minnesota Wild: Stuart Skinner (+0.03 goals/gm) vs Jesper Wallstedt (+0.08 goals/gm); expected total 6.26
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, New York Islanders: Bo Horvat (Injured Reserve, No. 1 F)
+Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
+Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
+Key players out, Winnipeg Jets: Gabriel Vilardi (Injured Reserve, No. 3 F)
