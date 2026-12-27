@@ -1,0 +1,15 @@
+
+Locked 12:30 PM ET: Philadelphia Flyers at Chicago Blackhawks (03:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Philadelphia Flyers @ Chicago Blackhawks  Chicago Blackhawks ML   125     0.41   0.426 -0.016       -0.078        0.0
+Philadelphia Flyers @ Chicago Blackhawks Philadelphia Flyers ML  -150     0.59   0.574  0.016       -0.016        0.0
+Philadelphia Flyers @ Chicago Blackhawks               Over 6.0   100     0.49   0.478  0.011       -0.021        0.0
+Philadelphia Flyers @ Chicago Blackhawks              Under 6.0  -120     0.51   0.522 -0.011       -0.064        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Philadelphia Flyers at Chicago Blackhawks: Joseph Woll, Unconfirmed (+0.00 goals/gm) vs Spencer Knight, Unconfirmed (-0.06 goals/gm); expected total 6.12
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
