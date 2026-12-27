@@ -72,3 +72,29 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Columbus Blue Jackets: Adam Fantilli (Out, No. 2 F)
 Key players out, Washington Capitals: Jakob Chychrun (Injured Reserve, No. 1 D)
+
+Locked 07:30 PM ET: Vancouver Canucks at Calgary Flames (10:00 PM); Utah Mammoth at Los Angeles Kings (10:00 PM); Vegas Golden Knights at San Jose Sharks (10:00 PM)
+                                  game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+    Vancouver Canucks @ Calgary Flames       Calgary Flames ML  -175    0.553   0.609 -0.057       -0.132       0.00
+    Vancouver Canucks @ Calgary Flames    Vancouver Canucks ML   145    0.447   0.391  0.057        0.096       1.66
+    Vancouver Canucks @ Calgary Flames                Over 6.5  -110    0.471   0.500 -0.029       -0.102       0.00
+    Vancouver Canucks @ Calgary Flames               Under 6.5  -110    0.529   0.500  0.029        0.011       0.00
+      Utah Mammoth @ Los Angeles Kings    Los Angeles Kings ML   105    0.500   0.468  0.032        0.025       0.59
+      Utah Mammoth @ Los Angeles Kings         Utah Mammoth ML  -125    0.500   0.532 -0.032       -0.100       0.00
+      Utah Mammoth @ Los Angeles Kings                Over 6.0  -120    0.520   0.522 -0.001       -0.046       0.00
+      Utah Mammoth @ Los Angeles Kings               Under 6.0   100    0.480   0.478  0.001       -0.041       0.00
+Vegas Golden Knights @ San Jose Sharks      San Jose Sharks ML   140    0.382   0.398 -0.016       -0.083       0.00
+Vegas Golden Knights @ San Jose Sharks Vegas Golden Knights ML  -170    0.618   0.602  0.016       -0.018       0.00
+Vegas Golden Knights @ San Jose Sharks                Over 6.5  -105    0.483   0.489 -0.006       -0.056       0.00
+Vegas Golden Knights @ San Jose Sharks               Under 6.5  -115    0.517   0.511  0.006       -0.034       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Vancouver Canucks at Calgary Flames: Leevi Merilainen, Likely, no stats (+0.08 goals/gm) vs Dustin Wolf (-0.04 goals/gm); expected total 6.33
+  Utah Mammoth at Los Angeles Kings: Karel Vejmelka, Unconfirmed (-0.02 goals/gm) vs Anton Forsberg, Unconfirmed (+0.02 goals/gm); expected total 6.28
+  Vegas Golden Knights at San Jose Sharks: Adin Hill, Likely (+0.10 goals/gm) vs Alex Nedeljkovic (-0.02 goals/gm); expected total 6.42
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Vancouver Canucks: Elias Pettersson (Out, No. 1 F), Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
