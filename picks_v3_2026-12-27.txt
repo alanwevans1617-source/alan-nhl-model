@@ -27,3 +27,17 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   New York Rangers at St. Louis Blues: Dylan Garand, Unconfirmed (+0.05 goals/gm) vs Joel Hofer, Unconfirmed (+0.24 goals/gm); expected total 6.15
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 03:30 PM ET: Edmonton Oilers at Columbus Blue Jackets (06:00 PM)
+                                   game                      bet  odds  model_p  fair_p  edge  ev_per_unit  stake_pct
+Edmonton Oilers @ Columbus Blue Jackets Columbus Blue Jackets ML   150    0.443   0.384  0.06        0.108       1.81
+Edmonton Oilers @ Columbus Blue Jackets       Edmonton Oilers ML  -180    0.557   0.616 -0.06       -0.134       0.00
+Edmonton Oilers @ Columbus Blue Jackets                 Over 6.0  -110    0.460   0.500 -0.04       -0.122       0.00
+Edmonton Oilers @ Columbus Blue Jackets                Under 6.0  -110    0.540   0.500  0.04        0.031       0.84
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Edmonton Oilers at Columbus Blue Jackets: Devon Levi (+0.07 goals/gm) vs Cam Talbot (+0.08 goals/gm); expected total 5.96
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
