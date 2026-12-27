@@ -70,3 +70,17 @@ Key players out, Montreal Canadiens: Dylan Larkin (Injured Reserve, No. 2 F)
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
 Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
 Key players out, New York Islanders: Bo Horvat (Injured Reserve, No. 1 F)
+
+Locked 05:31 PM ET: Colorado Avalanche at Anaheim Ducks (08:00 PM)
+                              game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Colorado Avalanche @ Anaheim Ducks      Anaheim Ducks ML   150    0.429   0.384  0.045        0.072       1.19
+Colorado Avalanche @ Anaheim Ducks Colorado Avalanche ML  -180    0.571   0.616 -0.045       -0.111       0.00
+Colorado Avalanche @ Anaheim Ducks              Over 6.5  -135    0.560   0.553  0.007       -0.026       0.00
+Colorado Avalanche @ Anaheim Ducks             Under 6.5   115    0.440   0.447 -0.007       -0.053       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Colorado Avalanche at Anaheim Ducks: Scott Wedgewood, Unconfirmed (-0.08 goals/gm) vs Ville Husso, Unconfirmed (+0.00 goals/gm); expected total 6.90
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
