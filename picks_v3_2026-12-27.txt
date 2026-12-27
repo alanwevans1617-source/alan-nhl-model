@@ -13,3 +13,17 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
   Philadelphia Flyers at Chicago Blackhawks: Joseph Woll, Unconfirmed (+0.00 goals/gm) vs Spencer Knight, Unconfirmed (-0.06 goals/gm); expected total 6.12
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
+
+Locked 02:30 PM ET: New York Rangers at St. Louis Blues (05:00 PM)
+                              game                 bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+New York Rangers @ St. Louis Blues  St. Louis Blues ML  -135    0.595   0.553  0.042        0.036       1.20
+New York Rangers @ St. Louis Blues New York Rangers ML   115    0.405   0.447 -0.042       -0.129       0.00
+New York Rangers @ St. Louis Blues            Over 6.5  -105    0.441   0.489 -0.048       -0.139       0.00
+New York Rangers @ St. Louis Blues           Under 6.5  -115    0.559   0.511  0.048        0.045       1.29
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New York Rangers at St. Louis Blues: Dylan Garand, Unconfirmed (+0.05 goals/gm) vs Joel Hofer, Unconfirmed (+0.24 goals/gm); expected total 6.15
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
