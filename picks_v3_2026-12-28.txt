@@ -1,0 +1,14 @@
+
+Locked 11:30 AM ET: Vegas Golden Knights at Minnesota Wild (02:00 PM)
+                                 game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Vegas Golden Knights @ Minnesota Wild       Minnesota Wild ML  -145    0.527   0.566 -0.038       -0.109       0.00
+Vegas Golden Knights @ Minnesota Wild Vegas Golden Knights ML   120    0.473   0.434  0.038        0.040       0.83
+Vegas Golden Knights @ Minnesota Wild                Over 6.0  -118    0.565   0.517  0.048        0.044       1.30
+Vegas Golden Knights @ Minnesota Wild               Under 6.0  -102    0.435   0.483 -0.048       -0.139       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Vegas Golden Knights at Minnesota Wild: Carter Hart, Unconfirmed (-0.06 goals/gm) vs Filip Gustavsson (-0.21 goals/gm); expected total 6.54
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
