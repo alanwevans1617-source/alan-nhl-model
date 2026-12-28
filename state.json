@@ -91,11 +91,16 @@
       "Colorado Avalanche @ Anaheim Ducks"
     ],
     "2026-12-28": [
-      "Vegas Golden Knights @ Minnesota Wild"
+      "Vegas Golden Knights @ Minnesota Wild",
+      "Detroit Red Wings @ Buffalo Sabres",
+      "Nashville Predators @ Florida Panthers",
+      "Edmonton Oilers @ Washington Capitals",
+      "Tampa Bay Lightning @ Carolina Hurricanes",
+      "San Jose Sharks @ Winnipeg Jets"
     ]
   },
   "morning_done": "2026-12-28",
-  "odds_credits_remaining": "340",
+  "odds_credits_remaining": "338",
   "odds_pulls": {
     "2026-12-16": 3,
     "2026-12-17": 3,
@@ -106,6 +111,6 @@
     "2026-12-22": 3,
     "2026-12-26": 4,
     "2026-12-27": 5,
-    "2026-12-28": 1
+    "2026-12-28": 2
   }
 }

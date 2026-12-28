@@ -12,3 +12,39 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Vegas Golden Knights at Minnesota Wild: Carter Hart, Unconfirmed (-0.06 goals/gm) vs Filip Gustavsson (-0.21 goals/gm); expected total 6.54
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 04:31 PM ET: Detroit Red Wings at Buffalo Sabres (07:00 PM); Nashville Predators at Florida Panthers (07:00 PM); Edmonton Oilers at Washington Capitals (07:00 PM); Tampa Bay Lightning at Carolina Hurricanes (07:00 PM); San Jose Sharks at Winnipeg Jets (07:00 PM)
+                                     game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+       Detroit Red Wings @ Buffalo Sabres      Buffalo Sabres ML  -130    0.544   0.543  0.002       -0.037       0.00
+       Detroit Red Wings @ Buffalo Sabres   Detroit Red Wings ML   110    0.456   0.457 -0.002       -0.043       0.00
+       Detroit Red Wings @ Buffalo Sabres               Over 6.5   100    0.427   0.478 -0.051       -0.145       0.00
+       Detroit Red Wings @ Buffalo Sabres              Under 6.5  -120    0.573   0.522  0.051        0.050       1.49
+   Nashville Predators @ Florida Panthers    Florida Panthers ML  -175    0.508   0.609 -0.101       -0.202       0.00
+   Nashville Predators @ Florida Panthers Nashville Predators ML   145    0.492   0.391  0.101        0.205       2.00
+   Nashville Predators @ Florida Panthers               Over 6.5   100    0.470   0.478 -0.008       -0.060       0.00
+   Nashville Predators @ Florida Panthers              Under 6.5  -120    0.530   0.522  0.008       -0.028       0.00
+    Edmonton Oilers @ Washington Capitals Washington Capitals ML  -170    0.513   0.602 -0.089       -0.186       0.00
+    Edmonton Oilers @ Washington Capitals     Edmonton Oilers ML   140    0.487   0.398  0.089        0.169       2.00
+    Edmonton Oilers @ Washington Capitals               Over 6.0  -120    0.553   0.522  0.031        0.013       0.40
+    Edmonton Oilers @ Washington Capitals              Under 6.0   100    0.447   0.478 -0.031       -0.105       0.00
+Tampa Bay Lightning @ Carolina Hurricanes Carolina Hurricanes ML  -250    0.681   0.682 -0.001       -0.047       0.00
+Tampa Bay Lightning @ Carolina Hurricanes Tampa Bay Lightning ML   200    0.319   0.318  0.001       -0.042       0.00
+Tampa Bay Lightning @ Carolina Hurricanes               Over 6.0  -110    0.500   0.500  0.000       -0.045       0.00
+Tampa Bay Lightning @ Carolina Hurricanes              Under 6.0  -110    0.500   0.500 -0.000       -0.046       0.00
+          San Jose Sharks @ Winnipeg Jets       Winnipeg Jets ML  -145    0.607   0.566  0.041        0.026       0.93
+          San Jose Sharks @ Winnipeg Jets     San Jose Sharks ML   120    0.393   0.434 -0.041       -0.136       0.00
+          San Jose Sharks @ Winnipeg Jets               Over 6.5  -110    0.505   0.500  0.005       -0.036       0.00
+          San Jose Sharks @ Winnipeg Jets              Under 6.5  -110    0.495   0.500 -0.005       -0.055       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Detroit Red Wings at Buffalo Sabres: Michal Postava (+0.22 goals/gm) vs Colten Ellis (+0.05 goals/gm); expected total 6.07
+  Nashville Predators at Florida Panthers: Juuse Saros, Unconfirmed (+0.10 goals/gm) vs Akira Schmid (-0.02 goals/gm); expected total 6.33
+  Edmonton Oilers at Washington Capitals: Tristan Jarry (+0.03 goals/gm) vs Logan Thompson, Likely (+0.03 goals/gm); expected total 6.47
+  Tampa Bay Lightning at Carolina Hurricanes: Andrei Vasilevskiy, Unconfirmed (+0.09 goals/gm) vs Pyotr Kochetkov, Unconfirmed (+0.13 goals/gm); expected total 6.17
+  San Jose Sharks at Winnipeg Jets: Alex Nedeljkovic (-0.02 goals/gm) vs Stuart Skinner (+0.04 goals/gm); expected total 6.55
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Tampa Bay Lightning: Brandon Hagel (Out, No. 3 F)
+Key players out, Winnipeg Jets: Gabriel Vilardi (Injured Reserve, No. 3 F)
