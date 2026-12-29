@@ -98,11 +98,13 @@
       "Dallas Stars @ Ottawa Senators",
       "Nashville Predators @ Tampa Bay Lightning",
       "Detroit Red Wings @ New York Rangers",
-      "Carolina Hurricanes @ Pittsburgh Penguins"
+      "Carolina Hurricanes @ Pittsburgh Penguins",
+      "Vegas Golden Knights @ Chicago Blackhawks",
+      "San Jose Sharks @ Calgary Flames"
     ]
   },
   "morning_done": "2026-12-29",
-  "odds_credits_remaining": "334",
+  "odds_credits_remaining": "332",
   "odds_pulls": {
     "2026-12-17": 3,
     "2026-12-18": 5,
@@ -113,6 +115,6 @@
     "2026-12-26": 4,
     "2026-12-27": 5,
     "2026-12-28": 3,
-    "2026-12-29": 1
+    "2026-12-29": 2
   }
 }

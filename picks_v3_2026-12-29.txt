@@ -36,3 +36,24 @@ Key players out, Montreal Canadiens: Dylan Larkin (Injured Reserve, No. 2 F)
 Key players out, Dallas Stars: Jason Robertson (Injured Reserve, No. 3 F), Mikko Rantanen (Injured Reserve, No. 1 F)
 Key players out, Tampa Bay Lightning: Jake Guentzel (Out, No. 1 F)
 Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
+
+Locked 05:30 PM ET: Vegas Golden Knights at Chicago Blackhawks (08:00 PM); San Jose Sharks at Calgary Flames (08:00 PM)
+                                     game                     bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Vegas Golden Knights @ Chicago Blackhawks   Chicago Blackhawks ML   145    0.355   0.391 -0.036       -0.131       0.00
+Vegas Golden Knights @ Chicago Blackhawks Vegas Golden Knights ML  -175    0.645   0.609  0.036        0.014       0.63
+Vegas Golden Knights @ Chicago Blackhawks                Over 6.0  -115    0.516   0.511  0.005       -0.035       0.00
+Vegas Golden Knights @ Chicago Blackhawks               Under 6.0  -105    0.484   0.489 -0.005       -0.055       0.00
+         San Jose Sharks @ Calgary Flames       Calgary Flames ML  -125    0.475   0.532 -0.058       -0.145       0.00
+         San Jose Sharks @ Calgary Flames      San Jose Sharks ML   105    0.525   0.468  0.058        0.077       1.82
+         San Jose Sharks @ Calgary Flames                Over 6.5  -110    0.478   0.500 -0.022       -0.088       0.00
+         San Jose Sharks @ Calgary Flames               Under 6.5  -110    0.522   0.500  0.022       -0.003       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Vegas Golden Knights at Chicago Blackhawks: Adin Hill, Unconfirmed (+0.11 goals/gm) vs Spencer Knight, Likely (-0.05 goals/gm); expected total 6.26
+  San Jose Sharks at Calgary Flames: Eric Comrie, Unconfirmed, no stats (+0.00 goals/gm) vs Dustin Wolf (-0.03 goals/gm); expected total 6.38
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
