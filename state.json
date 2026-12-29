@@ -100,11 +100,14 @@
       "Detroit Red Wings @ New York Rangers",
       "Carolina Hurricanes @ Pittsburgh Penguins",
       "Vegas Golden Knights @ Chicago Blackhawks",
-      "San Jose Sharks @ Calgary Flames"
+      "San Jose Sharks @ Calgary Flames",
+      "St. Louis Blues @ Colorado Avalanche",
+      "New Jersey Devils @ Utah Mammoth",
+      "Philadelphia Flyers @ Seattle Kraken"
     ]
   },
   "morning_done": "2026-12-29",
-  "odds_credits_remaining": "332",
+  "odds_credits_remaining": "330",
   "odds_pulls": {
     "2026-12-17": 3,
     "2026-12-18": 5,
@@ -115,6 +118,6 @@
     "2026-12-26": 4,
     "2026-12-27": 5,
     "2026-12-28": 3,
-    "2026-12-29": 2
+    "2026-12-29": 3
   }
 }

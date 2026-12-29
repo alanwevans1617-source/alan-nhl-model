@@ -57,3 +57,28 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+
+Locked 06:30 PM ET: St. Louis Blues at Colorado Avalanche (09:00 PM); New Jersey Devils at Utah Mammoth (09:00 PM); Philadelphia Flyers at Seattle Kraken (09:40 PM)
+                                game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+St. Louis Blues @ Colorado Avalanche  Colorado Avalanche ML  -210    0.578   0.647 -0.069       -0.147       0.00
+St. Louis Blues @ Colorado Avalanche     St. Louis Blues ML   170    0.422   0.353  0.069        0.139       2.00
+St. Louis Blues @ Colorado Avalanche               Over 6.5  -115    0.498   0.511 -0.013       -0.070       0.00
+St. Louis Blues @ Colorado Avalanche              Under 6.5  -105    0.502   0.489  0.013       -0.019       0.00
+    New Jersey Devils @ Utah Mammoth        Utah Mammoth ML  -120    0.446   0.522 -0.076       -0.183       0.00
+    New Jersey Devils @ Utah Mammoth   New Jersey Devils ML   100    0.554   0.478  0.076        0.109       2.00
+    New Jersey Devils @ Utah Mammoth               Over 6.0  -110    0.535   0.500  0.035        0.022       0.60
+    New Jersey Devils @ Utah Mammoth              Under 6.0  -110    0.465   0.500 -0.035       -0.113       0.00
+Philadelphia Flyers @ Seattle Kraken      Seattle Kraken ML   115    0.481   0.447  0.034        0.034       0.75
+Philadelphia Flyers @ Seattle Kraken Philadelphia Flyers ML  -135    0.519   0.553 -0.034       -0.097       0.00
+Philadelphia Flyers @ Seattle Kraken               Over 6.5  -105    0.456   0.489 -0.033       -0.109       0.00
+Philadelphia Flyers @ Seattle Kraken              Under 6.5  -115    0.544   0.511  0.033        0.016       0.46
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  St. Louis Blues at Colorado Avalanche: Joel Hofer, Unconfirmed (+0.22 goals/gm) vs Scott Wedgewood (-0.11 goals/gm); expected total 6.50
+  New Jersey Devils at Utah Mammoth: Connor Hellebuyck, Likely (+0.11 goals/gm) vs Karel Vejmelka (-0.02 goals/gm); expected total 6.37
+  Philadelphia Flyers at Seattle Kraken: Dan Vladar (-0.06 goals/gm) vs Philipp Grubauer, Likely (-0.01 goals/gm); expected total 6.24
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, New Jersey Devils: Luke Hughes (Out, No. 1 D), Brett Pesce (Injured Reserve, No. 2 D)
