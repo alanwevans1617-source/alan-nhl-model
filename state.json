@@ -96,11 +96,12 @@
       "Nashville Predators @ Florida Panthers",
       "Edmonton Oilers @ Washington Capitals",
       "Tampa Bay Lightning @ Carolina Hurricanes",
-      "San Jose Sharks @ Winnipeg Jets"
+      "San Jose Sharks @ Winnipeg Jets",
+      "Los Angeles Kings @ Vancouver Canucks"
     ]
   },
   "morning_done": "2026-12-28",
-  "odds_credits_remaining": "338",
+  "odds_credits_remaining": "336",
   "odds_pulls": {
     "2026-12-16": 3,
     "2026-12-17": 3,
@@ -111,6 +112,6 @@
     "2026-12-22": 3,
     "2026-12-26": 4,
     "2026-12-27": 5,
-    "2026-12-28": 2
+    "2026-12-28": 3
   }
 }
