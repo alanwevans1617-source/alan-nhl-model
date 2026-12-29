@@ -1,0 +1,38 @@
+
+Locked 04:30 PM ET: Columbus Blue Jackets at Montreal Canadiens (07:00 PM); Dallas Stars at Ottawa Senators (07:00 PM); Nashville Predators at Tampa Bay Lightning (07:00 PM); Detroit Red Wings at New York Rangers (07:00 PM); Carolina Hurricanes at Pittsburgh Penguins (07:00 PM)
+                                      game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Columbus Blue Jackets @ Montreal Canadiens    Montreal Canadiens ML  -135    0.567   0.553  0.015       -0.013       0.00
+Columbus Blue Jackets @ Montreal Canadiens Columbus Blue Jackets ML   115    0.433   0.447 -0.015       -0.069       0.00
+Columbus Blue Jackets @ Montreal Canadiens                 Over 6.0   100    0.521   0.478  0.043        0.042       1.06
+Columbus Blue Jackets @ Montreal Canadiens                Under 6.0  -120    0.479   0.522 -0.043       -0.122       0.00
+            Dallas Stars @ Ottawa Senators       Ottawa Senators ML  -155    0.553   0.583 -0.030       -0.090       0.00
+            Dallas Stars @ Ottawa Senators          Dallas Stars ML   130    0.447   0.417  0.030        0.028       0.00
+            Dallas Stars @ Ottawa Senators                 Over 5.5   118    0.439   0.440 -0.001       -0.043       0.00
+            Dallas Stars @ Ottawa Senators                Under 5.5  -140    0.561   0.560  0.001       -0.039       0.00
+ Nashville Predators @ Tampa Bay Lightning   Tampa Bay Lightning ML  -125    0.484   0.532 -0.049       -0.130       0.00
+ Nashville Predators @ Tampa Bay Lightning   Nashville Predators ML   105    0.516   0.468  0.049        0.059       1.40
+ Nashville Predators @ Tampa Bay Lightning                 Over 6.0  -105    0.491   0.489  0.002       -0.042       0.00
+ Nashville Predators @ Tampa Bay Lightning                Under 6.0  -115    0.509   0.511 -0.002       -0.048       0.00
+      Detroit Red Wings @ New York Rangers      New York Rangers ML  -160    0.513   0.591 -0.078       -0.167       0.00
+      Detroit Red Wings @ New York Rangers     Detroit Red Wings ML   135    0.487   0.409  0.078        0.145       2.00
+      Detroit Red Wings @ New York Rangers                 Over 6.0  -110    0.474   0.500 -0.026       -0.096       0.00
+      Detroit Red Wings @ New York Rangers                Under 6.0  -110    0.526   0.500  0.026        0.005       0.00
+ Carolina Hurricanes @ Pittsburgh Penguins   Pittsburgh Penguins ML   185    0.325   0.336 -0.011       -0.074       0.00
+ Carolina Hurricanes @ Pittsburgh Penguins   Carolina Hurricanes ML  -225    0.675   0.664  0.011       -0.025       0.00
+ Carolina Hurricanes @ Pittsburgh Penguins                 Over 6.5  -105    0.523   0.489  0.033        0.020       0.53
+ Carolina Hurricanes @ Pittsburgh Penguins                Under 6.5  -115    0.477   0.511 -0.033       -0.107       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Columbus Blue Jackets at Montreal Canadiens: Jet Greaves (-0.08 goals/gm) vs Jakub Dobes (-0.09 goals/gm); expected total 6.29
+  Dallas Stars at Ottawa Senators: Jake Oettinger (+0.18 goals/gm) vs Linus Ullmark (+0.20 goals/gm); expected total 5.49
+  Nashville Predators at Tampa Bay Lightning: Juuse Saros, Unconfirmed (+0.10 goals/gm) vs Dennis Hildeby (-0.03 goals/gm); expected total 6.12
+  Detroit Red Wings at New York Rangers: Daniil Tarasov, Unconfirmed (+0.07 goals/gm) vs Dylan Garand (+0.04 goals/gm); expected total 6.03
+  Carolina Hurricanes at Pittsburgh Penguins: Brandon Bussi, Likely (+0.02 goals/gm) vs Sergei Murashov (+0.02 goals/gm); expected total 6.67
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Montreal Canadiens: Dylan Larkin (Injured Reserve, No. 2 F)
+Key players out, Dallas Stars: Jason Robertson (Injured Reserve, No. 3 F), Mikko Rantanen (Injured Reserve, No. 1 F)
+Key players out, Tampa Bay Lightning: Jake Guentzel (Out, No. 1 F)
+Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
