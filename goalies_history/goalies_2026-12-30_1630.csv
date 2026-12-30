@@ -1,0 +1,6 @@
+date,start_utc,away,home,away_goalie,away_status,home_goalie,home_status,pulled
+2026-12-30,2026-12-30T21:00:00.000Z,Washington Capitals,New York Islanders,Logan Thompson,Confirmed,Ilya Sorokin,Confirmed,2026-12-30 16:30
+2026-12-30,2026-12-31T00:00:00.000Z,Buffalo Sabres,Florida Panthers,Ukko-Pekka Luukkonen,Confirmed,Jacob Markstrom,Confirmed,2026-12-30 16:30
+2026-12-30,2026-12-31T00:30:00.000Z,Edmonton Oilers,Boston Bruins,Devon Levi,Likely,Michael DiPietro,Confirmed,2026-12-30 16:30
+2026-12-30,2026-12-31T02:30:00.000Z,Seattle Kraken,Vancouver Canucks,Joey Daccord,Unconfirmed,Leevi Merilainen,Likely,2026-12-30 16:30
+2026-12-30,2026-12-31T03:00:00.000Z,Toronto Maple Leafs,Los Angeles Kings,Sergei Bobrovsky,Unconfirmed,Anton Forsberg,Confirmed,2026-12-30 16:30

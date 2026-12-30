@@ -97,11 +97,13 @@
       "Toronto Maple Leafs @ Anaheim Ducks"
     ],
     "2026-12-30": [
-      "Washington Capitals @ New York Islanders"
+      "Washington Capitals @ New York Islanders",
+      "Buffalo Sabres @ Florida Panthers",
+      "Edmonton Oilers @ Boston Bruins"
     ]
   },
   "morning_done": "2026-12-30",
-  "odds_credits_remaining": "326",
+  "odds_credits_remaining": "324",
   "odds_pulls": {
     "2026-12-18": 5,
     "2026-12-19": 5,
@@ -112,6 +114,6 @@
     "2026-12-27": 5,
     "2026-12-28": 3,
     "2026-12-29": 4,
-    "2026-12-30": 1
+    "2026-12-30": 2
   }
 }
