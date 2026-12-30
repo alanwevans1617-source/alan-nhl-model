@@ -1,0 +1,15 @@
+
+Locked 01:30 PM ET: Washington Capitals at New York Islanders (04:00 PM)
+                                    game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Washington Capitals @ New York Islanders  New York Islanders ML   120    0.481   0.434  0.046        0.057       1.19
+Washington Capitals @ New York Islanders Washington Capitals ML  -145    0.519   0.566 -0.046       -0.122       0.00
+Washington Capitals @ New York Islanders               Over 6.0  -105    0.520   0.489  0.030        0.014       0.38
+Washington Capitals @ New York Islanders              Under 6.0  -115    0.480   0.511 -0.030       -0.102       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Washington Capitals at New York Islanders: Logan Thompson (+0.04 goals/gm) vs Ilya Sorokin, Likely (+0.16 goals/gm); expected total 6.28
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, New York Islanders: Bo Horvat (Injured Reserve, No. 1 F)
