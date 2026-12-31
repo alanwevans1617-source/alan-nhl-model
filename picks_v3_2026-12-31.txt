@@ -1,0 +1,32 @@
+
+Locked 11:30 AM ET: Pittsburgh Penguins at Ottawa Senators (02:00 PM); Carolina Hurricanes at Detroit Red Wings (02:00 PM); Montreal Canadiens at Tampa Bay Lightning (02:00 PM); Washington Capitals at Columbus Blue Jackets (02:00 PM)
+                                       game                      bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+      Pittsburgh Penguins @ Ottawa Senators       Ottawa Senators ML  -200    0.666   0.639  0.027       -0.002       0.00
+      Pittsburgh Penguins @ Ottawa Senators   Pittsburgh Penguins ML   165    0.334   0.361 -0.027       -0.114       0.00
+      Pittsburgh Penguins @ Ottawa Senators                 Over 6.5   100    0.455   0.478 -0.023       -0.090       0.00
+      Pittsburgh Penguins @ Ottawa Senators                Under 6.5  -120    0.545   0.522  0.023       -0.001       0.00
+    Carolina Hurricanes @ Detroit Red Wings     Detroit Red Wings ML   240    0.345   0.282  0.063        0.173       1.80
+    Carolina Hurricanes @ Detroit Red Wings   Carolina Hurricanes ML  -300    0.655   0.718 -0.063       -0.127       0.00
+    Carolina Hurricanes @ Detroit Red Wings                 Over 6.5   100    0.416   0.478 -0.062       -0.168       0.00
+    Carolina Hurricanes @ Detroit Red Wings                Under 6.5  -120    0.584   0.522  0.062        0.070       2.00
+   Montreal Canadiens @ Tampa Bay Lightning   Tampa Bay Lightning ML  -105    0.521   0.489  0.032        0.018       0.46
+   Montreal Canadiens @ Tampa Bay Lightning    Montreal Canadiens ML  -115    0.479   0.511 -0.032       -0.105       0.00
+   Montreal Canadiens @ Tampa Bay Lightning                 Over 5.5  -105    0.530   0.489  0.040        0.034       0.89
+   Montreal Canadiens @ Tampa Bay Lightning                Under 5.5  -115    0.470   0.511 -0.040       -0.121       0.00
+Washington Capitals @ Columbus Blue Jackets Columbus Blue Jackets ML  -110    0.481   0.500 -0.019       -0.081       0.00
+Washington Capitals @ Columbus Blue Jackets   Washington Capitals ML  -110    0.519   0.500  0.019       -0.010       0.00
+Washington Capitals @ Columbus Blue Jackets                 Over 6.5  -125    0.528   0.532 -0.005       -0.050       0.00
+Washington Capitals @ Columbus Blue Jackets                Under 6.5   105    0.472   0.468  0.005       -0.032       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Pittsburgh Penguins at Ottawa Senators: Arturs Silovs, Unconfirmed (-0.10 goals/gm) vs Linus Ullmark, Unconfirmed (+0.22 goals/gm); expected total 6.25
+  Carolina Hurricanes at Detroit Red Wings: Pyotr Kochetkov, Unconfirmed (+0.15 goals/gm) vs Michal Postava, Unconfirmed (+0.25 goals/gm); expected total 6.01
+  Montreal Canadiens at Tampa Bay Lightning: Jacob Fowler, Unconfirmed (+0.14 goals/gm) vs Andrei Vasilevskiy, Unconfirmed (+0.06 goals/gm); expected total 6.02
+  Washington Capitals at Columbus Blue Jackets: Charlie Lindgren (-0.15 goals/gm) vs Cam Talbot (+0.07 goals/gm); expected total 6.69
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Pittsburgh Penguins: Rickard Rakell (Injured Reserve, No. 2 F)
+Key players out, Montreal Canadiens: Dylan Larkin (Injured Reserve, No. 2 F)
+Key players out, Tampa Bay Lightning: Nikita Kucherov (Suspension, No. 1 F)
