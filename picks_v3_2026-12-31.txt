@@ -44,3 +44,17 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   St. Louis Blues at Vegas Golden Knights: Joel Hofer, Unconfirmed (+0.21 goals/gm) vs Carter Hart, Unconfirmed (-0.08 goals/gm); expected total 6.35
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 03:30 PM ET: Colorado Avalanche at Utah Mammoth (06:00 PM)
+                             game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Colorado Avalanche @ Utah Mammoth       Utah Mammoth ML   110    0.459   0.457  0.002       -0.036        0.0
+Colorado Avalanche @ Utah Mammoth Colorado Avalanche ML  -130    0.541   0.543 -0.002       -0.043        0.0
+Colorado Avalanche @ Utah Mammoth              Over 6.5  -115    0.507   0.511 -0.003       -0.051        0.0
+Colorado Avalanche @ Utah Mammoth             Under 6.5  -105    0.493   0.489  0.003       -0.038        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Colorado Avalanche at Utah Mammoth: Scott Wedgewood (-0.13 goals/gm) vs Karel Vejmelka (-0.02 goals/gm); expected total 6.56
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
