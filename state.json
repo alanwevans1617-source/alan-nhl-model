@@ -100,11 +100,12 @@
       "Washington Capitals @ Columbus Blue Jackets",
       "St. Louis Blues @ Vegas Golden Knights",
       "Colorado Avalanche @ Utah Mammoth",
-      "Winnipeg Jets @ Calgary Flames"
+      "Winnipeg Jets @ Calgary Flames",
+      "New York Rangers @ Dallas Stars"
     ]
   },
   "morning_done": "2026-12-31",
-  "odds_credits_remaining": "314",
+  "odds_credits_remaining": "312",
   "odds_pulls": {
     "2026-12-19": 5,
     "2026-12-20": 6,
@@ -115,6 +116,6 @@
     "2026-12-28": 3,
     "2026-12-29": 4,
     "2026-12-30": 3,
-    "2026-12-31": 4
+    "2026-12-31": 5
   }
 }

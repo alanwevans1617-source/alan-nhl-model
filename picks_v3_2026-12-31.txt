@@ -74,3 +74,18 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Winnipeg Jets: Gabriel Vilardi (Injured Reserve, No. 3 F)
 Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
+
+Locked 06:30 PM ET: New York Rangers at Dallas Stars (09:00 PM)
+                           game                 bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+New York Rangers @ Dallas Stars     Dallas Stars ML  -135    0.547   0.553 -0.006       -0.048        0.0
+New York Rangers @ Dallas Stars New York Rangers ML   115    0.453   0.447  0.006       -0.026        0.0
+New York Rangers @ Dallas Stars            Over 6.0  -115    0.530   0.511  0.019       -0.010        0.0
+New York Rangers @ Dallas Stars           Under 6.0  -105    0.470   0.489 -0.019       -0.082        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New York Rangers at Dallas Stars: Joonas Korpisalo, Likely (-0.02 goals/gm) vs Casey DeSmith (-0.21 goals/gm); expected total 6.34
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Dallas Stars: Jason Robertson (Injured Reserve, No. 3 F), Mikko Rantanen (Injured Reserve, No. 1 F)
