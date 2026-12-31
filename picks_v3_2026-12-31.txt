@@ -58,3 +58,19 @@ Ratings trained on 50% expected goals (Data: MoneyPuck.com).
 Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
   Colorado Avalanche at Utah Mammoth: Scott Wedgewood (-0.13 goals/gm) vs Karel Vejmelka (-0.02 goals/gm); expected total 6.56
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+
+Locked 05:30 PM ET: Winnipeg Jets at Calgary Flames (08:00 PM)
+                          game               bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Winnipeg Jets @ Calgary Flames Calgary Flames ML   115    0.446   0.447 -0.001       -0.041        0.0
+Winnipeg Jets @ Calgary Flames  Winnipeg Jets ML  -135    0.554   0.553  0.001       -0.036        0.0
+Winnipeg Jets @ Calgary Flames          Over 6.0  -120    0.526   0.522  0.005       -0.035        0.0
+Winnipeg Jets @ Calgary Flames         Under 6.0   100    0.474   0.478 -0.005       -0.053        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Winnipeg Jets at Calgary Flames: Stuart Skinner, Likely (+0.00 goals/gm) vs Dustin Wolf (-0.00 goals/gm); expected total 6.32
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Winnipeg Jets: Gabriel Vilardi (Injured Reserve, No. 3 F)
+Key players out, Calgary Flames: Kevin Bahl (Injured Reserve, No. 1 D)
