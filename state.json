@@ -97,11 +97,12 @@
       "Pittsburgh Penguins @ Ottawa Senators",
       "Carolina Hurricanes @ Detroit Red Wings",
       "Montreal Canadiens @ Tampa Bay Lightning",
-      "Washington Capitals @ Columbus Blue Jackets"
+      "Washington Capitals @ Columbus Blue Jackets",
+      "St. Louis Blues @ Vegas Golden Knights"
     ]
   },
   "morning_done": "2026-12-31",
-  "odds_credits_remaining": "320",
+  "odds_credits_remaining": "318",
   "odds_pulls": {
     "2026-12-19": 5,
     "2026-12-20": 6,
@@ -112,6 +113,6 @@
     "2026-12-28": 3,
     "2026-12-29": 4,
     "2026-12-30": 3,
-    "2026-12-31": 1
+    "2026-12-31": 2
   }
 }

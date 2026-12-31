@@ -1,9 +1,9 @@
 date,start_utc,away,home,away_goalie,away_status,home_goalie,home_status,pulled
-2026-12-31,2026-12-31T19:00:00.000Z,Carolina Hurricanes,Detroit Red Wings,Pyotr Kochetkov,Unconfirmed,Michal Postava,Unconfirmed,2026-12-31 11:30
-2026-12-31,2026-12-31T19:00:00.000Z,Pittsburgh Penguins,Ottawa Senators,Arturs Silovs,Unconfirmed,Linus Ullmark,Unconfirmed,2026-12-31 11:30
-2026-12-31,2026-12-31T19:00:00.000Z,Montreal Canadiens,Tampa Bay Lightning,Jacob Fowler,Unconfirmed,Andrei Vasilevskiy,Unconfirmed,2026-12-31 11:30
-2026-12-31,2026-12-31T19:00:00.000Z,Washington Capitals,Columbus Blue Jackets,Charlie Lindgren,Confirmed,Cam Talbot,Confirmed,2026-12-31 11:30
-2026-12-31,2026-12-31T20:00:00.000Z,St. Louis Blues,Vegas Golden Knights,Joel Hofer,Unconfirmed,Carter Hart,Unconfirmed,2026-12-31 11:30
-2026-12-31,2026-12-31T23:00:00.000Z,Colorado Avalanche,Utah Mammoth,Scott Wedgewood,Confirmed,Karel Vejmelka,Confirmed,2026-12-31 11:30
-2026-12-31,2027-01-01T01:00:00.000Z,Winnipeg Jets,Calgary Flames,Stuart Skinner,Likely,Dustin Wolf,Unconfirmed,2026-12-31 11:30
-2026-12-31,2027-01-01T02:00:00.000Z,New York Rangers,Dallas Stars,Joonas Korpisalo,Unconfirmed,Jake Oettinger,Unconfirmed,2026-12-31 11:30
+2026-12-31,2026-12-31T19:00:00.000Z,Carolina Hurricanes,Detroit Red Wings,Pyotr Kochetkov,Unconfirmed,Michal Postava,Unconfirmed,2026-12-31 12:30
+2026-12-31,2026-12-31T19:00:00.000Z,Pittsburgh Penguins,Ottawa Senators,Arturs Silovs,Confirmed,Linus Ullmark,Confirmed,2026-12-31 12:30
+2026-12-31,2026-12-31T19:00:00.000Z,Montreal Canadiens,Tampa Bay Lightning,Jacob Fowler,Unconfirmed,Andrei Vasilevskiy,Unconfirmed,2026-12-31 12:30
+2026-12-31,2026-12-31T19:00:00.000Z,Washington Capitals,Columbus Blue Jackets,Charlie Lindgren,Confirmed,Cam Talbot,Confirmed,2026-12-31 12:30
+2026-12-31,2026-12-31T20:00:00.000Z,St. Louis Blues,Vegas Golden Knights,Joel Hofer,Unconfirmed,Carter Hart,Unconfirmed,2026-12-31 12:30
+2026-12-31,2026-12-31T23:00:00.000Z,Colorado Avalanche,Utah Mammoth,Scott Wedgewood,Confirmed,Karel Vejmelka,Confirmed,2026-12-31 12:30
+2026-12-31,2027-01-01T01:00:00.000Z,Winnipeg Jets,Calgary Flames,Stuart Skinner,Likely,Dustin Wolf,Confirmed,2026-12-31 12:30
+2026-12-31,2027-01-01T02:00:00.000Z,New York Rangers,Dallas Stars,Joonas Korpisalo,Unconfirmed,Casey DeSmith,Confirmed,2026-12-31 12:30
