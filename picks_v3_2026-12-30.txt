@@ -34,3 +34,23 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Buffalo Sabres: Jack Quinn (Out, No. 3 F)
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
+
+Locked 07:00 PM ET: Seattle Kraken at Vancouver Canucks (09:30 PM); Toronto Maple Leafs at Los Angeles Kings (10:00 PM)
+                                   game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+     Seattle Kraken @ Vancouver Canucks   Vancouver Canucks ML  -105    0.458   0.489 -0.031       -0.105       0.00
+     Seattle Kraken @ Vancouver Canucks      Seattle Kraken ML  -115    0.542   0.511  0.031        0.013       0.37
+     Seattle Kraken @ Vancouver Canucks               Over 6.5  -115    0.482   0.511 -0.028       -0.098       0.00
+     Seattle Kraken @ Vancouver Canucks              Under 6.5  -105    0.518   0.489  0.028        0.010       0.00
+Toronto Maple Leafs @ Los Angeles Kings   Los Angeles Kings ML  -155    0.601   0.583  0.018       -0.010       0.00
+Toronto Maple Leafs @ Los Angeles Kings Toronto Maple Leafs ML   130    0.399   0.417 -0.018       -0.083       0.00
+Toronto Maple Leafs @ Los Angeles Kings               Over 6.5   100    0.454   0.478 -0.024       -0.092       0.00
+Toronto Maple Leafs @ Los Angeles Kings              Under 6.5  -120    0.546   0.522  0.024        0.001       0.00
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Seattle Kraken at Vancouver Canucks: Joey Daccord, Unconfirmed (-0.09 goals/gm) vs Leevi Merilainen, Likely, no stats (+0.08 goals/gm); expected total 6.41
+  Toronto Maple Leafs at Los Angeles Kings: Sergei Bobrovsky, Unconfirmed (-0.08 goals/gm) vs Anton Forsberg (+0.07 goals/gm); expected total 6.23
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Vancouver Canucks: Elias Pettersson (Injured Reserve, No. 1 F), Zeev Buium (Injured Reserve, No. 2 D), Filip Chytil (Injured Reserve, No. 3 F)

@@ -99,11 +99,13 @@
     "2026-12-30": [
       "Washington Capitals @ New York Islanders",
       "Buffalo Sabres @ Florida Panthers",
-      "Edmonton Oilers @ Boston Bruins"
+      "Edmonton Oilers @ Boston Bruins",
+      "Seattle Kraken @ Vancouver Canucks",
+      "Toronto Maple Leafs @ Los Angeles Kings"
     ]
   },
   "morning_done": "2026-12-30",
-  "odds_credits_remaining": "324",
+  "odds_credits_remaining": "322",
   "odds_pulls": {
     "2026-12-18": 5,
     "2026-12-19": 5,
@@ -114,6 +116,6 @@
     "2026-12-27": 5,
     "2026-12-28": 3,
     "2026-12-29": 4,
-    "2026-12-30": 2
+    "2026-12-30": 3
   }
 }
