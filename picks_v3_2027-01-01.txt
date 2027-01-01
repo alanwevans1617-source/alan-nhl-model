@@ -1,0 +1,14 @@
+
+Locked 11:30 AM ET: Florida Panthers at Nashville Predators (02:00 PM)
+                                  game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Florida Panthers @ Nashville Predators Nashville Predators ML   118    0.518   0.437  0.082        0.130        2.0
+Florida Panthers @ Nashville Predators    Florida Panthers ML  -145    0.482   0.563 -0.082       -0.186        0.0
+Florida Panthers @ Nashville Predators               Over 6.0  -120    0.551   0.522  0.029        0.010        0.0
+Florida Panthers @ Nashville Predators              Under 6.0   100    0.449   0.478 -0.029       -0.102        0.0
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Florida Panthers at Nashville Predators: Akira Schmid (-0.01 goals/gm) vs Justus Annunen, Unconfirmed (-0.09 goals/gm); expected total 6.46
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
