@@ -28,3 +28,23 @@ Starting goalie adjustment (+ = fewer goals expected against his team than V2 as
 Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
 Key players out, Boston Bruins: Hampus Lindholm (Injured Reserve, No. 2 D), Hampus Lindholm (Injured Reserve, No. 2 D)
 Key players out, Chicago Blackhawks: Bowen Byram (Injured Reserve, No. 1 D), Connor Bedard (Injured Reserve, No. 1 F)
+
+Locked 01:30 PM ET: New Jersey Devils at Anaheim Ducks (04:00 PM); Philadelphia Flyers at San Jose Sharks (04:00 PM)
+                                 game                    bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+    New Jersey Devils @ Anaheim Ducks       Anaheim Ducks ML   120    0.442   0.434  0.007       -0.028       0.00
+    New Jersey Devils @ Anaheim Ducks   New Jersey Devils ML  -145    0.558   0.566 -0.007       -0.057       0.00
+    New Jersey Devils @ Anaheim Ducks               Over 6.5  -135    0.532   0.547 -0.015       -0.075       0.00
+    New Jersey Devils @ Anaheim Ducks              Under 6.5   110    0.468   0.453  0.015       -0.016       0.00
+Philadelphia Flyers @ San Jose Sharks     San Jose Sharks ML  -118    0.472   0.517 -0.046       -0.129       0.00
+Philadelphia Flyers @ San Jose Sharks Philadelphia Flyers ML  -102    0.528   0.483  0.046        0.047       1.19
+Philadelphia Flyers @ San Jose Sharks               Over 6.5   100    0.431   0.478 -0.047       -0.138       0.00
+Philadelphia Flyers @ San Jose Sharks              Under 6.5  -120    0.569   0.522  0.047        0.043       1.30
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  New Jersey Devils at Anaheim Ducks: Connor Hellebuyck, Unconfirmed (+0.09 goals/gm) vs Laurent Brossoit (+0.04 goals/gm); expected total 6.72
+  Philadelphia Flyers at San Jose Sharks: Joseph Woll, Unconfirmed (+0.01 goals/gm) vs Alex Nedeljkovic, Unconfirmed (+0.04 goals/gm); expected total 6.09
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, New Jersey Devils: Brett Pesce (Injured Reserve, No. 2 D)
