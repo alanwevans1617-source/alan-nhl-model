@@ -1,6 +1,15 @@
 date,start_utc,away,home
-2027-01-01,2027-01-01T19:00:00Z,Florida Panthers,Nashville Predators
-2027-01-01,2027-01-01T20:00:00Z,Boston Bruins,Chicago Blackhawks
-2027-01-01,2027-01-01T21:00:00Z,New Jersey Devils,Anaheim Ducks
-2027-01-01,2027-01-01T21:00:00Z,Philadelphia Flyers,San Jose Sharks
-2027-01-01,2027-01-01T23:00:00Z,Minnesota Wild,Pittsburgh Penguins
+2027-01-02,2027-01-02T18:00:00Z,Montreal Canadiens,Florida Panthers
+2027-01-02,2027-01-02T20:30:00Z,Edmonton Oilers,Detroit Red Wings
+2027-01-02,2027-01-03T00:00:00Z,Buffalo Sabres,Tampa Bay Lightning
+2027-01-02,2027-01-03T00:00:00Z,Ottawa Senators,Washington Capitals
+2027-01-02,2027-01-03T00:00:00Z,Nashville Predators,Carolina Hurricanes
+2027-01-02,2027-01-03T00:00:00Z,Boston Bruins,Columbus Blue Jackets
+2027-01-02,2027-01-03T00:00:00Z,St. Louis Blues,Minnesota Wild
+2027-01-02,2027-01-03T00:00:00Z,Calgary Flames,Winnipeg Jets
+2027-01-02,2027-01-03T00:00:00Z,Toronto Maple Leafs,San Jose Sharks
+2027-01-02,2027-01-03T01:00:00Z,Chicago Blackhawks,Dallas Stars
+2027-01-02,2027-01-03T02:00:00Z,New Jersey Devils,Los Angeles Kings
+2027-01-02,2027-01-03T03:00:00Z,Vancouver Canucks,Utah Mammoth
+2027-01-02,2027-01-03T03:00:00Z,Colorado Avalanche,Vegas Golden Knights
+2027-01-02,2027-01-03T03:00:00Z,New York Islanders,Seattle Kraken
