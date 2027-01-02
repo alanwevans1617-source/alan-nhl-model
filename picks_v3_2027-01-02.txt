@@ -1,0 +1,15 @@
+
+Locked 10:30 AM ET: Montreal Canadiens at Florida Panthers (01:00 PM)
+                                 game                   bet  odds  model_p  fair_p   edge  ev_per_unit  stake_pct
+Montreal Canadiens @ Florida Panthers   Florida Panthers ML  -145    0.540   0.566 -0.025       -0.087       0.00
+Montreal Canadiens @ Florida Panthers Montreal Canadiens ML   120    0.460   0.434  0.025        0.012       0.00
+Montreal Canadiens @ Florida Panthers              Over 6.0  -115    0.479   0.511 -0.032       -0.105       0.00
+Montreal Canadiens @ Florida Panthers             Under 6.0  -105    0.521   0.489  0.032        0.018       0.47
+
+stake_pct > 0 means edge >= min-edge (quarter Kelly, capped at 2% of bankroll).
+Ratings trained on 50% expected goals (Data: MoneyPuck.com).
+
+Starting goalie adjustment (+ = fewer goals expected against his team than V2 assumes):
+  Montreal Canadiens at Florida Panthers: Jacob Fowler, Unconfirmed (+0.16 goals/gm) vs Jacob Markstrom, Likely (+0.10 goals/gm); expected total 6.06
+Goalie stats: this season only, shrunk toward league average (Data: MoneyPuck.com).
+Key players out, Montreal Canadiens: Dylan Larkin (Injured Reserve, No. 2 F)
